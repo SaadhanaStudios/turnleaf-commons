@@ -1,0 +1,5595 @@
+{
+ "start": "2026-11-29 21:40",
+ "book": "carol",
+ "posts": [
+  {
+   "at": "2026-11-29 21:43",
+   "seq": "fb-carol",
+   "as": "fb-carol",
+   "platform": "Facebook",
+   "ref": "bm-everywhere",
+   "label": "Back matter · Turnleaf Commons, everywhere",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-29 21:45",
+   "seq": "ig-carol",
+   "as": "ig-carol",
+   "platform": "Instagram",
+   "ref": "bm-everywhere",
+   "label": "Back matter · Turnleaf Commons, everywhere",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-29 21:45",
+   "seq": "tt-carol",
+   "as": "tt-hub",
+   "platform": "TikTok",
+   "ref": "bm-everywhere",
+   "label": "Back matter · Turnleaf Commons, everywhere",
+   "how": "buffer"
+  },
+  {
+   "at": "2026-11-29 21:46",
+   "seq": "th-carol",
+   "as": "th-carol",
+   "platform": "Threads",
+   "ref": "bm-everywhere",
+   "label": "Back matter · Turnleaf Commons, everywhere",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-29 21:48",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "bm-everywhere",
+   "label": "Back matter · Turnleaf Commons, everywhere",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-29 22:03",
+   "seq": "fb-carol",
+   "as": "fb-carol",
+   "platform": "Facebook",
+   "ref": "bm-colophon",
+   "label": "Back matter · About this edition",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-29 22:06",
+   "seq": "th-carol",
+   "as": "th-carol",
+   "platform": "Threads",
+   "ref": "bm-colophon",
+   "label": "Back matter · About this edition",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-29 22:23",
+   "seq": "fb-carol",
+   "as": "fb-carol",
+   "platform": "Facebook",
+   "ref": "bm-thanks",
+   "label": "Back matter · Thank you for reading",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-29 22:24",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "bm-colophon",
+   "label": "Back matter · About this edition",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-29 22:26",
+   "seq": "th-carol",
+   "as": "th-carol",
+   "platform": "Threads",
+   "ref": "bm-thanks",
+   "label": "Back matter · Thank you for reading",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-29 22:43",
+   "seq": "fb-carol",
+   "as": "fb-carol",
+   "platform": "Facebook",
+   "ref": "bm-whatnext",
+   "label": "Back matter · What happens now",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-29 22:46",
+   "seq": "th-carol",
+   "as": "th-carol",
+   "platform": "Threads",
+   "ref": "bm-whatnext",
+   "label": "Back matter · What happens now",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-29 23:03",
+   "seq": "fb-carol",
+   "as": "fb-carol",
+   "platform": "Facebook",
+   "ref": "bm-timeline",
+   "label": "Back matter · The story behind the story",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-29 23:06",
+   "seq": "th-carol",
+   "as": "th-carol",
+   "platform": "Threads",
+   "ref": "bm-timeline",
+   "label": "Back matter · The story behind the story",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-29 23:23",
+   "seq": "fb-carol",
+   "as": "fb-carol",
+   "platform": "Facebook",
+   "ref": "bm-numbers",
+   "label": "Back matter · Your reading in numbers",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-29 23:26",
+   "seq": "th-carol",
+   "as": "th-carol",
+   "platform": "Threads",
+   "ref": "bm-numbers",
+   "label": "Back matter · Your reading in numbers",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-29 23:43",
+   "seq": "fb-carol",
+   "as": "fb-carol",
+   "platform": "Facebook",
+   "ref": "bm-bookplate",
+   "label": "Back matter · Sign the book",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-29 23:46",
+   "seq": "th-carol",
+   "as": "th-carol",
+   "platform": "Threads",
+   "ref": "bm-bookplate",
+   "label": "Back matter · Sign the book",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 00:03",
+   "seq": "fb-carol",
+   "as": "fb-carol",
+   "platform": "Facebook",
+   "ref": "end",
+   "label": "The End",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 00:06",
+   "seq": "th-carol",
+   "as": "th-carol",
+   "platform": "Threads",
+   "ref": "end",
+   "label": "The End",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 00:23",
+   "seq": "fb-carol",
+   "as": "fb-carol",
+   "platform": "Facebook",
+   "ref": "plate-27",
+   "label": "Picture 27 · page 238 · Scrooge and Bob Cratchit",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 00:26",
+   "seq": "th-carol",
+   "as": "th-carol",
+   "platform": "Threads",
+   "ref": "plate-27",
+   "label": "Picture 27 · page 238 · Scrooge and Bob Cratchit",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 00:43",
+   "seq": "fb-carol",
+   "as": "fb-carol",
+   "platform": "Facebook",
+   "ref": "quote-q24",
+   "label": "Quote · V · page 241 · …And so, as Tiny Tim observed, “God Bless Us…",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 00:46",
+   "seq": "th-carol",
+   "as": "th-carol",
+   "platform": "Threads",
+   "ref": "quote-q24",
+   "label": "Quote · V · page 241 · …And so, as Tiny Tim observed, “God Bless Us…",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 01:03",
+   "seq": "fb-carol",
+   "as": "fb-carol",
+   "platform": "Facebook",
+   "ref": "plate-26",
+   "label": "Picture 26 · page 237 · “Now, I’ll tell you what, my friend,” said Scrooge",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 01:06",
+   "seq": "th-carol",
+   "as": "th-carol",
+   "platform": "Threads",
+   "ref": "plate-26",
+   "label": "Picture 26 · page 237 · “Now, I’ll tell you what, my friend,” said Scrooge",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 01:23",
+   "seq": "fb-carol",
+   "as": "fb-carol",
+   "platform": "Facebook",
+   "ref": "quote-q21",
+   "label": "Quote · V · page 223 · “…A merry Christmas to everybody! A happy new…",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 01:26",
+   "seq": "th-carol",
+   "as": "th-carol",
+   "platform": "Threads",
+   "ref": "quote-q21",
+   "label": "Quote · V · page 223 · “…A merry Christmas to everybody! A happy new…",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 01:43",
+   "seq": "fb-carol",
+   "as": "fb-carol",
+   "platform": "Facebook",
+   "ref": "plate-25",
+   "label": "Picture 25 · page 234 · It’s I, your uncle Scrooge. I have come to dinner",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 01:46",
+   "seq": "th-carol",
+   "as": "th-carol",
+   "platform": "Threads",
+   "ref": "plate-25",
+   "label": "Picture 25 · page 234 · It’s I, your uncle Scrooge. I have come to dinner",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 02:03",
+   "seq": "fb-carol",
+   "as": "fb-carol",
+   "platform": "Facebook",
+   "ref": "quote-q20",
+   "label": "Quote · V · page 223 · “I am as light as a feather, I am as happy as an…",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 02:06",
+   "seq": "th-carol",
+   "as": "th-carol",
+   "platform": "Threads",
+   "ref": "quote-q20",
+   "label": "Quote · V · page 223 · “I am as light as a feather, I am as happy as an…",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 02:23",
+   "seq": "fb-carol",
+   "as": "fb-carol",
+   "platform": "Facebook",
+   "ref": "V-3",
+   "label": "V · part 3 · pages 236–242",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 02:26",
+   "seq": "th-carol",
+   "as": "th-carol",
+   "platform": "Threads",
+   "ref": "V-3",
+   "label": "V · part 3 · pages 236–242",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 02:43",
+   "seq": "fb-carol",
+   "as": "fb-carol",
+   "platform": "Facebook",
+   "ref": "V-2",
+   "label": "V · part 2 · pages 229–235",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 02:46",
+   "seq": "th-carol",
+   "as": "th-carol",
+   "platform": "Threads",
+   "ref": "V-2",
+   "label": "V · part 2 · pages 229–235",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 03:03",
+   "seq": "fb-carol",
+   "as": "fb-carol",
+   "platform": "Facebook",
+   "ref": "V-1",
+   "label": "V · part 1 · pages 221–228",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 03:06",
+   "seq": "th-carol",
+   "as": "th-carol",
+   "platform": "Threads",
+   "ref": "V-1",
+   "label": "V · part 1 · pages 221–228",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 03:23",
+   "seq": "fb-carol",
+   "as": "fb-carol",
+   "platform": "Facebook",
+   "ref": "quote-q18",
+   "label": "Quote · IV · page 219 · “…I will honour Christmas in my heart, and try…",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 03:26",
+   "seq": "th-carol",
+   "as": "th-carol",
+   "platform": "Threads",
+   "ref": "quote-q18",
+   "label": "Quote · IV · page 219 · “…I will honour Christmas in my heart, and try…",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 03:43",
+   "seq": "fb-carol",
+   "as": "fb-carol",
+   "platform": "Facebook",
+   "ref": "plate-24",
+   "label": "Picture 24 · page 218 · The Last of the Spirits",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 03:46",
+   "seq": "th-carol",
+   "as": "th-carol",
+   "platform": "Threads",
+   "ref": "plate-24",
+   "label": "Picture 24 · page 218 · The Last of the Spirits",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 04:03",
+   "seq": "fb-carol",
+   "as": "fb-carol",
+   "platform": "Facebook",
+   "ref": "quote-q17",
+   "label": "Quote · IV · page 217 · “…I am not the man I was.…”",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 04:06",
+   "seq": "th-carol",
+   "as": "th-carol",
+   "platform": "Threads",
+   "ref": "quote-q17",
+   "label": "Quote · IV · page 217 · “…I am not the man I was.…”",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 04:23",
+   "seq": "fb-carol",
+   "as": "fb-carol",
+   "platform": "Facebook",
+   "ref": "plate-23",
+   "label": "Picture 23 · page 197 · “What do you call this?” said Joe. “Bed-curtains!”",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 04:26",
+   "seq": "th-carol",
+   "as": "th-carol",
+   "platform": "Threads",
+   "ref": "plate-23",
+   "label": "Picture 23 · page 197 · “What do you call this?” said Joe. “Bed-curtains!”",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 04:43",
+   "seq": "fb-carol",
+   "as": "fb-carol",
+   "platform": "Facebook",
+   "ref": "quote-q16",
+   "label": "Quote · IV · page 216 · “Men’s courses will foreshadow certain ends, to…",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 04:46",
+   "seq": "th-carol",
+   "as": "th-carol",
+   "platform": "Threads",
+   "ref": "quote-q16",
+   "label": "Quote · IV · page 216 · “Men’s courses will foreshadow certain ends, to…",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 05:03",
+   "seq": "fb-carol",
+   "as": "fb-carol",
+   "platform": "Facebook",
+   "ref": "plate-22",
+   "label": "Picture 22 · page 186 · “How are you?” said one. “How are you?” returned the other",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 05:06",
+   "seq": "th-carol",
+   "as": "th-carol",
+   "platform": "Threads",
+   "ref": "plate-22",
+   "label": "Picture 22 · page 186 · “How are you?” said one. “How are you?” returned the other",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 05:23",
+   "seq": "fb-carol",
+   "as": "fb-carol",
+   "platform": "Facebook",
+   "ref": "IV-6",
+   "label": "IV · part 6 · pages 214–220",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 05:26",
+   "seq": "th-carol",
+   "as": "th-carol",
+   "platform": "Threads",
+   "ref": "IV-6",
+   "label": "IV · part 6 · pages 214–220",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 05:43",
+   "seq": "fb-carol",
+   "as": "fb-carol",
+   "platform": "Facebook",
+   "ref": "IV-5",
+   "label": "IV · part 5 · pages 207–213",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 05:46",
+   "seq": "th-carol",
+   "as": "th-carol",
+   "platform": "Threads",
+   "ref": "IV-5",
+   "label": "IV · part 5 · pages 207–213",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 06:03",
+   "seq": "fb-carol",
+   "as": "fb-carol",
+   "platform": "Facebook",
+   "ref": "IV-4",
+   "label": "IV · part 4 · pages 200–206",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 06:06",
+   "seq": "th-carol",
+   "as": "th-carol",
+   "platform": "Threads",
+   "ref": "IV-4",
+   "label": "IV · part 4 · pages 200–206",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 06:23",
+   "seq": "fb-carol",
+   "as": "fb-carol",
+   "platform": "Facebook",
+   "ref": "IV-3",
+   "label": "IV · part 3 · pages 193–199",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 06:26",
+   "seq": "th-carol",
+   "as": "th-carol",
+   "platform": "Threads",
+   "ref": "IV-3",
+   "label": "IV · part 3 · pages 193–199",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 06:43",
+   "seq": "fb-carol",
+   "as": "fb-carol",
+   "platform": "Facebook",
+   "ref": "IV-2",
+   "label": "IV · part 2 · pages 187–192",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 06:46",
+   "seq": "th-carol",
+   "as": "th-carol",
+   "platform": "Threads",
+   "ref": "IV-2",
+   "label": "IV · part 2 · pages 187–192",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 07:03",
+   "seq": "fb-carol",
+   "as": "fb-carol",
+   "platform": "Facebook",
+   "ref": "IV-1",
+   "label": "IV · part 1 · pages 178–186",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 07:06",
+   "seq": "th-carol",
+   "as": "th-carol",
+   "platform": "Threads",
+   "ref": "IV-1",
+   "label": "IV · part 1 · pages 178–186",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 07:23",
+   "seq": "fb-carol",
+   "as": "fb-carol",
+   "platform": "Facebook",
+   "ref": "plate-21",
+   "label": "Picture 21 · page 176 · Ignorance and Want",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 07:26",
+   "seq": "th-carol",
+   "as": "th-carol",
+   "platform": "Threads",
+   "ref": "plate-21",
+   "label": "Picture 21 · page 176 · Ignorance and Want",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 07:43",
+   "seq": "fb-carol",
+   "as": "fb-carol",
+   "platform": "Facebook",
+   "ref": "quote-q15",
+   "label": "Quote · III · page 175 · “…This boy is Ignorance. This girl is Want.…”",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 07:46",
+   "seq": "th-carol",
+   "as": "th-carol",
+   "platform": "Threads",
+   "ref": "quote-q15",
+   "label": "Quote · III · page 175 · “…This boy is Ignorance. This girl is Want.…”",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 08:00",
+   "seq": "ig-carol",
+   "as": "ig-carol",
+   "platform": "Instagram",
+   "ref": "bm-colophon",
+   "label": "Back matter · About this edition",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 08:00",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "bm-thanks",
+   "label": "Back matter · Thank you for reading",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 08:00",
+   "seq": "tt-carol",
+   "as": "tt-hub",
+   "platform": "TikTok",
+   "ref": "bm-colophon",
+   "label": "Back matter · About this edition",
+   "how": "buffer"
+  },
+  {
+   "at": "2026-11-30 08:03",
+   "seq": "fb-carol",
+   "as": "fb-carol",
+   "platform": "Facebook",
+   "ref": "plate-20",
+   "label": "Picture 20 · page 167 · The way he went after that plump sister in the lace tucker!",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 08:06",
+   "seq": "th-carol",
+   "as": "th-carol",
+   "platform": "Threads",
+   "ref": "plate-20",
+   "label": "Picture 20 · page 167 · The way he went after that plump sister in the lace tucker!",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 08:23",
+   "seq": "fb-carol",
+   "as": "fb-carol",
+   "platform": "Facebook",
+   "ref": "plate-19",
+   "label": "Picture 19 · page 143 · With the pudding",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 08:26",
+   "seq": "th-carol",
+   "as": "th-carol",
+   "platform": "Threads",
+   "ref": "plate-19",
+   "label": "Picture 19 · page 143 · With the pudding",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 08:36",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "bm-whatnext",
+   "label": "Back matter · What happens now",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 08:43",
+   "seq": "fb-carol",
+   "as": "fb-carol",
+   "platform": "Facebook",
+   "ref": "quote-q14",
+   "label": "Quote · III · page 145 · If these shadows remain unaltered by the Future…",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 08:46",
+   "seq": "th-carol",
+   "as": "th-carol",
+   "platform": "Threads",
+   "ref": "quote-q14",
+   "label": "Quote · III · page 145 · If these shadows remain unaltered by the Future…",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 09:03",
+   "seq": "fb-carol",
+   "as": "fb-carol",
+   "platform": "Facebook",
+   "ref": "plate-18",
+   "label": "Picture 18 · page 137 · He had been Tim’s blood-horse all the way from church",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 09:06",
+   "seq": "th-carol",
+   "as": "th-carol",
+   "platform": "Threads",
+   "ref": "plate-18",
+   "label": "Picture 18 · page 137 · He had been Tim’s blood-horse all the way from church",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 09:12",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "bm-timeline-2",
+   "label": "Back matter · The story behind the story (2 of 2)",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 09:15",
+   "seq": "ig-carol",
+   "as": "ig-carol",
+   "platform": "Instagram",
+   "ref": "bm-thanks",
+   "label": "Back matter · Thank you for reading",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 09:15",
+   "seq": "tt-carol",
+   "as": "tt-hub",
+   "platform": "TikTok",
+   "ref": "bm-thanks",
+   "label": "Back matter · Thank you for reading",
+   "how": "buffer"
+  },
+  {
+   "at": "2026-11-30 09:23",
+   "seq": "fb-carol",
+   "as": "fb-carol",
+   "platform": "Facebook",
+   "ref": "plate-17",
+   "label": "Picture 17 · page 124 · There was nothing very cheerful in the climate",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 09:26",
+   "seq": "th-carol",
+   "as": "th-carol",
+   "platform": "Threads",
+   "ref": "plate-17",
+   "label": "Picture 17 · page 124 · There was nothing very cheerful in the climate",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 09:43",
+   "seq": "fb-carol",
+   "as": "fb-carol",
+   "platform": "Facebook",
+   "ref": "quote-q13",
+   "label": "Quote · III · page 145 · “God bless us every one!” said Tiny Tim, the…",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 09:46",
+   "seq": "th-carol",
+   "as": "th-carol",
+   "platform": "Threads",
+   "ref": "quote-q13",
+   "label": "Quote · III · page 145 · “God bless us every one!” said Tiny Tim, the…",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 09:48",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "bm-timeline-1",
+   "label": "Back matter · The story behind the story (1 of 2)",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 10:03",
+   "seq": "fb-carol",
+   "as": "fb-carol",
+   "platform": "Facebook",
+   "ref": "plate-16",
+   "label": "Picture 16 · page 119 · Scrooge’s Third Visitor",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 10:06",
+   "seq": "th-carol",
+   "as": "th-carol",
+   "platform": "Threads",
+   "ref": "plate-16",
+   "label": "Picture 16 · page 119 · Scrooge’s Third Visitor",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 10:23",
+   "seq": "fb-carol",
+   "as": "fb-carol",
+   "platform": "Facebook",
+   "ref": "III-9",
+   "label": "III · part 9 · pages 171–177",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 10:24",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "bm-numbers",
+   "label": "Back matter · Your reading in numbers",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 10:26",
+   "seq": "th-carol",
+   "as": "th-carol",
+   "platform": "Threads",
+   "ref": "III-9",
+   "label": "III · part 9 · pages 171–177",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 10:30",
+   "seq": "ig-carol",
+   "as": "ig-carol",
+   "platform": "Instagram",
+   "ref": "bm-whatnext",
+   "label": "Back matter · What happens now",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 10:30",
+   "seq": "tt-carol",
+   "as": "tt-hub",
+   "platform": "TikTok",
+   "ref": "bm-whatnext",
+   "label": "Back matter · What happens now",
+   "how": "buffer"
+  },
+  {
+   "at": "2026-11-30 10:43",
+   "seq": "fb-carol",
+   "as": "fb-carol",
+   "platform": "Facebook",
+   "ref": "III-8",
+   "label": "III · part 8 · pages 164–170",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 10:46",
+   "seq": "th-carol",
+   "as": "th-carol",
+   "platform": "Threads",
+   "ref": "III-8",
+   "label": "III · part 8 · pages 164–170",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 11:00",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "bm-bookplate",
+   "label": "Back matter · Sign the book",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 11:03",
+   "seq": "fb-carol",
+   "as": "fb-carol",
+   "platform": "Facebook",
+   "ref": "III-7",
+   "label": "III · part 7 · pages 157–163",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 11:06",
+   "seq": "th-carol",
+   "as": "th-carol",
+   "platform": "Threads",
+   "ref": "III-7",
+   "label": "III · part 7 · pages 157–163",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 11:23",
+   "seq": "fb-carol",
+   "as": "fb-carol",
+   "platform": "Facebook",
+   "ref": "III-6",
+   "label": "III · part 6 · pages 150–156",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 11:26",
+   "seq": "th-carol",
+   "as": "th-carol",
+   "platform": "Threads",
+   "ref": "III-6",
+   "label": "III · part 6 · pages 150–156",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 11:36",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "end",
+   "label": "The End",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 11:43",
+   "seq": "fb-carol",
+   "as": "fb-carol",
+   "platform": "Facebook",
+   "ref": "III-5",
+   "label": "III · part 5 · pages 144–149",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 11:45",
+   "seq": "ig-carol",
+   "as": "ig-carol",
+   "platform": "Instagram",
+   "ref": "bm-timeline",
+   "label": "Back matter · The story behind the story",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 11:45",
+   "seq": "tt-carol",
+   "as": "tt-hub",
+   "platform": "TikTok",
+   "ref": "bm-timeline",
+   "label": "Back matter · The story behind the story",
+   "how": "buffer"
+  },
+  {
+   "at": "2026-11-30 11:46",
+   "seq": "th-carol",
+   "as": "th-carol",
+   "platform": "Threads",
+   "ref": "III-5",
+   "label": "III · part 5 · pages 144–149",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 12:03",
+   "seq": "fb-carol",
+   "as": "fb-carol",
+   "platform": "Facebook",
+   "ref": "III-4",
+   "label": "III · part 4 · pages 136–143",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 12:06",
+   "seq": "th-carol",
+   "as": "th-carol",
+   "platform": "Threads",
+   "ref": "III-4",
+   "label": "III · part 4 · pages 136–143",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 12:12",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-242",
+   "label": "Page 242",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 12:23",
+   "seq": "fb-carol",
+   "as": "fb-carol",
+   "platform": "Facebook",
+   "ref": "III-3",
+   "label": "III · part 3 · pages 129–135",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 12:26",
+   "seq": "th-carol",
+   "as": "th-carol",
+   "platform": "Threads",
+   "ref": "III-3",
+   "label": "III · part 3 · pages 129–135",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 12:43",
+   "seq": "fb-carol",
+   "as": "fb-carol",
+   "platform": "Facebook",
+   "ref": "III-2",
+   "label": "III · part 2 · pages 121–128",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 12:46",
+   "seq": "th-carol",
+   "as": "th-carol",
+   "platform": "Threads",
+   "ref": "III-2",
+   "label": "III · part 2 · pages 121–128",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 12:48",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "quote-q24",
+   "label": "Quote · V · page 241 · …And so, as Tiny Tim observed, “God Bless Us…",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 13:00",
+   "seq": "ig-carol",
+   "as": "ig-carol",
+   "platform": "Instagram",
+   "ref": "bm-numbers",
+   "label": "Back matter · Your reading in numbers",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 13:00",
+   "seq": "tt-carol",
+   "as": "tt-hub",
+   "platform": "TikTok",
+   "ref": "bm-numbers",
+   "label": "Back matter · Your reading in numbers",
+   "how": "buffer"
+  },
+  {
+   "at": "2026-11-30 13:03",
+   "seq": "fb-carol",
+   "as": "fb-carol",
+   "platform": "Facebook",
+   "ref": "III-1",
+   "label": "III · part 1 · pages 113–120",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 13:06",
+   "seq": "th-carol",
+   "as": "th-carol",
+   "platform": "Threads",
+   "ref": "III-1",
+   "label": "III · part 1 · pages 113–120",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 13:23",
+   "seq": "fb-carol",
+   "as": "fb-carol",
+   "platform": "Facebook",
+   "ref": "plate-15",
+   "label": "Picture 15 · page 112 · Scrooge extinguishes the first of the three spirits",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 13:24",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-241",
+   "label": "Page 241",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 13:26",
+   "seq": "th-carol",
+   "as": "th-carol",
+   "platform": "Threads",
+   "ref": "plate-15",
+   "label": "Picture 15 · page 112 · Scrooge extinguishes the first of the three spirits",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 13:43",
+   "seq": "fb-carol",
+   "as": "fb-carol",
+   "platform": "Facebook",
+   "ref": "quote-q26",
+   "label": "Quote · II · page 97 · “…Another idol has displaced me; and, if it can…",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 13:46",
+   "seq": "th-carol",
+   "as": "th-carol",
+   "platform": "Threads",
+   "ref": "quote-q26",
+   "label": "Quote · II · page 97 · “…Another idol has displaced me; and, if it can…",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 14:00",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-240",
+   "label": "Page 240",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 14:03",
+   "seq": "fb-carol",
+   "as": "fb-carol",
+   "platform": "Facebook",
+   "ref": "plate-14",
+   "label": "Picture 14 · page 108 · Laden with Christmas toys and presents",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 14:06",
+   "seq": "th-carol",
+   "as": "th-carol",
+   "platform": "Threads",
+   "ref": "plate-14",
+   "label": "Picture 14 · page 108 · Laden with Christmas toys and presents",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 14:15",
+   "seq": "ig-carol",
+   "as": "ig-carol",
+   "platform": "Instagram",
+   "ref": "bm-bookplate",
+   "label": "Back matter · Sign the book",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 14:15",
+   "seq": "tt-carol",
+   "as": "tt-hub",
+   "platform": "TikTok",
+   "ref": "bm-bookplate",
+   "label": "Back matter · Sign the book",
+   "how": "buffer"
+  },
+  {
+   "at": "2026-11-30 14:23",
+   "seq": "fb-carol",
+   "as": "fb-carol",
+   "platform": "Facebook",
+   "ref": "plate-13",
+   "label": "Picture 13 · page 107 · A flushed and boisterous group",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 14:26",
+   "seq": "th-carol",
+   "as": "th-carol",
+   "platform": "Threads",
+   "ref": "plate-13",
+   "label": "Picture 13 · page 107 · A flushed and boisterous group",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 14:36",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-239",
+   "label": "Page 239",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 14:43",
+   "seq": "fb-carol",
+   "as": "fb-carol",
+   "platform": "Facebook",
+   "ref": "quote-q12",
+   "label": "Quote · II · page 97 · “There is nothing on which it is so hard as…",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 14:46",
+   "seq": "th-carol",
+   "as": "th-carol",
+   "platform": "Threads",
+   "ref": "quote-q12",
+   "label": "Quote · II · page 97 · “There is nothing on which it is so hard as…",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 15:03",
+   "seq": "fb-carol",
+   "as": "fb-carol",
+   "platform": "Facebook",
+   "ref": "plate-12",
+   "label": "Picture 12 · page 102 · She left him",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 15:06",
+   "seq": "th-carol",
+   "as": "th-carol",
+   "platform": "Threads",
+   "ref": "plate-12",
+   "label": "Picture 12 · page 102 · She left him",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 15:12",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "plate-27",
+   "label": "Picture 27 · page 238 · Scrooge and Bob Cratchit",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 15:23",
+   "seq": "fb-carol",
+   "as": "fb-carol",
+   "platform": "Facebook",
+   "ref": "plate-11",
+   "label": "Picture 11 · page 92 · Then old Fezziwig stood out to dance with Mrs. Fezziwig",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 15:26",
+   "seq": "th-carol",
+   "as": "th-carol",
+   "platform": "Threads",
+   "ref": "plate-11",
+   "label": "Picture 11 · page 92 · Then old Fezziwig stood out to dance with Mrs. Fezziwig",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 15:30",
+   "seq": "ig-carol",
+   "as": "ig-carol",
+   "platform": "Instagram",
+   "ref": "end",
+   "label": "The End",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 15:30",
+   "seq": "tt-carol",
+   "as": "tt-hub",
+   "platform": "TikTok",
+   "ref": "end",
+   "label": "The End",
+   "how": "buffer"
+  },
+  {
+   "at": "2026-11-30 15:43",
+   "seq": "fb-carol",
+   "as": "fb-carol",
+   "platform": "Facebook",
+   "ref": "quote-q25",
+   "label": "Quote · II · page 69 · “I am the Ghost of Christmas Past.",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 15:46",
+   "seq": "th-carol",
+   "as": "th-carol",
+   "platform": "Threads",
+   "ref": "quote-q25",
+   "label": "Quote · II · page 69 · “I am the Ghost of Christmas Past.",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 15:48",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "plate-26",
+   "label": "Picture 26 · page 237 · “Now, I’ll tell you what, my friend,” said Scrooge",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 16:03",
+   "seq": "fb-carol",
+   "as": "fb-carol",
+   "platform": "Facebook",
+   "ref": "plate-10",
+   "label": "Picture 10 · page 84 · He produced a decanter of curiously light wine",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 16:06",
+   "seq": "th-carol",
+   "as": "th-carol",
+   "platform": "Threads",
+   "ref": "plate-10",
+   "label": "Picture 10 · page 84 · He produced a decanter of curiously light wine",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 16:23",
+   "seq": "fb-carol",
+   "as": "fb-carol",
+   "platform": "Facebook",
+   "ref": "II-6",
+   "label": "II · part 6 · pages 105–112",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 16:24",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-236",
+   "label": "Page 236",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 16:26",
+   "seq": "th-carol",
+   "as": "th-carol",
+   "platform": "Threads",
+   "ref": "II-6",
+   "label": "II · part 6 · pages 105–112",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 16:43",
+   "seq": "fb-carol",
+   "as": "fb-carol",
+   "platform": "Facebook",
+   "ref": "II-5",
+   "label": "II · part 5 · pages 97–104",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 16:45",
+   "seq": "ig-carol",
+   "as": "ig-carol",
+   "platform": "Instagram",
+   "ref": "plate-27",
+   "label": "Picture 27 · page 238 · Scrooge and Bob Cratchit",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 16:45",
+   "seq": "tt-carol",
+   "as": "tt-hub",
+   "platform": "TikTok",
+   "ref": "plate-27",
+   "label": "Picture 27 · page 238 · Scrooge and Bob Cratchit",
+   "how": "buffer"
+  },
+  {
+   "at": "2026-11-30 16:46",
+   "seq": "th-carol",
+   "as": "th-carol",
+   "platform": "Threads",
+   "ref": "II-5",
+   "label": "II · part 5 · pages 97–104",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 17:00",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-235",
+   "label": "Page 235",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 17:03",
+   "seq": "fb-carol",
+   "as": "fb-carol",
+   "platform": "Facebook",
+   "ref": "II-4",
+   "label": "II · part 4 · pages 89–96",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 17:06",
+   "seq": "th-carol",
+   "as": "th-carol",
+   "platform": "Threads",
+   "ref": "II-4",
+   "label": "II · part 4 · pages 89–96",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 17:23",
+   "seq": "fb-carol",
+   "as": "fb-carol",
+   "platform": "Facebook",
+   "ref": "II-3",
+   "label": "II · part 3 · pages 80–88",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 17:26",
+   "seq": "th-carol",
+   "as": "th-carol",
+   "platform": "Threads",
+   "ref": "II-3",
+   "label": "II · part 3 · pages 80–88",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 17:36",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "plate-25",
+   "label": "Picture 25 · page 234 · It’s I, your uncle Scrooge. I have come to dinner",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 17:43",
+   "seq": "fb-carol",
+   "as": "fb-carol",
+   "platform": "Facebook",
+   "ref": "II-2",
+   "label": "II · part 2 · pages 71–79",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 17:46",
+   "seq": "th-carol",
+   "as": "th-carol",
+   "platform": "Threads",
+   "ref": "II-2",
+   "label": "II · part 2 · pages 71–79",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 18:00",
+   "seq": "ig-carol",
+   "as": "ig-carol",
+   "platform": "Instagram",
+   "ref": "quote-q24",
+   "label": "Quote · V · page 241 · …And so, as Tiny Tim observed, “God Bless Us…",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 18:00",
+   "seq": "tt-carol",
+   "as": "tt-hub",
+   "platform": "TikTok",
+   "ref": "quote-q24",
+   "label": "Quote · V · page 241 · …And so, as Tiny Tim observed, “God Bless Us…",
+   "how": "buffer"
+  },
+  {
+   "at": "2026-11-30 18:03",
+   "seq": "fb-carol",
+   "as": "fb-carol",
+   "platform": "Facebook",
+   "ref": "II-1",
+   "label": "II · part 1 · pages 62–70",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 18:06",
+   "seq": "th-carol",
+   "as": "th-carol",
+   "platform": "Threads",
+   "ref": "II-1",
+   "label": "II · part 1 · pages 62–70",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 18:12",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-233",
+   "label": "Page 233",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 18:23",
+   "seq": "fb-carol",
+   "as": "fb-carol",
+   "platform": "Facebook",
+   "ref": "plate-9",
+   "label": "Picture 9 · page 60 · Ghosts of Departed Usurers",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 18:26",
+   "seq": "th-carol",
+   "as": "th-carol",
+   "platform": "Threads",
+   "ref": "plate-9",
+   "label": "Picture 9 · page 60 · Ghosts of Departed Usurers",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 18:43",
+   "seq": "fb-carol",
+   "as": "fb-carol",
+   "platform": "Facebook",
+   "ref": "quote-q09",
+   "label": "Quote · I · page 53 · “Mankind was my business. The common welfare was…",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 18:46",
+   "seq": "th-carol",
+   "as": "th-carol",
+   "platform": "Threads",
+   "ref": "quote-q09",
+   "label": "Quote · I · page 53 · “Mankind was my business. The common welfare was…",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 18:48",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-232",
+   "label": "Page 232",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 19:03",
+   "seq": "fb-carol",
+   "as": "fb-carol",
+   "platform": "Facebook",
+   "ref": "plate-8",
+   "label": "Picture 8 · page 59 · The air was filled with phantoms",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 19:06",
+   "seq": "th-carol",
+   "as": "th-carol",
+   "platform": "Threads",
+   "ref": "plate-8",
+   "label": "Picture 8 · page 59 · The air was filled with phantoms",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 19:15",
+   "seq": "ig-carol",
+   "as": "ig-carol",
+   "platform": "Instagram",
+   "ref": "plate-26",
+   "label": "Picture 26 · page 237 · “Now, I’ll tell you what, my friend,” said Scrooge",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 19:15",
+   "seq": "tt-carol",
+   "as": "tt-hub",
+   "platform": "TikTok",
+   "ref": "plate-26",
+   "label": "Picture 26 · page 237 · “Now, I’ll tell you what, my friend,” said Scrooge",
+   "how": "buffer"
+  },
+  {
+   "at": "2026-11-30 19:23",
+   "seq": "fb-carol",
+   "as": "fb-carol",
+   "platform": "Facebook",
+   "ref": "plate-7",
+   "label": "Picture 7 · page 52 · On the wings of the wind",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 19:24",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-231",
+   "label": "Page 231",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 19:26",
+   "seq": "th-carol",
+   "as": "th-carol",
+   "platform": "Threads",
+   "ref": "plate-7",
+   "label": "Picture 7 · page 52 · On the wings of the wind",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 19:43",
+   "seq": "fb-carol",
+   "as": "fb-carol",
+   "platform": "Facebook",
+   "ref": "quote-q08",
+   "label": "Quote · I · page 48 · “I wear the chain I forged in life,” replied the…",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 19:46",
+   "seq": "th-carol",
+   "as": "th-carol",
+   "platform": "Threads",
+   "ref": "quote-q08",
+   "label": "Quote · I · page 48 · “I wear the chain I forged in life,” replied the…",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 20:00",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-230",
+   "label": "Page 230",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 20:03",
+   "seq": "fb-carol",
+   "as": "fb-carol",
+   "platform": "Facebook",
+   "ref": "plate-6",
+   "label": "Picture 6 · page 43 · Marley’s Ghost",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 20:06",
+   "seq": "th-carol",
+   "as": "th-carol",
+   "platform": "Threads",
+   "ref": "plate-6",
+   "label": "Picture 6 · page 43 · Marley’s Ghost",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 20:23",
+   "seq": "fb-carol",
+   "as": "fb-carol",
+   "platform": "Facebook",
+   "ref": "plate-5",
+   "label": "Picture 5 · page 42 · “How now?” said Scrooge, caustic and cold as ever",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 20:26",
+   "seq": "th-carol",
+   "as": "th-carol",
+   "platform": "Threads",
+   "ref": "plate-5",
+   "label": "Picture 5 · page 42 · “How now?” said Scrooge, caustic and cold as ever",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 20:30",
+   "seq": "ig-carol",
+   "as": "ig-carol",
+   "platform": "Instagram",
+   "ref": "quote-q21",
+   "label": "Quote · V · page 223 · “…A merry Christmas to everybody! A happy new…",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 20:30",
+   "seq": "tt-carol",
+   "as": "tt-hub",
+   "platform": "TikTok",
+   "ref": "quote-q21",
+   "label": "Quote · V · page 223 · “…A merry Christmas to everybody! A happy new…",
+   "how": "buffer"
+  },
+  {
+   "at": "2026-11-30 20:36",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-229",
+   "label": "Page 229",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 20:43",
+   "seq": "fb-carol",
+   "as": "fb-carol",
+   "platform": "Facebook",
+   "ref": "quote-q05",
+   "label": "Quote · I · page 13 · “Bah!” said Scrooge. “Humbug!”",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 20:46",
+   "seq": "th-carol",
+   "as": "th-carol",
+   "platform": "Threads",
+   "ref": "quote-q05",
+   "label": "Quote · I · page 13 · “Bah!” said Scrooge. “Humbug!”",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 21:03",
+   "seq": "fb-carol",
+   "as": "fb-carol",
+   "platform": "Facebook",
+   "ref": "plate-4",
+   "label": "Picture 4 · page 37 · Nobody under the bed; nobody in the closet",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 21:06",
+   "seq": "th-carol",
+   "as": "th-carol",
+   "platform": "Threads",
+   "ref": "plate-4",
+   "label": "Picture 4 · page 37 · Nobody under the bed; nobody in the closet",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 21:12",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-228",
+   "label": "Page 228",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 21:23",
+   "seq": "fb-carol",
+   "as": "fb-carol",
+   "platform": "Facebook",
+   "ref": "plate-3",
+   "label": "Picture 3 · page 30 · Bob Cratchit went down a slide on Cornhill",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 21:26",
+   "seq": "th-carol",
+   "as": "th-carol",
+   "platform": "Threads",
+   "ref": "plate-3",
+   "label": "Picture 3 · page 30 · Bob Cratchit went down a slide on Cornhill",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 21:43",
+   "seq": "fb-carol",
+   "as": "fb-carol",
+   "platform": "Facebook",
+   "ref": "quote-q02",
+   "label": "Quote · I · page 6 · Marley was dead, to begin with. There is no…",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 21:45",
+   "seq": "ig-carol",
+   "as": "ig-carol",
+   "platform": "Instagram",
+   "ref": "plate-25",
+   "label": "Picture 25 · page 234 · It’s I, your uncle Scrooge. I have come to dinner",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 21:45",
+   "seq": "tt-carol",
+   "as": "tt-hub",
+   "platform": "TikTok",
+   "ref": "plate-25",
+   "label": "Picture 25 · page 234 · It’s I, your uncle Scrooge. I have come to dinner",
+   "how": "buffer"
+  },
+  {
+   "at": "2026-11-30 21:46",
+   "seq": "th-carol",
+   "as": "th-carol",
+   "platform": "Threads",
+   "ref": "quote-q02",
+   "label": "Quote · I · page 6 · Marley was dead, to begin with. There is no…",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 21:48",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-227",
+   "label": "Page 227",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 22:03",
+   "seq": "fb-carol",
+   "as": "fb-carol",
+   "platform": "Facebook",
+   "ref": "plate-2",
+   "label": "Picture 2 · page 20 · They were portly gentlemen",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 22:06",
+   "seq": "th-carol",
+   "as": "th-carol",
+   "platform": "Threads",
+   "ref": "plate-2",
+   "label": "Picture 2 · page 20 · They were portly gentlemen",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 22:23",
+   "seq": "fb-carol",
+   "as": "fb-carol",
+   "platform": "Facebook",
+   "ref": "I-6",
+   "label": "I · part 6 · pages 53–61",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 22:24",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-226",
+   "label": "Page 226",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 22:26",
+   "seq": "th-carol",
+   "as": "th-carol",
+   "platform": "Threads",
+   "ref": "I-6",
+   "label": "I · part 6 · pages 53–61",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 22:43",
+   "seq": "fb-carol",
+   "as": "fb-carol",
+   "platform": "Facebook",
+   "ref": "I-5",
+   "label": "I · part 5 · pages 44–52",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 22:46",
+   "seq": "th-carol",
+   "as": "th-carol",
+   "platform": "Threads",
+   "ref": "I-5",
+   "label": "I · part 5 · pages 44–52",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 23:03",
+   "seq": "fb-carol",
+   "as": "fb-carol",
+   "platform": "Facebook",
+   "ref": "I-4",
+   "label": "I · part 4 · pages 35–43",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 23:06",
+   "seq": "th-carol",
+   "as": "th-carol",
+   "platform": "Threads",
+   "ref": "I-4",
+   "label": "I · part 4 · pages 35–43",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 23:23",
+   "seq": "fb-carol",
+   "as": "fb-carol",
+   "platform": "Facebook",
+   "ref": "I-3",
+   "label": "I · part 3 · pages 26–34",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 23:26",
+   "seq": "th-carol",
+   "as": "th-carol",
+   "platform": "Threads",
+   "ref": "I-3",
+   "label": "I · part 3 · pages 26–34",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 23:43",
+   "seq": "fb-carol",
+   "as": "fb-carol",
+   "platform": "Facebook",
+   "ref": "I-2",
+   "label": "I · part 2 · pages 16–25",
+   "how": "job"
+  },
+  {
+   "at": "2026-11-30 23:46",
+   "seq": "th-carol",
+   "as": "th-carol",
+   "platform": "Threads",
+   "ref": "I-2",
+   "label": "I · part 2 · pages 16–25",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-01 00:03",
+   "seq": "fb-carol",
+   "as": "fb-carol",
+   "platform": "Facebook",
+   "ref": "I-1",
+   "label": "I · part 1 · pages 6–15",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-01 00:06",
+   "seq": "th-carol",
+   "as": "th-carol",
+   "platform": "Threads",
+   "ref": "I-1",
+   "label": "I · part 1 · pages 6–15",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-01 00:23",
+   "seq": "fb-carol",
+   "as": "fb-carol",
+   "platform": "Facebook",
+   "ref": "preface",
+   "label": "Preface · pages 2–5",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-01 00:26",
+   "seq": "th-carol",
+   "as": "th-carol",
+   "platform": "Threads",
+   "ref": "preface",
+   "label": "Preface · pages 2–5",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-01 00:43",
+   "seq": "fb-carol",
+   "as": "fb-carol",
+   "platform": "Facebook",
+   "ref": "quote-q01",
+   "label": "Quote · Preface · page 4 · I have endeavoured in this Ghostly little book…",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-01 00:46",
+   "seq": "th-carol",
+   "as": "th-carol",
+   "platform": "Threads",
+   "ref": "quote-q01",
+   "label": "Quote · Preface · page 4 · I have endeavoured in this Ghostly little book…",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-01 01:03",
+   "seq": "fb-carol",
+   "as": "fb-carol",
+   "platform": "Facebook",
+   "ref": "plate-1",
+   "label": "Picture 1 · page 1 · Mr. Fezziwig’s Ball",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-01 01:06",
+   "seq": "th-carol",
+   "as": "th-carol",
+   "platform": "Threads",
+   "ref": "plate-1",
+   "label": "Picture 1 · page 1 · Mr. Fezziwig’s Ball",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-01 01:23",
+   "seq": "fb-carol",
+   "as": "fb-carol",
+   "platform": "Facebook",
+   "ref": "pin-contents",
+   "label": "Pinned · contents",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-01 01:26",
+   "seq": "th-carol",
+   "as": "th-carol",
+   "platform": "Threads",
+   "ref": "pin-contents",
+   "label": "Pinned · contents",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-01 01:43",
+   "seq": "fb-carol",
+   "as": "fb-carol",
+   "platform": "Facebook",
+   "ref": "pin-howto",
+   "label": "Pinned · how to read",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-01 01:46",
+   "seq": "th-carol",
+   "as": "th-carol",
+   "platform": "Threads",
+   "ref": "pin-howto",
+   "label": "Pinned · how to read",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-01 02:03",
+   "seq": "fb-carol",
+   "as": "fb-carol",
+   "platform": "Facebook",
+   "ref": "pin-cover",
+   "label": "Pinned · cover",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-01 02:06",
+   "seq": "th-carol",
+   "as": "th-carol",
+   "platform": "Threads",
+   "ref": "pin-cover",
+   "label": "Pinned · cover",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-01 08:00",
+   "seq": "ig-carol",
+   "as": "ig-carol",
+   "platform": "Instagram",
+   "ref": "quote-q20",
+   "label": "Quote · V · page 223 · “I am as light as a feather, I am as happy as an…",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-01 08:00",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-225",
+   "label": "Page 225",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-01 08:00",
+   "seq": "tt-carol",
+   "as": "tt-hub",
+   "platform": "TikTok",
+   "ref": "quote-q20",
+   "label": "Quote · V · page 223 · “I am as light as a feather, I am as happy as an…",
+   "how": "buffer"
+  },
+  {
+   "at": "2026-12-01 08:36",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-224",
+   "label": "Page 224",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-01 09:12",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "quote-q21",
+   "label": "Quote · V · page 223 · “…A merry Christmas to everybody! A happy new…",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-01 09:15",
+   "seq": "ig-carol",
+   "as": "ig-carol",
+   "platform": "Instagram",
+   "ref": "V-3",
+   "label": "V · part 3 · pages 236–242",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-01 09:15",
+   "seq": "tt-carol",
+   "as": "tt-hub",
+   "platform": "TikTok",
+   "ref": "V-3",
+   "label": "V · part 3 · pages 236–242",
+   "how": "buffer"
+  },
+  {
+   "at": "2026-12-01 09:48",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "quote-q20",
+   "label": "Quote · V · page 223 · “I am as light as a feather, I am as happy as an…",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-01 10:24",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-223",
+   "label": "Page 223",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-01 10:30",
+   "seq": "ig-carol",
+   "as": "ig-carol",
+   "platform": "Instagram",
+   "ref": "V-2",
+   "label": "V · part 2 · pages 229–235",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-01 10:30",
+   "seq": "tt-carol",
+   "as": "tt-hub",
+   "platform": "TikTok",
+   "ref": "V-2",
+   "label": "V · part 2 · pages 229–235",
+   "how": "buffer"
+  },
+  {
+   "at": "2026-12-01 11:00",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-222",
+   "label": "Page 222",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-01 11:36",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-221",
+   "label": "Page 221",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-01 11:45",
+   "seq": "ig-carol",
+   "as": "ig-carol",
+   "platform": "Instagram",
+   "ref": "V-1",
+   "label": "V · part 1 · pages 221–228",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-01 11:45",
+   "seq": "tt-carol",
+   "as": "tt-hub",
+   "platform": "TikTok",
+   "ref": "V-1",
+   "label": "V · part 1 · pages 221–228",
+   "how": "buffer"
+  },
+  {
+   "at": "2026-12-01 12:12",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-220",
+   "label": "Page 220",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-01 12:48",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "quote-q18",
+   "label": "Quote · IV · page 219 · “…I will honour Christmas in my heart, and try…",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-01 13:00",
+   "seq": "ig-carol",
+   "as": "ig-carol",
+   "platform": "Instagram",
+   "ref": "quote-q18",
+   "label": "Quote · IV · page 219 · “…I will honour Christmas in my heart, and try…",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-01 13:00",
+   "seq": "tt-carol",
+   "as": "tt-hub",
+   "platform": "TikTok",
+   "ref": "quote-q18",
+   "label": "Quote · IV · page 219 · “…I will honour Christmas in my heart, and try…",
+   "how": "buffer"
+  },
+  {
+   "at": "2026-12-01 13:24",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-219",
+   "label": "Page 219",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-01 14:00",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "plate-24",
+   "label": "Picture 24 · page 218 · The Last of the Spirits",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-01 14:15",
+   "seq": "ig-carol",
+   "as": "ig-carol",
+   "platform": "Instagram",
+   "ref": "plate-24",
+   "label": "Picture 24 · page 218 · The Last of the Spirits",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-01 14:15",
+   "seq": "tt-carol",
+   "as": "tt-hub",
+   "platform": "TikTok",
+   "ref": "plate-24",
+   "label": "Picture 24 · page 218 · The Last of the Spirits",
+   "how": "buffer"
+  },
+  {
+   "at": "2026-12-01 14:36",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "quote-q17",
+   "label": "Quote · IV · page 217 · “…I am not the man I was.…”",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-01 15:12",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-217",
+   "label": "Page 217",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-01 15:30",
+   "seq": "ig-carol",
+   "as": "ig-carol",
+   "platform": "Instagram",
+   "ref": "quote-q17",
+   "label": "Quote · IV · page 217 · “…I am not the man I was.…”",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-01 15:30",
+   "seq": "tt-carol",
+   "as": "tt-hub",
+   "platform": "TikTok",
+   "ref": "quote-q17",
+   "label": "Quote · IV · page 217 · “…I am not the man I was.…”",
+   "how": "buffer"
+  },
+  {
+   "at": "2026-12-01 15:48",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "quote-q16",
+   "label": "Quote · IV · page 216 · “Men’s courses will foreshadow certain ends, to…",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-01 16:24",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-216",
+   "label": "Page 216",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-01 16:45",
+   "seq": "ig-carol",
+   "as": "ig-carol",
+   "platform": "Instagram",
+   "ref": "plate-23",
+   "label": "Picture 23 · page 197 · “What do you call this?” said Joe. “Bed-curtains!”",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-01 16:45",
+   "seq": "tt-carol",
+   "as": "tt-hub",
+   "platform": "TikTok",
+   "ref": "plate-23",
+   "label": "Picture 23 · page 197 · “What do you call this?” said Joe. “Bed-curtains!”",
+   "how": "buffer"
+  },
+  {
+   "at": "2026-12-01 17:00",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-215",
+   "label": "Page 215",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-01 17:36",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-214",
+   "label": "Page 214",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-01 18:00",
+   "seq": "ig-carol",
+   "as": "ig-carol",
+   "platform": "Instagram",
+   "ref": "quote-q16",
+   "label": "Quote · IV · page 216 · “Men’s courses will foreshadow certain ends, to…",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-01 18:00",
+   "seq": "tt-carol",
+   "as": "tt-hub",
+   "platform": "TikTok",
+   "ref": "quote-q16",
+   "label": "Quote · IV · page 216 · “Men’s courses will foreshadow certain ends, to…",
+   "how": "buffer"
+  },
+  {
+   "at": "2026-12-01 18:12",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-213",
+   "label": "Page 213",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-01 18:48",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-212",
+   "label": "Page 212",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-01 19:15",
+   "seq": "ig-carol",
+   "as": "ig-carol",
+   "platform": "Instagram",
+   "ref": "plate-22",
+   "label": "Picture 22 · page 186 · “How are you?” said one. “How are you?” returned the other",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-01 19:15",
+   "seq": "tt-carol",
+   "as": "tt-hub",
+   "platform": "TikTok",
+   "ref": "plate-22",
+   "label": "Picture 22 · page 186 · “How are you?” said one. “How are you?” returned the other",
+   "how": "buffer"
+  },
+  {
+   "at": "2026-12-01 19:24",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-211",
+   "label": "Page 211",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-01 20:00",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-210",
+   "label": "Page 210",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-01 20:30",
+   "seq": "ig-carol",
+   "as": "ig-carol",
+   "platform": "Instagram",
+   "ref": "IV-6",
+   "label": "IV · part 6 · pages 214–220",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-01 20:30",
+   "seq": "tt-carol",
+   "as": "tt-hub",
+   "platform": "TikTok",
+   "ref": "IV-6",
+   "label": "IV · part 6 · pages 214–220",
+   "how": "buffer"
+  },
+  {
+   "at": "2026-12-01 20:36",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-209",
+   "label": "Page 209",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-01 21:12",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-208",
+   "label": "Page 208",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-01 21:45",
+   "seq": "ig-carol",
+   "as": "ig-carol",
+   "platform": "Instagram",
+   "ref": "IV-5",
+   "label": "IV · part 5 · pages 207–213",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-01 21:45",
+   "seq": "tt-carol",
+   "as": "tt-hub",
+   "platform": "TikTok",
+   "ref": "IV-5",
+   "label": "IV · part 5 · pages 207–213",
+   "how": "buffer"
+  },
+  {
+   "at": "2026-12-01 21:48",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-207",
+   "label": "Page 207",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-01 22:24",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-206",
+   "label": "Page 206",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-02 08:00",
+   "seq": "ig-carol",
+   "as": "ig-carol",
+   "platform": "Instagram",
+   "ref": "IV-4",
+   "label": "IV · part 4 · pages 200–206",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-02 08:00",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-205",
+   "label": "Page 205",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-02 08:00",
+   "seq": "tt-carol",
+   "as": "tt-hub",
+   "platform": "TikTok",
+   "ref": "IV-4",
+   "label": "IV · part 4 · pages 200–206",
+   "how": "buffer"
+  },
+  {
+   "at": "2026-12-02 08:36",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-204",
+   "label": "Page 204",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-02 09:12",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-203",
+   "label": "Page 203",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-02 09:15",
+   "seq": "ig-carol",
+   "as": "ig-carol",
+   "platform": "Instagram",
+   "ref": "IV-3",
+   "label": "IV · part 3 · pages 193–199",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-02 09:15",
+   "seq": "tt-carol",
+   "as": "tt-hub",
+   "platform": "TikTok",
+   "ref": "IV-3",
+   "label": "IV · part 3 · pages 193–199",
+   "how": "buffer"
+  },
+  {
+   "at": "2026-12-02 09:48",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-202",
+   "label": "Page 202",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-02 10:24",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-201",
+   "label": "Page 201",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-02 10:30",
+   "seq": "ig-carol",
+   "as": "ig-carol",
+   "platform": "Instagram",
+   "ref": "IV-2",
+   "label": "IV · part 2 · pages 187–192",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-02 10:30",
+   "seq": "tt-carol",
+   "as": "tt-hub",
+   "platform": "TikTok",
+   "ref": "IV-2",
+   "label": "IV · part 2 · pages 187–192",
+   "how": "buffer"
+  },
+  {
+   "at": "2026-12-02 11:00",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-200",
+   "label": "Page 200",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-02 11:36",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-199",
+   "label": "Page 199",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-02 11:45",
+   "seq": "ig-carol",
+   "as": "ig-carol",
+   "platform": "Instagram",
+   "ref": "IV-1",
+   "label": "IV · part 1 · pages 178–186",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-02 11:45",
+   "seq": "tt-carol",
+   "as": "tt-hub",
+   "platform": "TikTok",
+   "ref": "IV-1",
+   "label": "IV · part 1 · pages 178–186",
+   "how": "buffer"
+  },
+  {
+   "at": "2026-12-02 12:12",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-198",
+   "label": "Page 198",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-02 12:48",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "plate-23",
+   "label": "Picture 23 · page 197 · “What do you call this?” said Joe. “Bed-curtains!”",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-02 13:00",
+   "seq": "ig-carol",
+   "as": "ig-carol",
+   "platform": "Instagram",
+   "ref": "plate-21",
+   "label": "Picture 21 · page 176 · Ignorance and Want",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-02 13:00",
+   "seq": "tt-carol",
+   "as": "tt-hub",
+   "platform": "TikTok",
+   "ref": "plate-21",
+   "label": "Picture 21 · page 176 · Ignorance and Want",
+   "how": "buffer"
+  },
+  {
+   "at": "2026-12-02 13:24",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-196",
+   "label": "Page 196",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-02 14:00",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-195",
+   "label": "Page 195",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-02 14:15",
+   "seq": "ig-carol",
+   "as": "ig-carol",
+   "platform": "Instagram",
+   "ref": "quote-q15",
+   "label": "Quote · III · page 175 · “…This boy is Ignorance. This girl is Want.…”",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-02 14:15",
+   "seq": "tt-carol",
+   "as": "tt-hub",
+   "platform": "TikTok",
+   "ref": "quote-q15",
+   "label": "Quote · III · page 175 · “…This boy is Ignorance. This girl is Want.…”",
+   "how": "buffer"
+  },
+  {
+   "at": "2026-12-02 14:36",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-194",
+   "label": "Page 194",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-02 15:12",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-193",
+   "label": "Page 193",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-02 15:30",
+   "seq": "ig-carol",
+   "as": "ig-carol",
+   "platform": "Instagram",
+   "ref": "plate-20",
+   "label": "Picture 20 · page 167 · The way he went after that plump sister in the lace tucker!",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-02 15:30",
+   "seq": "tt-carol",
+   "as": "tt-hub",
+   "platform": "TikTok",
+   "ref": "plate-20",
+   "label": "Picture 20 · page 167 · The way he went after that plump sister in the lace tucker!",
+   "how": "buffer"
+  },
+  {
+   "at": "2026-12-02 15:48",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-192",
+   "label": "Page 192",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-02 16:24",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-191",
+   "label": "Page 191",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-02 16:45",
+   "seq": "ig-carol",
+   "as": "ig-carol",
+   "platform": "Instagram",
+   "ref": "plate-19",
+   "label": "Picture 19 · page 143 · With the pudding",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-02 16:45",
+   "seq": "tt-carol",
+   "as": "tt-hub",
+   "platform": "TikTok",
+   "ref": "plate-19",
+   "label": "Picture 19 · page 143 · With the pudding",
+   "how": "buffer"
+  },
+  {
+   "at": "2026-12-02 17:00",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-190",
+   "label": "Page 190",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-02 17:36",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-189",
+   "label": "Page 189",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-02 18:00",
+   "seq": "ig-carol",
+   "as": "ig-carol",
+   "platform": "Instagram",
+   "ref": "quote-q14",
+   "label": "Quote · III · page 145 · If these shadows remain unaltered by the Future…",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-02 18:00",
+   "seq": "tt-carol",
+   "as": "tt-hub",
+   "platform": "TikTok",
+   "ref": "quote-q14",
+   "label": "Quote · III · page 145 · If these shadows remain unaltered by the Future…",
+   "how": "buffer"
+  },
+  {
+   "at": "2026-12-02 18:12",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-188",
+   "label": "Page 188",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-02 18:48",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-187",
+   "label": "Page 187",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-02 19:15",
+   "seq": "ig-carol",
+   "as": "ig-carol",
+   "platform": "Instagram",
+   "ref": "plate-18",
+   "label": "Picture 18 · page 137 · He had been Tim’s blood-horse all the way from church",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-02 19:15",
+   "seq": "tt-carol",
+   "as": "tt-hub",
+   "platform": "TikTok",
+   "ref": "plate-18",
+   "label": "Picture 18 · page 137 · He had been Tim’s blood-horse all the way from church",
+   "how": "buffer"
+  },
+  {
+   "at": "2026-12-02 19:24",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "plate-22",
+   "label": "Picture 22 · page 186 · “How are you?” said one. “How are you?” returned the other",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-02 20:00",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-185",
+   "label": "Page 185",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-02 20:30",
+   "seq": "ig-carol",
+   "as": "ig-carol",
+   "platform": "Instagram",
+   "ref": "plate-17",
+   "label": "Picture 17 · page 124 · There was nothing very cheerful in the climate",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-02 20:30",
+   "seq": "tt-carol",
+   "as": "tt-hub",
+   "platform": "TikTok",
+   "ref": "plate-17",
+   "label": "Picture 17 · page 124 · There was nothing very cheerful in the climate",
+   "how": "buffer"
+  },
+  {
+   "at": "2026-12-02 20:36",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-184",
+   "label": "Page 184",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-02 21:12",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-183",
+   "label": "Page 183",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-02 21:45",
+   "seq": "ig-carol",
+   "as": "ig-carol",
+   "platform": "Instagram",
+   "ref": "quote-q13",
+   "label": "Quote · III · page 145 · “God bless us every one!” said Tiny Tim, the…",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-02 21:45",
+   "seq": "tt-carol",
+   "as": "tt-hub",
+   "platform": "TikTok",
+   "ref": "quote-q13",
+   "label": "Quote · III · page 145 · “God bless us every one!” said Tiny Tim, the…",
+   "how": "buffer"
+  },
+  {
+   "at": "2026-12-02 21:48",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-182",
+   "label": "Page 182",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-02 22:24",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-181",
+   "label": "Page 181",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-03 08:00",
+   "seq": "ig-carol",
+   "as": "ig-carol",
+   "platform": "Instagram",
+   "ref": "plate-16",
+   "label": "Picture 16 · page 119 · Scrooge’s Third Visitor",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-03 08:00",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-180",
+   "label": "Page 180",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-03 08:00",
+   "seq": "tt-carol",
+   "as": "tt-hub",
+   "platform": "TikTok",
+   "ref": "plate-16",
+   "label": "Picture 16 · page 119 · Scrooge’s Third Visitor",
+   "how": "buffer"
+  },
+  {
+   "at": "2026-12-03 08:36",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-179",
+   "label": "Page 179",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-03 09:12",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-178",
+   "label": "Page 178",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-03 09:15",
+   "seq": "ig-carol",
+   "as": "ig-carol",
+   "platform": "Instagram",
+   "ref": "III-9",
+   "label": "III · part 9 · pages 171–177",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-03 09:15",
+   "seq": "tt-carol",
+   "as": "tt-hub",
+   "platform": "TikTok",
+   "ref": "III-9",
+   "label": "III · part 9 · pages 171–177",
+   "how": "buffer"
+  },
+  {
+   "at": "2026-12-03 09:48",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-177",
+   "label": "Page 177",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-03 10:24",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "plate-21",
+   "label": "Picture 21 · page 176 · Ignorance and Want",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-03 10:30",
+   "seq": "ig-carol",
+   "as": "ig-carol",
+   "platform": "Instagram",
+   "ref": "III-8",
+   "label": "III · part 8 · pages 164–170",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-03 10:30",
+   "seq": "tt-carol",
+   "as": "tt-hub",
+   "platform": "TikTok",
+   "ref": "III-8",
+   "label": "III · part 8 · pages 164–170",
+   "how": "buffer"
+  },
+  {
+   "at": "2026-12-03 11:00",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "quote-q15",
+   "label": "Quote · III · page 175 · “…This boy is Ignorance. This girl is Want.…”",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-03 11:36",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-175",
+   "label": "Page 175",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-03 11:45",
+   "seq": "ig-carol",
+   "as": "ig-carol",
+   "platform": "Instagram",
+   "ref": "III-7",
+   "label": "III · part 7 · pages 157–163",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-03 11:45",
+   "seq": "tt-carol",
+   "as": "tt-hub",
+   "platform": "TikTok",
+   "ref": "III-7",
+   "label": "III · part 7 · pages 157–163",
+   "how": "buffer"
+  },
+  {
+   "at": "2026-12-03 12:12",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-174",
+   "label": "Page 174",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-03 12:48",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-173",
+   "label": "Page 173",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-03 13:00",
+   "seq": "ig-carol",
+   "as": "ig-carol",
+   "platform": "Instagram",
+   "ref": "III-6",
+   "label": "III · part 6 · pages 150–156",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-03 13:00",
+   "seq": "tt-carol",
+   "as": "tt-hub",
+   "platform": "TikTok",
+   "ref": "III-6",
+   "label": "III · part 6 · pages 150–156",
+   "how": "buffer"
+  },
+  {
+   "at": "2026-12-03 13:24",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-172",
+   "label": "Page 172",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-03 14:00",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-171",
+   "label": "Page 171",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-03 14:15",
+   "seq": "ig-carol",
+   "as": "ig-carol",
+   "platform": "Instagram",
+   "ref": "III-5",
+   "label": "III · part 5 · pages 144–149",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-03 14:15",
+   "seq": "tt-carol",
+   "as": "tt-hub",
+   "platform": "TikTok",
+   "ref": "III-5",
+   "label": "III · part 5 · pages 144–149",
+   "how": "buffer"
+  },
+  {
+   "at": "2026-12-03 14:36",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-170",
+   "label": "Page 170",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-03 15:12",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-169",
+   "label": "Page 169",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-03 15:30",
+   "seq": "ig-carol",
+   "as": "ig-carol",
+   "platform": "Instagram",
+   "ref": "III-4",
+   "label": "III · part 4 · pages 136–143",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-03 15:30",
+   "seq": "tt-carol",
+   "as": "tt-hub",
+   "platform": "TikTok",
+   "ref": "III-4",
+   "label": "III · part 4 · pages 136–143",
+   "how": "buffer"
+  },
+  {
+   "at": "2026-12-03 15:48",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-168",
+   "label": "Page 168",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-03 16:24",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "plate-20",
+   "label": "Picture 20 · page 167 · The way he went after that plump sister in the lace tucker!",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-03 16:45",
+   "seq": "ig-carol",
+   "as": "ig-carol",
+   "platform": "Instagram",
+   "ref": "III-3",
+   "label": "III · part 3 · pages 129–135",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-03 16:45",
+   "seq": "tt-carol",
+   "as": "tt-hub",
+   "platform": "TikTok",
+   "ref": "III-3",
+   "label": "III · part 3 · pages 129–135",
+   "how": "buffer"
+  },
+  {
+   "at": "2026-12-03 17:00",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-166",
+   "label": "Page 166",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-03 17:36",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-165",
+   "label": "Page 165",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-03 18:00",
+   "seq": "ig-carol",
+   "as": "ig-carol",
+   "platform": "Instagram",
+   "ref": "III-2",
+   "label": "III · part 2 · pages 121–128",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-03 18:00",
+   "seq": "tt-carol",
+   "as": "tt-hub",
+   "platform": "TikTok",
+   "ref": "III-2",
+   "label": "III · part 2 · pages 121–128",
+   "how": "buffer"
+  },
+  {
+   "at": "2026-12-03 18:12",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-164",
+   "label": "Page 164",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-03 18:48",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-163",
+   "label": "Page 163",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-03 19:15",
+   "seq": "ig-carol",
+   "as": "ig-carol",
+   "platform": "Instagram",
+   "ref": "III-1",
+   "label": "III · part 1 · pages 113–120",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-03 19:15",
+   "seq": "tt-carol",
+   "as": "tt-hub",
+   "platform": "TikTok",
+   "ref": "III-1",
+   "label": "III · part 1 · pages 113–120",
+   "how": "buffer"
+  },
+  {
+   "at": "2026-12-03 19:24",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-162",
+   "label": "Page 162",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-03 20:00",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-161",
+   "label": "Page 161",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-03 20:30",
+   "seq": "ig-carol",
+   "as": "ig-carol",
+   "platform": "Instagram",
+   "ref": "plate-15",
+   "label": "Picture 15 · page 112 · Scrooge extinguishes the first of the three spirits",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-03 20:30",
+   "seq": "tt-carol",
+   "as": "tt-hub",
+   "platform": "TikTok",
+   "ref": "plate-15",
+   "label": "Picture 15 · page 112 · Scrooge extinguishes the first of the three spirits",
+   "how": "buffer"
+  },
+  {
+   "at": "2026-12-03 20:36",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-160",
+   "label": "Page 160",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-03 21:12",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-159",
+   "label": "Page 159",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-03 21:45",
+   "seq": "ig-carol",
+   "as": "ig-carol",
+   "platform": "Instagram",
+   "ref": "quote-q26",
+   "label": "Quote · II · page 97 · “…Another idol has displaced me; and, if it can…",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-03 21:45",
+   "seq": "tt-carol",
+   "as": "tt-hub",
+   "platform": "TikTok",
+   "ref": "quote-q26",
+   "label": "Quote · II · page 97 · “…Another idol has displaced me; and, if it can…",
+   "how": "buffer"
+  },
+  {
+   "at": "2026-12-03 21:48",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-158",
+   "label": "Page 158",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-03 22:24",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-157",
+   "label": "Page 157",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-04 08:00",
+   "seq": "ig-carol",
+   "as": "ig-carol",
+   "platform": "Instagram",
+   "ref": "plate-14",
+   "label": "Picture 14 · page 108 · Laden with Christmas toys and presents",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-04 08:00",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-156",
+   "label": "Page 156",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-04 08:00",
+   "seq": "tt-carol",
+   "as": "tt-hub",
+   "platform": "TikTok",
+   "ref": "plate-14",
+   "label": "Picture 14 · page 108 · Laden with Christmas toys and presents",
+   "how": "buffer"
+  },
+  {
+   "at": "2026-12-04 08:36",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-155",
+   "label": "Page 155",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-04 09:12",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-154",
+   "label": "Page 154",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-04 09:15",
+   "seq": "ig-carol",
+   "as": "ig-carol",
+   "platform": "Instagram",
+   "ref": "plate-13",
+   "label": "Picture 13 · page 107 · A flushed and boisterous group",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-04 09:15",
+   "seq": "tt-carol",
+   "as": "tt-hub",
+   "platform": "TikTok",
+   "ref": "plate-13",
+   "label": "Picture 13 · page 107 · A flushed and boisterous group",
+   "how": "buffer"
+  },
+  {
+   "at": "2026-12-04 09:48",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-153",
+   "label": "Page 153",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-04 10:24",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-152",
+   "label": "Page 152",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-04 10:30",
+   "seq": "ig-carol",
+   "as": "ig-carol",
+   "platform": "Instagram",
+   "ref": "quote-q12",
+   "label": "Quote · II · page 97 · “There is nothing on which it is so hard as…",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-04 10:30",
+   "seq": "tt-carol",
+   "as": "tt-hub",
+   "platform": "TikTok",
+   "ref": "quote-q12",
+   "label": "Quote · II · page 97 · “There is nothing on which it is so hard as…",
+   "how": "buffer"
+  },
+  {
+   "at": "2026-12-04 11:00",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-151",
+   "label": "Page 151",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-04 11:36",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-150",
+   "label": "Page 150",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-04 11:45",
+   "seq": "ig-carol",
+   "as": "ig-carol",
+   "platform": "Instagram",
+   "ref": "plate-12",
+   "label": "Picture 12 · page 102 · She left him",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-04 11:45",
+   "seq": "tt-carol",
+   "as": "tt-hub",
+   "platform": "TikTok",
+   "ref": "plate-12",
+   "label": "Picture 12 · page 102 · She left him",
+   "how": "buffer"
+  },
+  {
+   "at": "2026-12-04 12:12",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-149",
+   "label": "Page 149",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-04 12:48",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-148",
+   "label": "Page 148",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-04 13:00",
+   "seq": "ig-carol",
+   "as": "ig-carol",
+   "platform": "Instagram",
+   "ref": "plate-11",
+   "label": "Picture 11 · page 92 · Then old Fezziwig stood out to dance with Mrs. Fezziwig",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-04 13:00",
+   "seq": "tt-carol",
+   "as": "tt-hub",
+   "platform": "TikTok",
+   "ref": "plate-11",
+   "label": "Picture 11 · page 92 · Then old Fezziwig stood out to dance with Mrs. Fezziwig",
+   "how": "buffer"
+  },
+  {
+   "at": "2026-12-04 13:24",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-147",
+   "label": "Page 147",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-04 14:00",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-146",
+   "label": "Page 146",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-04 14:15",
+   "seq": "ig-carol",
+   "as": "ig-carol",
+   "platform": "Instagram",
+   "ref": "quote-q25",
+   "label": "Quote · II · page 69 · “I am the Ghost of Christmas Past.",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-04 14:15",
+   "seq": "tt-carol",
+   "as": "tt-hub",
+   "platform": "TikTok",
+   "ref": "quote-q25",
+   "label": "Quote · II · page 69 · “I am the Ghost of Christmas Past.",
+   "how": "buffer"
+  },
+  {
+   "at": "2026-12-04 14:36",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "quote-q14",
+   "label": "Quote · III · page 145 · If these shadows remain unaltered by the Future…",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-04 15:12",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "quote-q13",
+   "label": "Quote · III · page 145 · “God bless us every one!” said Tiny Tim, the…",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-04 15:30",
+   "seq": "ig-carol",
+   "as": "ig-carol",
+   "platform": "Instagram",
+   "ref": "plate-10",
+   "label": "Picture 10 · page 84 · He produced a decanter of curiously light wine",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-04 15:30",
+   "seq": "tt-carol",
+   "as": "tt-hub",
+   "platform": "TikTok",
+   "ref": "plate-10",
+   "label": "Picture 10 · page 84 · He produced a decanter of curiously light wine",
+   "how": "buffer"
+  },
+  {
+   "at": "2026-12-04 15:48",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-145",
+   "label": "Page 145",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-04 16:24",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-144",
+   "label": "Page 144",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-04 16:45",
+   "seq": "ig-carol",
+   "as": "ig-carol",
+   "platform": "Instagram",
+   "ref": "II-6",
+   "label": "II · part 6 · pages 105–112",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-04 16:45",
+   "seq": "tt-carol",
+   "as": "tt-hub",
+   "platform": "TikTok",
+   "ref": "II-6",
+   "label": "II · part 6 · pages 105–112",
+   "how": "buffer"
+  },
+  {
+   "at": "2026-12-04 17:00",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "plate-19",
+   "label": "Picture 19 · page 143 · With the pudding",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-04 17:36",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-142",
+   "label": "Page 142",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-04 18:00",
+   "seq": "ig-carol",
+   "as": "ig-carol",
+   "platform": "Instagram",
+   "ref": "II-5",
+   "label": "II · part 5 · pages 97–104",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-04 18:00",
+   "seq": "tt-carol",
+   "as": "tt-hub",
+   "platform": "TikTok",
+   "ref": "II-5",
+   "label": "II · part 5 · pages 97–104",
+   "how": "buffer"
+  },
+  {
+   "at": "2026-12-04 18:12",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-141",
+   "label": "Page 141",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-04 18:48",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-140",
+   "label": "Page 140",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-04 19:15",
+   "seq": "ig-carol",
+   "as": "ig-carol",
+   "platform": "Instagram",
+   "ref": "II-4",
+   "label": "II · part 4 · pages 89–96",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-04 19:15",
+   "seq": "tt-carol",
+   "as": "tt-hub",
+   "platform": "TikTok",
+   "ref": "II-4",
+   "label": "II · part 4 · pages 89–96",
+   "how": "buffer"
+  },
+  {
+   "at": "2026-12-04 19:24",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-139",
+   "label": "Page 139",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-04 20:00",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-138",
+   "label": "Page 138",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-04 20:30",
+   "seq": "ig-carol",
+   "as": "ig-carol",
+   "platform": "Instagram",
+   "ref": "II-3",
+   "label": "II · part 3 · pages 80–88",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-04 20:30",
+   "seq": "tt-carol",
+   "as": "tt-hub",
+   "platform": "TikTok",
+   "ref": "II-3",
+   "label": "II · part 3 · pages 80–88",
+   "how": "buffer"
+  },
+  {
+   "at": "2026-12-04 20:36",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "plate-18",
+   "label": "Picture 18 · page 137 · He had been Tim’s blood-horse all the way from church",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-04 21:12",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-136",
+   "label": "Page 136",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-04 21:45",
+   "seq": "ig-carol",
+   "as": "ig-carol",
+   "platform": "Instagram",
+   "ref": "II-2",
+   "label": "II · part 2 · pages 71–79",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-04 21:45",
+   "seq": "tt-carol",
+   "as": "tt-hub",
+   "platform": "TikTok",
+   "ref": "II-2",
+   "label": "II · part 2 · pages 71–79",
+   "how": "buffer"
+  },
+  {
+   "at": "2026-12-04 21:48",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-135",
+   "label": "Page 135",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-04 22:24",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-134",
+   "label": "Page 134",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-05 08:00",
+   "seq": "ig-carol",
+   "as": "ig-carol",
+   "platform": "Instagram",
+   "ref": "II-1",
+   "label": "II · part 1 · pages 62–70",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-05 08:00",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-133",
+   "label": "Page 133",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-05 08:00",
+   "seq": "tt-carol",
+   "as": "tt-hub",
+   "platform": "TikTok",
+   "ref": "II-1",
+   "label": "II · part 1 · pages 62–70",
+   "how": "buffer"
+  },
+  {
+   "at": "2026-12-05 08:36",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-132",
+   "label": "Page 132",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-05 09:12",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-131",
+   "label": "Page 131",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-05 09:15",
+   "seq": "ig-carol",
+   "as": "ig-carol",
+   "platform": "Instagram",
+   "ref": "plate-9",
+   "label": "Picture 9 · page 60 · Ghosts of Departed Usurers",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-05 09:15",
+   "seq": "tt-carol",
+   "as": "tt-hub",
+   "platform": "TikTok",
+   "ref": "plate-9",
+   "label": "Picture 9 · page 60 · Ghosts of Departed Usurers",
+   "how": "buffer"
+  },
+  {
+   "at": "2026-12-05 09:48",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-130",
+   "label": "Page 130",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-05 10:24",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-129",
+   "label": "Page 129",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-05 10:30",
+   "seq": "ig-carol",
+   "as": "ig-carol",
+   "platform": "Instagram",
+   "ref": "quote-q09",
+   "label": "Quote · I · page 53 · “Mankind was my business. The common welfare was…",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-05 10:30",
+   "seq": "tt-carol",
+   "as": "tt-hub",
+   "platform": "TikTok",
+   "ref": "quote-q09",
+   "label": "Quote · I · page 53 · “Mankind was my business. The common welfare was…",
+   "how": "buffer"
+  },
+  {
+   "at": "2026-12-05 11:00",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-128",
+   "label": "Page 128",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-05 11:36",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-127",
+   "label": "Page 127",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-05 11:45",
+   "seq": "ig-carol",
+   "as": "ig-carol",
+   "platform": "Instagram",
+   "ref": "plate-8",
+   "label": "Picture 8 · page 59 · The air was filled with phantoms",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-05 11:45",
+   "seq": "tt-carol",
+   "as": "tt-hub",
+   "platform": "TikTok",
+   "ref": "plate-8",
+   "label": "Picture 8 · page 59 · The air was filled with phantoms",
+   "how": "buffer"
+  },
+  {
+   "at": "2026-12-05 12:12",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-126",
+   "label": "Page 126",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-05 12:48",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-125",
+   "label": "Page 125",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-05 13:00",
+   "seq": "ig-carol",
+   "as": "ig-carol",
+   "platform": "Instagram",
+   "ref": "plate-7",
+   "label": "Picture 7 · page 52 · On the wings of the wind",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-05 13:00",
+   "seq": "tt-carol",
+   "as": "tt-hub",
+   "platform": "TikTok",
+   "ref": "plate-7",
+   "label": "Picture 7 · page 52 · On the wings of the wind",
+   "how": "buffer"
+  },
+  {
+   "at": "2026-12-05 13:24",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "plate-17",
+   "label": "Picture 17 · page 124 · There was nothing very cheerful in the climate",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-05 14:00",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-123",
+   "label": "Page 123",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-05 14:15",
+   "seq": "ig-carol",
+   "as": "ig-carol",
+   "platform": "Instagram",
+   "ref": "quote-q08",
+   "label": "Quote · I · page 48 · “I wear the chain I forged in life,” replied the…",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-05 14:15",
+   "seq": "tt-carol",
+   "as": "tt-hub",
+   "platform": "TikTok",
+   "ref": "quote-q08",
+   "label": "Quote · I · page 48 · “I wear the chain I forged in life,” replied the…",
+   "how": "buffer"
+  },
+  {
+   "at": "2026-12-05 14:36",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-122",
+   "label": "Page 122",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-05 15:12",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-121",
+   "label": "Page 121",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-05 15:30",
+   "seq": "ig-carol",
+   "as": "ig-carol",
+   "platform": "Instagram",
+   "ref": "plate-6",
+   "label": "Picture 6 · page 43 · Marley’s Ghost",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-05 15:30",
+   "seq": "tt-carol",
+   "as": "tt-hub",
+   "platform": "TikTok",
+   "ref": "plate-6",
+   "label": "Picture 6 · page 43 · Marley’s Ghost",
+   "how": "buffer"
+  },
+  {
+   "at": "2026-12-05 15:48",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-120",
+   "label": "Page 120",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-05 16:24",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "plate-16",
+   "label": "Picture 16 · page 119 · Scrooge’s Third Visitor",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-05 16:45",
+   "seq": "ig-carol",
+   "as": "ig-carol",
+   "platform": "Instagram",
+   "ref": "plate-5",
+   "label": "Picture 5 · page 42 · “How now?” said Scrooge, caustic and cold as ever",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-05 16:45",
+   "seq": "tt-carol",
+   "as": "tt-hub",
+   "platform": "TikTok",
+   "ref": "plate-5",
+   "label": "Picture 5 · page 42 · “How now?” said Scrooge, caustic and cold as ever",
+   "how": "buffer"
+  },
+  {
+   "at": "2026-12-05 17:00",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-118",
+   "label": "Page 118",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-05 17:36",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-117",
+   "label": "Page 117",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-05 18:00",
+   "seq": "ig-carol",
+   "as": "ig-carol",
+   "platform": "Instagram",
+   "ref": "quote-q05",
+   "label": "Quote · I · page 13 · “Bah!” said Scrooge. “Humbug!”",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-05 18:00",
+   "seq": "tt-carol",
+   "as": "tt-hub",
+   "platform": "TikTok",
+   "ref": "quote-q05",
+   "label": "Quote · I · page 13 · “Bah!” said Scrooge. “Humbug!”",
+   "how": "buffer"
+  },
+  {
+   "at": "2026-12-05 18:12",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-116",
+   "label": "Page 116",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-05 18:48",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-115",
+   "label": "Page 115",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-05 19:15",
+   "seq": "ig-carol",
+   "as": "ig-carol",
+   "platform": "Instagram",
+   "ref": "plate-4",
+   "label": "Picture 4 · page 37 · Nobody under the bed; nobody in the closet",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-05 19:15",
+   "seq": "tt-carol",
+   "as": "tt-hub",
+   "platform": "TikTok",
+   "ref": "plate-4",
+   "label": "Picture 4 · page 37 · Nobody under the bed; nobody in the closet",
+   "how": "buffer"
+  },
+  {
+   "at": "2026-12-05 19:24",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-114",
+   "label": "Page 114",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-05 20:00",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-113",
+   "label": "Page 113",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-05 20:30",
+   "seq": "ig-carol",
+   "as": "ig-carol",
+   "platform": "Instagram",
+   "ref": "plate-3",
+   "label": "Picture 3 · page 30 · Bob Cratchit went down a slide on Cornhill",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-05 20:30",
+   "seq": "tt-carol",
+   "as": "tt-hub",
+   "platform": "TikTok",
+   "ref": "plate-3",
+   "label": "Picture 3 · page 30 · Bob Cratchit went down a slide on Cornhill",
+   "how": "buffer"
+  },
+  {
+   "at": "2026-12-05 20:36",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "plate-15",
+   "label": "Picture 15 · page 112 · Scrooge extinguishes the first of the three spirits",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-05 21:12",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-111",
+   "label": "Page 111",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-05 21:45",
+   "seq": "ig-carol",
+   "as": "ig-carol",
+   "platform": "Instagram",
+   "ref": "quote-q02",
+   "label": "Quote · I · page 6 · Marley was dead, to begin with. There is no…",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-05 21:45",
+   "seq": "tt-carol",
+   "as": "tt-hub",
+   "platform": "TikTok",
+   "ref": "quote-q02",
+   "label": "Quote · I · page 6 · Marley was dead, to begin with. There is no…",
+   "how": "buffer"
+  },
+  {
+   "at": "2026-12-05 21:48",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-110",
+   "label": "Page 110",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-05 22:24",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-109",
+   "label": "Page 109",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-06 08:00",
+   "seq": "ig-carol",
+   "as": "ig-carol",
+   "platform": "Instagram",
+   "ref": "plate-2",
+   "label": "Picture 2 · page 20 · They were portly gentlemen",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-06 08:00",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "plate-14",
+   "label": "Picture 14 · page 108 · Laden with Christmas toys and presents",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-06 08:00",
+   "seq": "tt-carol",
+   "as": "tt-hub",
+   "platform": "TikTok",
+   "ref": "plate-2",
+   "label": "Picture 2 · page 20 · They were portly gentlemen",
+   "how": "buffer"
+  },
+  {
+   "at": "2026-12-06 08:36",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "plate-13",
+   "label": "Picture 13 · page 107 · A flushed and boisterous group",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-06 09:12",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-106",
+   "label": "Page 106",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-06 09:15",
+   "seq": "ig-carol",
+   "as": "ig-carol",
+   "platform": "Instagram",
+   "ref": "I-6",
+   "label": "I · part 6 · pages 53–61",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-06 09:15",
+   "seq": "tt-carol",
+   "as": "tt-hub",
+   "platform": "TikTok",
+   "ref": "I-6",
+   "label": "I · part 6 · pages 53–61",
+   "how": "buffer"
+  },
+  {
+   "at": "2026-12-06 09:48",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-105",
+   "label": "Page 105",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-06 10:24",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-104",
+   "label": "Page 104",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-06 10:30",
+   "seq": "ig-carol",
+   "as": "ig-carol",
+   "platform": "Instagram",
+   "ref": "I-5",
+   "label": "I · part 5 · pages 44–52",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-06 10:30",
+   "seq": "tt-carol",
+   "as": "tt-hub",
+   "platform": "TikTok",
+   "ref": "I-5",
+   "label": "I · part 5 · pages 44–52",
+   "how": "buffer"
+  },
+  {
+   "at": "2026-12-06 11:00",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-103",
+   "label": "Page 103",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-06 11:36",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "plate-12",
+   "label": "Picture 12 · page 102 · She left him",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-06 11:45",
+   "seq": "ig-carol",
+   "as": "ig-carol",
+   "platform": "Instagram",
+   "ref": "I-4",
+   "label": "I · part 4 · pages 35–43",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-06 11:45",
+   "seq": "tt-carol",
+   "as": "tt-hub",
+   "platform": "TikTok",
+   "ref": "I-4",
+   "label": "I · part 4 · pages 35–43",
+   "how": "buffer"
+  },
+  {
+   "at": "2026-12-06 12:12",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-101",
+   "label": "Page 101",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-06 12:48",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-100",
+   "label": "Page 100",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-06 13:00",
+   "seq": "ig-carol",
+   "as": "ig-carol",
+   "platform": "Instagram",
+   "ref": "I-3",
+   "label": "I · part 3 · pages 26–34",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-06 13:00",
+   "seq": "tt-carol",
+   "as": "tt-hub",
+   "platform": "TikTok",
+   "ref": "I-3",
+   "label": "I · part 3 · pages 26–34",
+   "how": "buffer"
+  },
+  {
+   "at": "2026-12-06 13:24",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-99",
+   "label": "Page 99",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-06 14:00",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-98",
+   "label": "Page 98",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-06 14:15",
+   "seq": "ig-carol",
+   "as": "ig-carol",
+   "platform": "Instagram",
+   "ref": "I-2",
+   "label": "I · part 2 · pages 16–25",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-06 14:15",
+   "seq": "tt-carol",
+   "as": "tt-hub",
+   "platform": "TikTok",
+   "ref": "I-2",
+   "label": "I · part 2 · pages 16–25",
+   "how": "buffer"
+  },
+  {
+   "at": "2026-12-06 14:36",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "quote-q26",
+   "label": "Quote · II · page 97 · “…Another idol has displaced me; and, if it can…",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-06 15:12",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "quote-q12",
+   "label": "Quote · II · page 97 · “There is nothing on which it is so hard as…",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-06 15:30",
+   "seq": "ig-carol",
+   "as": "ig-carol",
+   "platform": "Instagram",
+   "ref": "I-1",
+   "label": "I · part 1 · pages 6–15",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-06 15:30",
+   "seq": "tt-carol",
+   "as": "tt-hub",
+   "platform": "TikTok",
+   "ref": "I-1",
+   "label": "I · part 1 · pages 6–15",
+   "how": "buffer"
+  },
+  {
+   "at": "2026-12-06 15:48",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-97",
+   "label": "Page 97",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-06 16:24",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-96",
+   "label": "Page 96",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-06 16:45",
+   "seq": "ig-carol",
+   "as": "ig-carol",
+   "platform": "Instagram",
+   "ref": "preface",
+   "label": "Preface · pages 2–5",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-06 16:45",
+   "seq": "tt-carol",
+   "as": "tt-hub",
+   "platform": "TikTok",
+   "ref": "preface",
+   "label": "Preface · pages 2–5",
+   "how": "buffer"
+  },
+  {
+   "at": "2026-12-06 17:00",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-95",
+   "label": "Page 95",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-06 17:36",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-94",
+   "label": "Page 94",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-06 18:00",
+   "seq": "ig-carol",
+   "as": "ig-carol",
+   "platform": "Instagram",
+   "ref": "quote-q01",
+   "label": "Quote · Preface · page 4 · I have endeavoured in this Ghostly little book…",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-06 18:00",
+   "seq": "tt-carol",
+   "as": "tt-hub",
+   "platform": "TikTok",
+   "ref": "quote-q01",
+   "label": "Quote · Preface · page 4 · I have endeavoured in this Ghostly little book…",
+   "how": "buffer"
+  },
+  {
+   "at": "2026-12-06 18:12",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-93",
+   "label": "Page 93",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-06 18:48",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "plate-11",
+   "label": "Picture 11 · page 92 · Then old Fezziwig stood out to dance with Mrs. Fezziwig",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-06 19:15",
+   "seq": "ig-carol",
+   "as": "ig-carol",
+   "platform": "Instagram",
+   "ref": "plate-1",
+   "label": "Picture 1 · page 1 · Mr. Fezziwig’s Ball",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-06 19:15",
+   "seq": "tt-carol",
+   "as": "tt-hub",
+   "platform": "TikTok",
+   "ref": "plate-1",
+   "label": "Picture 1 · page 1 · Mr. Fezziwig’s Ball",
+   "how": "buffer"
+  },
+  {
+   "at": "2026-12-06 19:24",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-91",
+   "label": "Page 91",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-06 20:00",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-90",
+   "label": "Page 90",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-06 20:30",
+   "seq": "ig-carol",
+   "as": "ig-carol",
+   "platform": "Instagram",
+   "ref": "pin-contents",
+   "label": "Pinned · contents",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-06 20:30",
+   "seq": "tt-carol",
+   "as": "tt-hub",
+   "platform": "TikTok",
+   "ref": "pin-cover",
+   "label": "Pinned · cover",
+   "how": "buffer"
+  },
+  {
+   "at": "2026-12-06 20:36",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-89",
+   "label": "Page 89",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-06 21:12",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-88",
+   "label": "Page 88",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-06 21:45",
+   "seq": "ig-carol",
+   "as": "ig-carol",
+   "platform": "Instagram",
+   "ref": "pin-howto",
+   "label": "Pinned · how to read",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-06 21:48",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-87",
+   "label": "Page 87",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-06 22:24",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-86",
+   "label": "Page 86",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-07 08:00",
+   "seq": "ig-carol",
+   "as": "ig-carol",
+   "platform": "Instagram",
+   "ref": "pin-cover",
+   "label": "Pinned · cover",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-07 08:00",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-85",
+   "label": "Page 85",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-07 08:36",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "plate-10",
+   "label": "Picture 10 · page 84 · He produced a decanter of curiously light wine",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-07 09:12",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-83",
+   "label": "Page 83",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-07 09:48",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-82",
+   "label": "Page 82",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-07 10:00",
+   "seq": "hub-carol-ig",
+   "as": "ig-hub",
+   "platform": "Instagram",
+   "ref": "hub-cover",
+   "label": "A Christmas Carol: cover (Collab with the book account)",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-07 10:03",
+   "seq": "hub-carol-fb",
+   "as": "fb-hub",
+   "platform": "Facebook",
+   "ref": "hub-cover",
+   "label": "A Christmas Carol: cover (Collab with the book account)",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-07 10:06",
+   "seq": "hub-carol-th",
+   "as": "th-hub",
+   "platform": "Threads",
+   "ref": "hub-cover",
+   "label": "A Christmas Carol: cover (Collab with the book account)",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-07 10:24",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-81",
+   "label": "Page 81",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-07 10:30",
+   "seq": "hub-carol-ig",
+   "as": "ig-hub",
+   "platform": "Instagram",
+   "ref": "hub-picture",
+   "label": "A Christmas Carol: hub picture",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-07 10:33",
+   "seq": "hub-carol-fb",
+   "as": "fb-hub",
+   "platform": "Facebook",
+   "ref": "hub-picture",
+   "label": "A Christmas Carol: hub picture",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-07 10:36",
+   "seq": "hub-carol-th",
+   "as": "th-hub",
+   "platform": "Threads",
+   "ref": "hub-picture",
+   "label": "A Christmas Carol: hub picture",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-07 11:00",
+   "seq": "hub-carol-ig",
+   "as": "ig-hub",
+   "platform": "Instagram",
+   "ref": "hub-quote",
+   "label": "A Christmas Carol: a line",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-07 11:00",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-80",
+   "label": "Page 80",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-07 11:03",
+   "seq": "hub-carol-fb",
+   "as": "fb-hub",
+   "platform": "Facebook",
+   "ref": "hub-quote",
+   "label": "A Christmas Carol: a line",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-07 11:06",
+   "seq": "hub-carol-th",
+   "as": "th-hub",
+   "platform": "Threads",
+   "ref": "hub-quote",
+   "label": "A Christmas Carol: a line",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-07 11:36",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-79",
+   "label": "Page 79",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-07 12:12",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-78",
+   "label": "Page 78",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-07 12:48",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-77",
+   "label": "Page 77",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-07 13:24",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-76",
+   "label": "Page 76",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-07 14:00",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-75",
+   "label": "Page 75",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-07 14:36",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-74",
+   "label": "Page 74",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-07 15:12",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-73",
+   "label": "Page 73",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-07 15:48",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-72",
+   "label": "Page 72",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-07 16:24",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-71",
+   "label": "Page 71",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-07 17:00",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-70",
+   "label": "Page 70",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-07 17:36",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "quote-q25",
+   "label": "Quote · II · page 69 · “I am the Ghost of Christmas Past.",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-07 18:12",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-69",
+   "label": "Page 69",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-07 18:48",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-68",
+   "label": "Page 68",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-07 19:24",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-67",
+   "label": "Page 67",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-07 20:00",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-66",
+   "label": "Page 66",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-07 20:36",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-65",
+   "label": "Page 65",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-07 21:12",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-64",
+   "label": "Page 64",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-07 21:48",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-63",
+   "label": "Page 63",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-07 22:24",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-62",
+   "label": "Page 62",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-08 08:00",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-61",
+   "label": "Page 61",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-08 08:36",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "plate-9",
+   "label": "Picture 9 · page 60 · Ghosts of Departed Usurers",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-08 09:12",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "plate-8",
+   "label": "Picture 8 · page 59 · The air was filled with phantoms",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-08 09:48",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-58",
+   "label": "Page 58",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-08 10:24",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-57",
+   "label": "Page 57",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-08 11:00",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-56",
+   "label": "Page 56",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-08 11:36",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-55",
+   "label": "Page 55",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-08 12:12",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-54",
+   "label": "Page 54",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-08 12:48",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "quote-q09",
+   "label": "Quote · I · page 53 · “Mankind was my business. The common welfare was…",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-08 13:24",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-53",
+   "label": "Page 53",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-08 14:00",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "plate-7",
+   "label": "Picture 7 · page 52 · On the wings of the wind",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-08 14:36",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-51",
+   "label": "Page 51",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-08 15:12",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-50",
+   "label": "Page 50",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-08 15:48",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-49",
+   "label": "Page 49",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-08 16:24",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "quote-q08",
+   "label": "Quote · I · page 48 · “I wear the chain I forged in life,” replied the…",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-08 17:00",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-48",
+   "label": "Page 48",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-08 17:36",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-47",
+   "label": "Page 47",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-08 18:12",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-46",
+   "label": "Page 46",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-08 18:48",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-45",
+   "label": "Page 45",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-08 19:24",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-44",
+   "label": "Page 44",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-08 20:00",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "plate-6",
+   "label": "Picture 6 · page 43 · Marley’s Ghost",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-08 20:36",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "plate-5",
+   "label": "Picture 5 · page 42 · “How now?” said Scrooge, caustic and cold as ever",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-08 21:12",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-41",
+   "label": "Page 41",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-08 21:48",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-40",
+   "label": "Page 40",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-08 22:24",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-39",
+   "label": "Page 39",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-09 08:00",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-38",
+   "label": "Page 38",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-09 08:36",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "plate-4",
+   "label": "Picture 4 · page 37 · Nobody under the bed; nobody in the closet",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-09 09:12",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-36",
+   "label": "Page 36",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-09 09:48",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-35",
+   "label": "Page 35",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-09 10:24",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-34",
+   "label": "Page 34",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-09 11:00",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-33",
+   "label": "Page 33",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-09 11:36",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-32",
+   "label": "Page 32",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-09 12:12",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-31",
+   "label": "Page 31",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-09 12:48",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "plate-3",
+   "label": "Picture 3 · page 30 · Bob Cratchit went down a slide on Cornhill",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-09 13:24",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-29",
+   "label": "Page 29",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-09 14:00",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-28",
+   "label": "Page 28",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-09 14:36",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-27",
+   "label": "Page 27",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-09 15:12",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-26",
+   "label": "Page 26",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-09 15:48",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-25",
+   "label": "Page 25",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-09 16:24",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-24",
+   "label": "Page 24",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-09 17:00",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-23",
+   "label": "Page 23",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-09 17:36",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-22",
+   "label": "Page 22",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-09 18:12",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-21",
+   "label": "Page 21",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-09 18:48",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "plate-2",
+   "label": "Picture 2 · page 20 · They were portly gentlemen",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-09 19:24",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-19",
+   "label": "Page 19",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-09 20:00",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-18",
+   "label": "Page 18",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-09 20:36",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-17",
+   "label": "Page 17",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-09 21:12",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-16",
+   "label": "Page 16",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-09 21:48",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-15",
+   "label": "Page 15",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-09 22:24",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-14",
+   "label": "Page 14",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-10 08:00",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "quote-q05",
+   "label": "Quote · I · page 13 · “Bah!” said Scrooge. “Humbug!”",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-10 08:36",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-13",
+   "label": "Page 13",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-10 09:12",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-12",
+   "label": "Page 12",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-10 09:48",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-11",
+   "label": "Page 11",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-10 10:24",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-10",
+   "label": "Page 10",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-10 11:00",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-9",
+   "label": "Page 9",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-10 11:36",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-8",
+   "label": "Page 8",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-10 12:12",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-7",
+   "label": "Page 7",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-10 12:48",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "quote-q02",
+   "label": "Quote · I · page 6 · Marley was dead, to begin with. There is no…",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-10 13:24",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-6",
+   "label": "Page 6",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-10 14:00",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-5",
+   "label": "Page 5",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-10 14:36",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "quote-q01",
+   "label": "Quote · Preface · page 4 · I have endeavoured in this Ghostly little book…",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-10 15:12",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-4",
+   "label": "Page 4",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-10 15:48",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-3",
+   "label": "Page 3",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-10 16:24",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "page-2",
+   "label": "Page 2",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-10 17:00",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "plate-1",
+   "label": "Picture 1 · page 1 · Mr. Fezziwig’s Ball",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-10 17:36",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "pin-contents",
+   "label": "Pinned · contents",
+   "how": "job"
+  },
+  {
+   "at": "2026-12-10 18:12",
+   "seq": "pin-carol",
+   "as": "pin-hub",
+   "platform": "Pinterest",
+   "ref": "pin-cover",
+   "label": "Pinned · cover",
+   "how": "job"
+  }
+ ]
+}
