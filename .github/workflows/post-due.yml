@@ -1,5 +1,5 @@
 name: Post due
-# Every 10 minutes: posts the Instagram, Facebook, Threads and Pinterest posts whose scheduled time has come (13-publisher/plan/schedule.json),
+# Every 10 minutes (timer re-registered 29 Nov after the move to public): posts the Instagram, Facebook, Threads and Pinterest posts whose scheduled time has come (13-publisher/plan/schedule.json),
 # oldest first, and commits plan/posted.json so nothing posts twice.
 # Scheduled runs post unless the repository variable POSTING_ENABLED is "false" (the off switch) (Settings → Secrets and variables → Actions → Variables).
 # Run by hand for a dry run; set NOW to test a future moment, e.g. "2026-11-05 10:00".
