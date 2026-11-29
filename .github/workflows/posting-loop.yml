@@ -1,0 +1,56 @@
+name: Posting loop
+# GitHub's own timer has not fired on this repo since it went public (29 Nov), so this job is the timer.
+# It runs Post due's script every 10 minutes for about 5 hours 40 minutes, then starts its next copy (public repos have free minutes).
+# It shares the "posting" lane with Post due, so two jobs never post at once. Stop it by setting the repository variable
+# POSTING_ENABLED to "false" (each round checks it) or by disabling this workflow.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/posting-loop.yml]
+  schedule:
+    - cron: '23 */6 * * *'   # restarts the loop if a copy ever dies (only once GitHub's timer works)
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: posting
+  cancel-in-progress: false
+jobs:
+  loop:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: pip install -q pyyaml
+      - name: Post every 10 minutes
+        env:
+          META_SYSTEM_USER_TOKEN: ${{ secrets.META_SYSTEM_USER_TOKEN }}
+          THREADS_TOKEN_HUB: ${{ secrets.THREADS_TOKEN_HUB }}
+          THREADS_TOKEN_ALICE: ${{ secrets.THREADS_TOKEN_ALICE }}
+          THREADS_TOKEN_CAROL: ${{ secrets.THREADS_TOKEN_CAROL }}
+          PINTEREST_TOKEN: ${{ secrets.PINTEREST_TOKEN }}
+          ENABLED: ${{ vars.POSTING_ENABLED }}
+          DRY_RUN: 'false'
+        run: |
+          git config user.name "turnleaf-poster"; git config user.email "actions@users.noreply.github.com"
+          end=$(( $(date +%s) + 340*60 ))
+          while [ "$(date +%s)" -lt "$end" ]; do
+            git pull -q --rebase || true
+            if [ "$ENABLED" = "false" ]; then echo "POSTING_ENABLED is false; stopping"; exit 0; fi
+            node 13-publisher/post-due.mjs || echo "PROBLEM: this round had a failure (see lines above)"
+            git add 13-publisher/plan/posted.json 13-publisher/plan/paused.json 2>/dev/null || true
+            git diff --cached --quiet || { git commit -q -m "Posted: $(date -u +%FT%RZ)" && bash .github/push.sh; }
+            sleep 600
+          done
+      - name: Start the next copy
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ENABLED: ${{ vars.POSTING_ENABLED }}
+        run: |
+          if [ "$ENABLED" = "false" ]; then echo "posting is off; not restarting"; exit 0; fi
+          gh workflow run posting-loop.yml --repo "${{ github.repository }}" --ref main
