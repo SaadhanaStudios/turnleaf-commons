@@ -1,6 +1,6 @@
 name: Clear old runs
 # One-off: deletes every run from before the 29 Nov split, so old commit links stop showing in the Actions tab.
-# Runs once when this file is pushed; delete the file afterwards.
+# Runs when this file is pushed (GitHub lists at most 1,000 runs a pass, so it may need two); delete the file afterwards.
 on:
   push:
     paths: [.github/workflows/clear-old-runs.yml]
