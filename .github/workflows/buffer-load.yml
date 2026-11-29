@@ -1,0 +1,57 @@
+name: Load TikTok into Buffer
+# Buffer free plan holds 10 scheduled posts per channel, so this runs every morning at 06:30 London and loads that day's TikTok posts
+# from 13-publisher/plan/schedule.json (10 for Alice). Run by hand for a dry run: matches channels and checks every image URL.
+# Run by hand: GitHub → Actions → "Load TikTok into Buffer" → Run workflow. Needs the BUFFER_API_KEY secret (Buffer → Settings → API).
+on:
+  schedule:
+    - cron: '35 * * * *'   # backup only; the hourly scheduled task starts this job
+  workflow_dispatch:
+    inputs:
+      day:
+        description: London date to load (YYYY-MM-DD); empty for today
+        required: false
+      sequences:
+        description: Plan sequences, space-separated
+        default: tt-alice tt-hub
+        required: true
+      edition:
+        description: Image edition on images.turnleafcommons.com
+        default: edition-1
+        required: true
+      from_ref:
+        description: Resume from this post after a failure, e.g. tt-alice|XII-3 (leave empty for all)
+        required: false
+      refs:
+        description: Load only these posts, comma-separated, e.g. tt-alice|end (after replacing them in Buffer)
+        required: false
+      dry_run:
+        description: Check everything, create nothing
+        type: boolean
+        default: true
+permissions:
+  contents: write
+concurrency: buffer
+jobs:
+  load:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Load
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          SEQUENCES: ${{ inputs.sequences }}
+          EDITION: ${{ inputs.edition }}
+          FROM_REF: ${{ inputs.from_ref }}
+          REFS: ${{ inputs.refs }}
+          DAY: ${{ inputs.day }}
+          DRY_RUN: ${{ github.event_name == 'schedule' && 'false' || inputs.dry_run }}
+        run: node 13-publisher/buffer-load.mjs
+      - name: Record what was loaded
+        if: always()
+        run: |
+          git config user.name "turnleaf-poster"; git config user.email "actions@users.noreply.github.com"
+          git add 13-publisher/plan/buffer-loaded.json
+          git diff --cached --quiet || { git commit -m "Buffer loaded: $(date -u +%FT%RZ)" && bash .github/push.sh; }

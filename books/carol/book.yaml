@@ -1,0 +1,93 @@
+# Book spec for A Christmas Carol. Format: docs/BOOK-SPEC.md. Draft 20 Nov 2026: identity, sources and channels only.
+# Structure, quotes and schedule are filled at intake (27 Nov) and review window 1.
+
+id: carol
+catalogue: 2
+build_dir: books/carol/build       # this book's working files (parts, quotes, back matter, plan); Alice's stay at the old paths
+spine_code: DIC                  # draft, window 1
+
+copy: { numbers: digits }   # every count in captions and on images is written in figures (20 Nov)
+identity:
+  title: A Christmas Carol
+  short_title: A Christmas Carol
+  author: Charles Dickens
+  year: 1843
+  collection: A Christmas Carol
+  hashtags: ['#AChristmasCarol', '#CharlesDickens', '#ClassicBooks', '#PublicDomain', '#TurnleafCommons']   # draft, window 1
+  context_note: The complete text of the 1915 edition. Some words and attitudes belong to its time; we share it as it was written.   # draft, window 1
+
+source:
+  text: { edition: Standard Ebooks (CC0), year: 1915, dir: books/carol/text, repo: standardebooks/charles-dickens_a-christmas-carol, cover_credit: Standard Ebooks,
+          note: the 1915 text; see claude/carol-text-comparison.md }   # commit and word counts in books/carol/text/source.json
+  pictures_dir: books/carol/pictures
+  picture_map: books/carol/pictures.yaml
+
+pictures:
+  map: books/carol/text/images.json      # written by scripts/picture_map.py from pictures.yaml
+  alts: books/carol/picture-alts.json    # a description of each picture, for alt text (read by picture_map.py)
+  label: '{title} · {artist}, {year} · {unit} · picture {n} of {total}'   # playbook 10.2.3
+  word: picture
+  hub: 6                                 # Leech's Marley's Ghost, as on the Facebook cover (draft, window 1)
+
+illustrators:
+  leech: { name: John Leech, year: 1843, edition: 'the first edition, 1843', copy: University of Toronto first edition (1843christmascar00dickuoft) }
+  rackham: { name: Arthur Rackham, year: 1915, edition: 'the 1915 edition', copy: Getty Research Institute (gri_33125008559656) }
+
+structure:
+  unit: stave
+  numerals: roman
+  front_matter:
+    - { file: 00b-frontispiece.md, kind: frontispiece }   # Leech's Mr. Fezziwig's Ball opens the book (window 1, 27 Nov: G)
+    - { file: 00a-preface.md, kind: preface, label: Preface }   # title page and hunched Scrooge before it; joyful Scrooge closes Stave V
+  units: { count: 5, file: '{nn}-stave-{nn}.md' }
+  parts_by_unit: { 5: 3 }          # Stave V is 22 pages: 3 parts of about 7 (27 Nov, check 2: G)
+  parts_per_unit: 6                # inference: three would break Instagram's 10-image limit; settled in review window 1
+  promise:                         # no "a stave at a time" on covers (playbook 8.13); draft, window 1
+    instagram: stave by stave
+    default: a stave at a time
+
+quotes:
+  candidates: books/carol/quote-candidates.json   # draft; cut from our text by 18-quotes/candidates.py; picked in review window 2
+  picks: books/carol/build/18-quotes/picks.json
+  source_line: true   # tiles say which text they were checked against: 'Stave II · page 41 · 1915 text' (27 Nov)
+  rows: { never_side_by_side: true, prefer: [IQI, QIQ] }
+
+review:                            # the open questions shown on the review sheet (17-parts/review.py)
+  window: 1
+  questions:
+    - 'Opening (27 Nov, G): Fezziwig’s Ball, the title page, hunched Scrooge, the preface and its tailpieces; joyful Scrooge closes the book after Stave V.'
+    - 'Reading parts: six per stave, nine for Stave III so no carousel passes 10 images. Decided G (27 Nov).'
+    - 'Pairs: in four places a Rackham and a Leech picture follow the same paragraph; Rackham comes first (Marley, the phantoms, Fezziwig, Scrooge and Bob). Decided G (27 Nov).'
+    - 'Colour pictures stay in colour on the dark pages; line drawings turn light as on Alice. Decided G (27 Nov).'
+    - 'Words: hashtags #AChristmasCarol #CharlesDickens #ClassicBooks #PublicDomain #TurnleafCommons; promise “stave by stave”; context note “The complete text of the 1915 edition. Some words and attitudes belong to its time; we share it as it was written.” Decided G (27 Nov).'
+    - 'Hub row picture: Leech’s “Marley’s Ghost”, as on the Facebook cover. Decided G (27 Nov).'
+    - 'Quotes (window 2): the 17 lines on this sheet (Q1 to Q17), picked from 27 checked candidates. Decided G (27 Nov).'
+    - 'Rackham’s 15 decorations (stave headings, tailpieces, endpapers) are not used. Recommend leaving them out for book 2.'
+
+words:
+  notes: books/carol/notes.json   # reader's notes per part, picture and quote (13-publisher/CAPTIONS.md); checked by check_notes.py
+
+back_matter:
+  set: [bookplate, numbers, timeline, whatnext, thanks, colophon, everywhere]   # settled for every book (playbook 8.8)
+  facts: books/carol/facts.yaml     # to write: timeline with sources, places (TikTok on the hub), edition and credits
+
+channels:
+  hub: turnleafcommons
+  web_slug: achristmascarol        # turnleafcommons.com/achristmascarol (Aman, 20 Nov: the full name, not /carol)
+  accounts:
+    instagram: { handle: turnleaf.achristmascarol, name: A Christmas Carol · Turnleaf, seq: ig-carol }
+    facebook:  { handle: turnleaf.achristmascarol, name: A Christmas Carol - Turnleaf, seq: fb-carol }
+    threads:   { handle: turnleaf.achristmascarol, seq: th-carol, token_secret: THREADS_TOKEN_CAROL }
+    stories:   { seq: stories-carol, dark: true }
+    tiktok:    { via: hub, seq: tt-hub }   # no per-book TikTok (Aman, 20 Nov); posts go on @turnleafcommons
+    pinterest: { board: A Christmas Carol, seq: pin-hub }   # one board per book on the hub
+    substack:  { via: hub }
+  utm_campaign: carol
+
+profile:
+  bio: |
+    Charles Dickens's 1843 classic, complete, with Leech's and Rackham's illustrations.
+    Also read: @turnleaf.aliceinwonderland
+    Library: @turnleafcommons
+  facebook_cover: { left: leech-01-marleys-ghost, right: r-c01-how-now, line: Complete and free }
+  assets: 14-headers/carol.js

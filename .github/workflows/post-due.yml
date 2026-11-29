@@ -1,0 +1,56 @@
+name: Post due
+# Every 10 minutes: posts the Instagram, Facebook, Threads and Pinterest posts whose scheduled time has come (13-publisher/plan/schedule.json),
+# oldest first, and commits plan/posted.json so nothing posts twice.
+# Scheduled runs post unless the repository variable POSTING_ENABLED is "false" (the off switch) (Settings → Secrets and variables → Actions → Variables).
+# Run by hand for a dry run; set NOW to test a future moment, e.g. "2026-11-05 10:00".
+on:
+  schedule:
+    - cron: '7,17,27,37,47,57 * * * *'   # off the hour: GitHub drops busy-minute timers first
+  workflow_dispatch:
+    inputs:
+      sequences:
+        description: Plan sequences, space-separated
+        default: ig-hub fb-hub th-hub ig-alice fb-alice th-alice stories-alice pin-hub
+        required: true
+      now:
+        description: Pretend it is this London time (dry runs only), e.g. 2026-11-05 10:00
+        required: false
+      force:
+        description: Post these now whatever the time, e.g. stories-alice|story-1 (a live test)
+        required: false
+      dry_run:
+        description: Check everything, post nothing
+        type: boolean
+        default: true
+permissions:
+  contents: write
+concurrency: posting
+jobs:
+  post:
+    if: github.event_name == 'workflow_dispatch' || vars.POSTING_ENABLED != 'false'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Read book specs (YAML)
+        run: pip install -q pyyaml
+      - name: Post
+        env:
+          META_SYSTEM_USER_TOKEN: ${{ secrets.META_SYSTEM_USER_TOKEN }}
+          THREADS_TOKEN_HUB: ${{ secrets.THREADS_TOKEN_HUB }}
+          THREADS_TOKEN_ALICE: ${{ secrets.THREADS_TOKEN_ALICE }}
+          THREADS_TOKEN_CAROL: ${{ secrets.THREADS_TOKEN_CAROL }}
+          PINTEREST_TOKEN: ${{ secrets.PINTEREST_TOKEN }}
+          SEQUENCES: ${{ inputs.sequences || 'ig-hub fb-hub th-hub ig-alice fb-alice th-alice stories-alice stories-alice-hl pin-hub books' }}
+          FORCE: ${{ inputs.force }}
+          NOW: ${{ inputs.dry_run != false && inputs.now || '' }}
+          DRY_RUN: ${{ github.event_name == 'schedule' && 'false' || inputs.dry_run }}
+        run: node 13-publisher/post-due.mjs
+      - name: Record what was posted
+        if: always()
+        run: |
+          git config user.name "turnleaf-poster"; git config user.email "actions@users.noreply.github.com"
+          git add 13-publisher/plan/posted.json 2>/dev/null || true; git add 13-publisher/plan/paused.json 2>/dev/null || true
+          git diff --cached --quiet || { git commit -m "Posted: $(date -u +%FT%RZ)" && bash .github/push.sh; }

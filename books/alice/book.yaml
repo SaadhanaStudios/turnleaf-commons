@@ -1,0 +1,82 @@
+# Book spec: everything that differs between books. Code reads this file and never names a book.
+# Format: docs/BOOK-SPEC.md. Draft 18 Nov 2026: values copied from the code that hard-codes them today
+# (08-templates/engine/books/alice.js, 13-publisher/alice_parts.py, plan.py, schedule.py, 16-back-matter/build.js).
+
+id: alice
+catalogue: 1                     # catalogue stamp and spine label number
+spine_code: CAR
+
+identity:
+  title: Alice’s Adventures in Wonderland
+  short_title: Alice in Wonderland   # running head when the title is over 34 characters; account names
+  author: Lewis Carroll
+  year: 1865
+  collection: Alice                  # name readers give their saved collection
+  hashtags: ['#AliceinWonderland', '#LewisCarroll', '#ClassicBooks', '#PublicDomain', '#TurnleafCommons']
+  context_note: The complete, unaltered 1865 text. Some words and attitudes belong to its time; we share it as it was written.
+
+rights:                            # stage 0 table; every date with its source
+  people:
+    - { who: Lewis Carroll, role: author, died: 1898 }
+    - { who: John Tenniel, role: illustrator, died: 1914 }
+    - { who: Dalziel Brothers, role: engravers }
+  status: Text and pictures public domain worldwide; Standard Ebooks edition CC0.
+
+source:
+  text: { edition: Standard Ebooks (CC0), dir: 01-book-source, cover_credit: Standard Ebooks }
+  pictures_dir: 01-book-source/images/engine        # 1200 px on transparent backgrounds
+  picture_map: 01-book-source/images.json           # where each picture sits in the text
+
+illustrators:                      # a picture names one of these; the first is the default
+  tenniel: { name: John Tenniel, year: 1865, engraver: the Dalziel Brothers, medium: wood engraving }
+
+pictures:
+  titles: books/alice/picture-titles.json   # our short titles; the 1865 edition printed none
+  label: '{title} · {artist}, {year} · engraved by {engraver} · {unit} · plate {n} of {total}'
+  word: plate                      # the word for one picture, on labels and captions
+  hub: 2                           # the picture on the hub's book row (the White Rabbit)
+  near: 04-render-engine/captions.json      # a line of text near each picture, for its caption
+
+structure:
+  unit: chapter                    # the word used everywhere: captions, pins, contents, website routes
+  numerals: roman
+  front_matter:
+    - { file: 00a-epigraph.md, kind: poem, label: Prefatory Poem, head: All in the Golden Afternoon }
+    - { file: 00b-frontispiece.md, kind: frontispiece }
+  units: { count: 12, file: '{nn}-chapter-{nn}.md' }
+  parts_per_unit: 3
+  promise:                         # one line per platform; gate.py rejects any other promise wording
+    instagram: a chapter a row
+    default: a chapter at a time
+  footnotes: 04-render-engine/words.json            # the † definitions
+
+quotes:
+  hub: books/alice/hub-quotes.json                # the most-loved lines for the hub's quotes carousel, each checked against our text
+  candidates: books/alice/quote-candidates.json   # start and end of each line, cut from our text by 18-quotes/candidates.py
+  picks: 18-quotes/picks.json
+  rows: { never_side_by_side: true, prefer: [IQI, QIQ] }
+  misquote_note: 'One you won’t find: the popular “I can’t go back to yesterday because I was a different person then.” What Alice actually says is “it’s no use going back to yesterday, because I was a different person then” (Chapter X).'   # closes the hub's quotes caption
+
+back_matter:
+  set: [bookplate, numbers, timeline, whatnext, thanks, colophon, everywhere]
+  facts: books/alice/facts.yaml     # history timeline, next on the shelf; with sources. Counts are computed, never typed.
+
+channels:
+  hub: turnleafcommons
+  accounts:                        # handle checked against each platform's limit at stage 1
+    instagram: { handle: turnleaf.aliceinwonderland, name: Alice in Wonderland · Turnleaf, seq: ig-alice }
+    facebook:  { handle: turnleaf.aliceinwonderland, name: Alice in Wonderland - Turnleaf, seq: fb-alice }
+    threads:   { handle: turnleaf.aliceinwonderland, seq: th-alice, token_secret: THREADS_TOKEN_ALICE }
+    tiktok:    { handle: turnleaf.aliceinwo, seq: tt-alice, via: buffer }   # 24-character limit
+    stories:   { seq: stories-alice, dark: true }
+    pinterest: { board: Alice’s Adventures in Wonderland, seq: pin-hub }
+  signin: accounts+alice@turnleafcommons.com
+  utm_campaign: alice
+
+schedule:
+  start: 2026-11-02
+  announce: 2026-11-26
+  warm_up: { instagram_feed_per_day: 12 }
+  pace_minutes: { ig-alice: 36, fb-alice: 20, th-alice: 20, stories-alice: 30 }
+
+edition: edition-1                 # images.turnleafcommons.com/{id}/{edition}/; never overwritten

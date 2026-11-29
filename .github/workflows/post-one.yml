@@ -1,0 +1,43 @@
+name: Post one
+# Posts a single plan post to Instagram, Facebook and Threads. Dry run by default: checks images and accounts, posts nothing.
+# Run by hand: GitHub → Actions → "Post one" → Run workflow. Pinning a post stays a tap in each app.
+on:
+  workflow_dispatch:
+    inputs:
+      sequences:
+        description: Plan sequences, space-separated
+        default: ig-hub fb-hub th-hub
+        required: true
+      ref:
+        description: The post's ref in the plan
+        default: pd
+        required: true
+      edition:
+        description: Image edition on images.turnleafcommons.com
+        default: edition-1
+        required: true
+      dry_run:
+        description: Check everything, post nothing
+        type: boolean
+        default: true
+permissions:
+  contents: read
+concurrency: posting
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Post
+        env:
+          META_SYSTEM_USER_TOKEN: ${{ secrets.META_SYSTEM_USER_TOKEN }}
+          THREADS_TOKEN_HUB: ${{ secrets.THREADS_TOKEN_HUB }}
+          THREADS_TOKEN_ALICE: ${{ secrets.THREADS_TOKEN_ALICE }}
+          SEQUENCES: ${{ inputs.sequences }}
+          REF: ${{ inputs.ref }}
+          EDITION: ${{ inputs.edition }}
+          DRY_RUN: ${{ inputs.dry_run }}
+        run: node 13-publisher/post-one.mjs
