@@ -1,0 +1,35 @@
+name: Upload Carol edition-1
+# One-off (29 Nov): uploads the images in edition/ to R2 at carol/edition-1/, add-only. Delete this branch afterwards.
+on:
+  push:
+    branches: [carol-edition-1]
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    env:
+      BUCKET: turnleaf-commons
+      PREFIX: carol/edition-1
+      R2_ENDPOINT: https://${{ secrets.R2_ACCOUNT_ID }}.r2.cloudflarestorage.com
+      AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+      AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+      AWS_DEFAULT_REGION: auto
+      AWS_REQUEST_CHECKSUM_CALCULATION: WHEN_REQUIRED
+      AWS_RESPONSE_CHECKSUM_VALIDATION: WHEN_REQUIRED
+    steps:
+      - uses: actions/checkout@v4
+      - name: Upload new files only
+        run: |
+          aws s3 ls "s3://$BUCKET/$PREFIX/" --recursive --endpoint-url "$R2_ENDPOINT" | awk '{print $4}' | sed "s|^$PREFIX/||" > have.txt || true
+          echo "$(wc -l < have.txt) already in $PREFIX"
+          cd edition; n=0
+          for f in $(find . -type f -name '*.jpg' | sed 's|^\./||'); do
+            grep -qxF "$f" ../have.txt && continue
+            aws s3 cp "$f" "s3://$BUCKET/$PREFIX/$f" --endpoint-url "$R2_ENDPOINT" --content-type image/jpeg --cache-control "public, max-age=31536000, immutable" --only-show-errors; n=$((n+1))
+          done
+          echo "uploaded $n"
+          echo "now $(aws s3 ls "s3://$BUCKET/$PREFIX/" --recursive --endpoint-url "$R2_ENDPOINT" | wc -l) files in $PREFIX"
+      - name: Check every image is online
+        run: |
+          cd edition; bad=0
+          for f in $(find . -type f -name '*.jpg' | sed 's|^\./||'); do c=$(curl -s -o /dev/null -w '%{http_code}' -I "https://images.turnleafcommons.com/$PREFIX/$f"); [ "$c" = 200 ] || { echo "PROBLEM $c $f"; bad=$((bad+1)); }; done
+          echo "$bad not online"; [ "$bad" = 0 ]
