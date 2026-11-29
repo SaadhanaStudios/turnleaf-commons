@@ -49,7 +49,7 @@ for (const r of due) {
   if (done >= MAX) break;
   if (blocked.has(r.seq)) continue;
   if (paused[r.seq]) { blocked.add(r.seq); say(true, `${r.seq}: paused since ${paused[r.seq].at} (${paused[r.seq].why}); remove it from plan/paused.json to resume`); continue; }
-  if (r.seq === 'stories-alice-hl' && hl >= 1) continue;   // one a run (runs are every 10 minutes, the pace is 18), so a late start never bursts
+  if (r.seq === 'stories-alice-hl' && hl >= 2) continue;   // at most two a run: one on time plus one catching up after a skipped run; the 90-a-day guard still holds
   if (asOf(r.seq) === 'pin-hub' && !pinterestReady()) { blocked.add(r.seq); say(true, 'pin-hub: waiting for the PINTEREST_TOKEN secret'); continue; }
   if (asOf(r.seq) === 'pin-hub' && pins >= 4) continue;   // never more than 4 Pins a run (the plan's pace is one every 15 minutes), so a late start never bursts
   const s = bySeq[r.seq], p = s.posts.find(x => x.ref === r.ref);
