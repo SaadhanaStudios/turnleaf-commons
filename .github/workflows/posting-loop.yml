@@ -43,10 +43,15 @@ jobs:
             git pull -q --rebase || true
             if [ "$ENABLED" = "false" ]; then echo "POSTING_ENABLED is false; stopping"; exit 0; fi
             node 13-publisher/post-due.mjs || echo "PROBLEM: this round had a failure (see lines above)"
-            # TikTok goes through Buffer: once an hour, load every TikTok post due in the next 3 hours (Buffer's free queue holds 10)
-            if [ $((round % 6)) = 0 ]; then node 13-publisher/buffer-load.mjs || echo "PROBLEM: Buffer load failed (see lines above)"; fi; round=$((round+1))
-            git add 13-publisher/plan/posted.json 13-publisher/plan/paused.json 13-publisher/plan/buffer-loaded.json 2>/dev/null || true
+            git add 13-publisher/plan/posted.json 13-publisher/plan/paused.json 2>/dev/null || true
             git diff --cached --quiet || { git commit -q -m "Posted: $(date -u +%FT%RZ)" && bash .github/push.sh; }
+            # TikTok goes through Buffer: once an hour, load every TikTok post due in the next 3 hours (Buffer's free queue holds 10).
+            # Recorded after the posting record, and cut off at 5 minutes so it can never hold up posting (29 Nov: it hung).
+            if [ $((round % 6)) = 0 ]; then
+              timeout 300 node 13-publisher/buffer-load.mjs || echo "PROBLEM: Buffer load failed or timed out"
+              git add 13-publisher/plan/buffer-loaded.json 2>/dev/null || true
+              git diff --cached --quiet || { git commit -q -m "Loaded into Buffer: $(date -u +%FT%RZ)" && bash .github/push.sh; }
+            fi; round=$((round+1))
             sleep 600
           done
       - name: Start the next copy
