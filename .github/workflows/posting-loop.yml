@@ -56,9 +56,9 @@ jobs:
               git diff --cached --quiet || { git commit -q -m "Loaded into Buffer: $(date -u +%FT%RZ)" && bash .github/push.sh; }
             fi
             # The Workroom database (Neon): posting state every 30 minutes, numbers from every platform every 3 hours.
-            # Each step is cut off so it can never hold up posting; both print counts only.
+            # Each step is cut off so it can never hold up posting; both print counts only. Numbers run in round 9 of 18, away from the Buffer top-up (rounds 0, 6, 12), as both share Buffer's request limit.
             if [ $((round % 3)) = 0 ]; then timeout 180 node 13-publisher/sync-db.mjs || echo "PROBLEM: Workroom sync failed or timed out"; fi
-            if [ $((round % 18)) = 0 ]; then timeout 900 node 13-publisher/collect.mjs || echo "PROBLEM: numbers collection failed or timed out"; fi
+            if [ $((round % 18)) = 9 ]; then timeout 900 node 13-publisher/collect.mjs || echo "PROBLEM: numbers collection failed or timed out"; fi
             round=$((round+1))
             sleep 600
           done

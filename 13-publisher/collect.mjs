@@ -15,7 +15,8 @@ const norm = u => String(u || '').replace(/\/$/, '').replace('threads.net', 'thr
 const refOf = Object.fromEntries(Object.entries(posted).map(([k, v]) => [norm(v.link), k]));
 const today = new Date().toISOString().slice(0, 10), midnight = Math.floor(Date.parse(today) / 1000), now = Math.floor(Date.now() / 1000);
 const errors = [], accounts = [], posts = [];
-const tryDo = async (what, fn) => { try { await fn(); } catch (e) { errors.push({ source: what, message: String(e.message).replace(/access_token=[^&\s]+/g, '').slice(0, 300) }); } };
+const tryDo = async (what, fn) => { try { await fn(); } catch (e) { if (/\(#10\) Not enough viewers/.test(e.message)) return;   // a Story with too few viewers has no numbers: not a fault
+  errors.push({ source: what, message: String(e.message).replace(/access_token=[^&\s]+/g, '').slice(0, 300) }); } };
 const seqs = prefix => Object.keys(ACCOUNT).filter(k => k.startsWith(prefix));
 // Posts read today already, and how old each post is, so older posts are read once a day.
 const fresh = new Set((await sql.query(`select seq || '|' || link k from post_metrics where updated_at::date = current_date and posted_at < now() - interval '14 days'`)).map(r => r.k));
@@ -108,11 +109,13 @@ if (process.env.PINTEREST_TOKEN) await tryDo('pin-hub', async () => {
   for (const d of ua.all?.daily_metrics || []) if (d.data_status === 'READY') accounts.push({ day: d.date, seq: 'pin-hub', platform: 'Pinterest', handle: 'turnleafcommons', followers: d.date === today ? followers : null, views: d.metrics?.IMPRESSION ?? null, interactions: d.metrics?.ENGAGEMENT ?? null, extra: { saves: d.metrics?.SAVE ?? null, pin_clicks: d.metrics?.PIN_CLICK ?? null, outbound_clicks: d.metrics?.OUTBOUND_CLICK ?? null } });
   if (!accounts.some(a => a.seq === 'pin-hub' && a.day === today)) accounts.push({ day: today, seq: 'pin-hub', platform: 'Pinterest', handle: 'turnleafcommons', followers });
   const pins = Object.entries(posted).filter(([, v]) => /pinterest\.com\/pin\/\d+/.test(v.link || '')).map(([, v]) => ({ id: String(v.link).match(/pin\/(\d+)/)[1], link: norm(v.link), at: v.at })).filter(p => !skip('pin-hub', p.link));
-  for (const p of pins) await tryDo('pin-hub pin numbers', async () => {
-    const a = await pc(`/pins/${p.id}/analytics?start_date=${start}&end_date=${today}&metric_types=IMPRESSION,SAVE,PIN_CLICK,OUTBOUND_CLICK`);
+  // Pinterest allows few analytics calls: newest Pins first, at most 80 a run, paced, stopping at the first 429 (older Pins catch up on later runs).
+  pins.sort((a, b) => (a.at < b.at ? 1 : -1)); let limited = false;
+  for (const p of pins.slice(0, 80)) { if (limited) break; await new Promise(r => setTimeout(r, 400)); await tryDo('pin-hub pin numbers', async () => {
+    let a; try { a = await pc(`/pins/${p.id}/analytics?start_date=${start}&end_date=${today}&metric_types=IMPRESSION,SAVE,PIN_CLICK,OUTBOUND_CLICK`); } catch (e) { if (/429/.test(e.message)) limited = true; throw e; }
     const s = a.all?.summary_metrics || {};
     posts.push({ seq: 'pin-hub', link: p.link, posted_at: p.at, views: s.IMPRESSION ?? null, saved: s.SAVE ?? null, extra: { pin_clicks: s.PIN_CLICK ?? null, outbound_clicks: s.OUTBOUND_CLICK ?? null, window: '30 days' } });
-  });
+  }); }
 });
 
 // TikTok through Buffer: how many posts Buffer has sent and has queued (Buffer gives no TikTok views).
