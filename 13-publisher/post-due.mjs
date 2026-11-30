@@ -71,4 +71,6 @@ for (const r of due) {
 const left = due.length - done;
 console.log(`${DRY ? 'dry run' : 'posted'} ${done} at ${NOW} London; ${left} due still waiting; ${Object.keys(posted).length} posted in total`);
 if (process.env.GITHUB_STEP_SUMMARY) fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, `## Post due · ${NOW} · ${DRY ? 'dry run' : 'live'}\n\n` + lines.map((l, i) => `${i + 1}. ${l}`).join('\n') + '\n');
+// One line per round for the Workroom (sync-db.mjs sends them to its database).
+if (process.env.RUNS_FILE) fs.appendFileSync(process.env.RUNS_FILE, JSON.stringify({ at: new Date().toISOString(), job: DRY ? 'post-due (dry run)' : 'post-due', ok: !failed, posted: done, notes: { due_waiting: left, lines: lines.slice(0, 40) } }) + '\n');
 process.exit(failed ? 1 : 0);

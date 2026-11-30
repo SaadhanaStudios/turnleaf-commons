@@ -1,6 +1,6 @@
 name: Posting loop
 # GitHub's own timer has not fired on this repo since it went public (29 Nov), so this job is the timer.
-# It runs Post due's script every 10 minutes (and the Buffer TikTok top-up once an hour) for about 5 hours 40 minutes, then starts its next copy (public repos have free minutes).
+# It runs Post due's script every 10 minutes (the Buffer TikTok top-up once an hour, the Workroom sync every 30 minutes and the numbers every 3 hours) for about 5 hours 40 minutes, then starts its next copy (public repos have free minutes).
 # It shares the "posting" lane with Post due, so two jobs never post at once. Stop it by setting the repository variable
 # POSTING_ENABLED to "false" (each round checks it) or by disabling this workflow.
 on:
@@ -26,6 +26,7 @@ jobs:
         with:
           node-version: 20
       - run: pip install -q pyyaml
+      - run: npm install --no-save --no-audit --no-fund @neondatabase/serverless@1.2.1   # the Workroom database client
       - name: Post every 10 minutes
         env:
           META_SYSTEM_USER_TOKEN: ${{ secrets.META_SYSTEM_USER_TOKEN }}
@@ -34,6 +35,8 @@ jobs:
           THREADS_TOKEN_CAROL: ${{ secrets.THREADS_TOKEN_CAROL }}
           PINTEREST_TOKEN: ${{ secrets.PINTEREST_TOKEN }}
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          NEON_DATABASE_URL: ${{ secrets.NEON_DATABASE_URL }}
+          RUNS_FILE: /tmp/runs.jsonl
           ENABLED: ${{ vars.POSTING_ENABLED }}
           DRY_RUN: 'false'
         run: |
@@ -51,7 +54,12 @@ jobs:
               timeout 300 node 13-publisher/buffer-load.mjs || echo "PROBLEM: Buffer load failed or timed out"
               git add 13-publisher/plan/buffer-loaded.json 2>/dev/null || true
               git diff --cached --quiet || { git commit -q -m "Loaded into Buffer: $(date -u +%FT%RZ)" && bash .github/push.sh; }
-            fi; round=$((round+1))
+            fi
+            # The Workroom database (Neon): posting state every 30 minutes, numbers from every platform every 3 hours.
+            # Each step is cut off so it can never hold up posting; both print counts only.
+            if [ $((round % 3)) = 0 ]; then timeout 180 node 13-publisher/sync-db.mjs || echo "PROBLEM: Workroom sync failed or timed out"; fi
+            if [ $((round % 18)) = 0 ]; then timeout 900 node 13-publisher/collect.mjs || echo "PROBLEM: numbers collection failed or timed out"; fi
+            round=$((round+1))
             sleep 600
           done
       - name: Start the next copy
