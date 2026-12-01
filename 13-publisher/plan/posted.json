@@ -6340,5 +6340,17 @@
  "stories-alice-hl|hl-105": {
   "at": "2026-12-01T00:40:00.566Z",
   "link": "18079841732727699"
+ },
+ "stories-alice-hl|hl-106": {
+  "at": "2026-12-01T00:50:16.388Z",
+  "link": "18124307869981548"
+ },
+ "fb-carol|quote-q01": {
+  "at": "2026-12-01T00:50:21.821Z",
+  "link": "https://www.facebook.com/1455625404300437_122101130403565561"
+ },
+ "th-carol|quote-q01": {
+  "at": "2026-12-01T00:50:59.447Z",
+  "link": "https://www.threads.com/@turnleaf.achristmascarol/post/DgYu1zHjmGs"
  }
 }
