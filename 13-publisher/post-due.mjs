@@ -46,11 +46,12 @@ const FORCE = (process.env.FORCE || '').split(',').map(x => x.trim()).filter(Boo
 const due = sched.posts.filter(r => !posted[`${r.seq}|${r.ref}`] && (FORCE.length ? FORCE.includes(`${r.seq}|${r.ref}`) : SEQS.includes(r.seq) && r.at <= NOW));
 const lines = []; let failed = false, done = 0;
 const say = (ok, msg) => { const s = `${ok ? 'OK' : 'PROBLEM'} · ${msg}`; lines.push(s); console.log(s); if (!ok) failed = true; };
-const blocked = new Set(), igCount = {}, storyRun = {}; let pins = 0;
+const blocked = new Set(), igCount = {}, storyRun = {}, dryChecked = {}; let pins = 0;
 for (const r of due) {
   if (done >= MAX) break;
   if (blocked.has(r.seq)) continue;
-  if (paused[r.seq]) { blocked.add(r.seq); say(true, `${r.seq}: paused since ${paused[r.seq].at} (${paused[r.seq].why}); remove it from plan/paused.json to resume`); continue; }
+  if (paused[r.seq] && DRY && !(r.seq in dryChecked)) { dryChecked[r.seq] = 1; say(true, `${r.seq}: paused (${paused[r.seq].why.slice(0, 60)}…); checked anyway, as this is a dry run`); }   // a dry run posts nothing, so it checks a held sequence too
+  if (paused[r.seq] && !DRY) { blocked.add(r.seq); say(true, `${r.seq}: paused since ${paused[r.seq].at} (${paused[r.seq].why}); remove it from plan/paused.json to resume`); continue; }
   if (isStory(r.seq) && (storyRun[r.seq] || 0) >= 2) continue;   // Stories: at most two a run per sequence, one on time plus one catching up after a skipped run; the 90-a-day guard still holds
   if (asOf(r.seq) === 'pin-hub' && !pinterestReady()) { blocked.add(r.seq); say(true, 'pin-hub: waiting for the PINTEREST_TOKEN secret'); continue; }
   if (asOf(r.seq) === 'pin-hub' && pins >= 4) continue;   // never more than 4 Pins a run (the plan's pace is one every 15 minutes), so a late start never bursts
