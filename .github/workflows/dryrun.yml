@@ -1,0 +1,23 @@
+name: Carol Stories dry run (one-off)
+# One-off, 10 Dec 2026: a dry run of stories-carol with the real keys, outside the "posting" lane (the Posting loop holds it
+# for hours). Posts nothing and commits nothing. This branch is to be deleted.
+on:
+  push:
+    branches: [upload-carol-stories]
+jobs:
+  dry:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - run: pip install -q pyyaml
+      - name: Dry run, as if it were 11 Dec 10:20 and a day later
+        env:
+          META_SYSTEM_USER_TOKEN: ${{ secrets.META_SYSTEM_USER_TOKEN }}
+          DRY_RUN: 'true'
+          SEQUENCES: stories-carol
+        run: |
+          NOW="2026-12-11 10:20" node 13-publisher/post-due.mjs || true
+          NOW="2026-12-12 10:00" node 13-publisher/post-due.mjs || true
