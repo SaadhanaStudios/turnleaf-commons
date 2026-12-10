@@ -27652,6 +27652,3567 @@
      "row": 1
     }
    ]
+  },
+  {
+   "id": "stories-carol",
+   "as": "ig-carol",
+   "platform": "Instagram Story",
+   "account": "@turnleaf.achristmascarol",
+   "rule": "Light page Stories, one Highlight set at a time as one block: the last unit first, Start here last; each set in reading order. Dark Stories are not posted.",
+   "posts": [
+    {
+     "seq": 1,
+     "ref": "story-221-text",
+     "label": "Story · V · 1 of 23",
+     "images": [
+      "stories/story-221-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "V"
+    },
+    {
+     "seq": 2,
+     "ref": "story-222-text",
+     "label": "Story · V · 2 of 23",
+     "images": [
+      "stories/story-222-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "V"
+    },
+    {
+     "seq": 3,
+     "ref": "story-223-text",
+     "label": "Story · V · 3 of 23",
+     "images": [
+      "stories/story-223-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "V"
+    },
+    {
+     "seq": 4,
+     "ref": "story-224-text",
+     "label": "Story · V · 4 of 23",
+     "images": [
+      "stories/story-224-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "V"
+    },
+    {
+     "seq": 5,
+     "ref": "story-225-text",
+     "label": "Story · V · 5 of 23",
+     "images": [
+      "stories/story-225-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "V"
+    },
+    {
+     "seq": 6,
+     "ref": "story-226-text",
+     "label": "Story · V · 6 of 23",
+     "images": [
+      "stories/story-226-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "V"
+    },
+    {
+     "seq": 7,
+     "ref": "story-227-text",
+     "label": "Story · V · 7 of 23",
+     "images": [
+      "stories/story-227-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "V"
+    },
+    {
+     "seq": 8,
+     "ref": "story-228-text",
+     "label": "Story · V · 8 of 23",
+     "images": [
+      "stories/story-228-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "V"
+    },
+    {
+     "seq": 9,
+     "ref": "story-229-text",
+     "label": "Story · V · 9 of 23",
+     "images": [
+      "stories/story-229-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "V"
+    },
+    {
+     "seq": 10,
+     "ref": "story-230-text",
+     "label": "Story · V · 10 of 23",
+     "images": [
+      "stories/story-230-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "V"
+    },
+    {
+     "seq": 11,
+     "ref": "story-231-text",
+     "label": "Story · V · 11 of 23",
+     "images": [
+      "stories/story-231-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "V"
+    },
+    {
+     "seq": 12,
+     "ref": "story-232-text",
+     "label": "Story · V · 12 of 23",
+     "images": [
+      "stories/story-232-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "V"
+    },
+    {
+     "seq": 13,
+     "ref": "story-233-text",
+     "label": "Story · V · 13 of 23",
+     "images": [
+      "stories/story-233-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "V"
+    },
+    {
+     "seq": 14,
+     "ref": "story-234-plate",
+     "label": "Story · V · 14 of 23",
+     "images": [
+      "stories/story-234-plate.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "V"
+    },
+    {
+     "seq": 15,
+     "ref": "story-235-text",
+     "label": "Story · V · 15 of 23",
+     "images": [
+      "stories/story-235-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "V"
+    },
+    {
+     "seq": 16,
+     "ref": "story-236-text",
+     "label": "Story · V · 16 of 23",
+     "images": [
+      "stories/story-236-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "V"
+    },
+    {
+     "seq": 17,
+     "ref": "story-237-plate",
+     "label": "Story · V · 17 of 23",
+     "images": [
+      "stories/story-237-plate.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "V"
+    },
+    {
+     "seq": 18,
+     "ref": "story-238-plate",
+     "label": "Story · V · 18 of 23",
+     "images": [
+      "stories/story-238-plate.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "V"
+    },
+    {
+     "seq": 19,
+     "ref": "story-239-text",
+     "label": "Story · V · 19 of 23",
+     "images": [
+      "stories/story-239-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "V"
+    },
+    {
+     "seq": 20,
+     "ref": "story-240-text",
+     "label": "Story · V · 20 of 23",
+     "images": [
+      "stories/story-240-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "V"
+    },
+    {
+     "seq": 21,
+     "ref": "story-241-text",
+     "label": "Story · V · 21 of 23",
+     "images": [
+      "stories/story-241-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "V"
+    },
+    {
+     "seq": 22,
+     "ref": "story-242-text",
+     "label": "Story · V · 22 of 23",
+     "images": [
+      "stories/story-242-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "V"
+    },
+    {
+     "seq": 23,
+     "ref": "story-end-of-book",
+     "label": "Story · V · 23 of 23",
+     "images": [
+      "stories/story-end-of-book.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "V"
+    },
+    {
+     "seq": 24,
+     "ref": "story-178-text",
+     "label": "Story · IV · 1 of 44",
+     "images": [
+      "stories/story-178-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "IV"
+    },
+    {
+     "seq": 25,
+     "ref": "story-179-text",
+     "label": "Story · IV · 2 of 44",
+     "images": [
+      "stories/story-179-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "IV"
+    },
+    {
+     "seq": 26,
+     "ref": "story-180-text",
+     "label": "Story · IV · 3 of 44",
+     "images": [
+      "stories/story-180-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "IV"
+    },
+    {
+     "seq": 27,
+     "ref": "story-181-text",
+     "label": "Story · IV · 4 of 44",
+     "images": [
+      "stories/story-181-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "IV"
+    },
+    {
+     "seq": 28,
+     "ref": "story-182-text",
+     "label": "Story · IV · 5 of 44",
+     "images": [
+      "stories/story-182-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "IV"
+    },
+    {
+     "seq": 29,
+     "ref": "story-183-text",
+     "label": "Story · IV · 6 of 44",
+     "images": [
+      "stories/story-183-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "IV"
+    },
+    {
+     "seq": 30,
+     "ref": "story-184-text",
+     "label": "Story · IV · 7 of 44",
+     "images": [
+      "stories/story-184-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "IV"
+    },
+    {
+     "seq": 31,
+     "ref": "story-185-text",
+     "label": "Story · IV · 8 of 44",
+     "images": [
+      "stories/story-185-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "IV"
+    },
+    {
+     "seq": 32,
+     "ref": "story-186-plate",
+     "label": "Story · IV · 9 of 44",
+     "images": [
+      "stories/story-186-plate.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "IV"
+    },
+    {
+     "seq": 33,
+     "ref": "story-187-text",
+     "label": "Story · IV · 10 of 44",
+     "images": [
+      "stories/story-187-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "IV"
+    },
+    {
+     "seq": 34,
+     "ref": "story-188-text",
+     "label": "Story · IV · 11 of 44",
+     "images": [
+      "stories/story-188-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "IV"
+    },
+    {
+     "seq": 35,
+     "ref": "story-189-text",
+     "label": "Story · IV · 12 of 44",
+     "images": [
+      "stories/story-189-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "IV"
+    },
+    {
+     "seq": 36,
+     "ref": "story-190-text",
+     "label": "Story · IV · 13 of 44",
+     "images": [
+      "stories/story-190-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "IV"
+    },
+    {
+     "seq": 37,
+     "ref": "story-191-text",
+     "label": "Story · IV · 14 of 44",
+     "images": [
+      "stories/story-191-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "IV"
+    },
+    {
+     "seq": 38,
+     "ref": "story-192-text",
+     "label": "Story · IV · 15 of 44",
+     "images": [
+      "stories/story-192-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "IV"
+    },
+    {
+     "seq": 39,
+     "ref": "story-193-text",
+     "label": "Story · IV · 16 of 44",
+     "images": [
+      "stories/story-193-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "IV"
+    },
+    {
+     "seq": 40,
+     "ref": "story-194-text",
+     "label": "Story · IV · 17 of 44",
+     "images": [
+      "stories/story-194-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "IV"
+    },
+    {
+     "seq": 41,
+     "ref": "story-195-text",
+     "label": "Story · IV · 18 of 44",
+     "images": [
+      "stories/story-195-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "IV"
+    },
+    {
+     "seq": 42,
+     "ref": "story-196-text",
+     "label": "Story · IV · 19 of 44",
+     "images": [
+      "stories/story-196-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "IV"
+    },
+    {
+     "seq": 43,
+     "ref": "story-197-plate",
+     "label": "Story · IV · 20 of 44",
+     "images": [
+      "stories/story-197-plate.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "IV"
+    },
+    {
+     "seq": 44,
+     "ref": "story-198-text",
+     "label": "Story · IV · 21 of 44",
+     "images": [
+      "stories/story-198-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "IV"
+    },
+    {
+     "seq": 45,
+     "ref": "story-199-text",
+     "label": "Story · IV · 22 of 44",
+     "images": [
+      "stories/story-199-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "IV"
+    },
+    {
+     "seq": 46,
+     "ref": "story-200-text",
+     "label": "Story · IV · 23 of 44",
+     "images": [
+      "stories/story-200-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "IV"
+    },
+    {
+     "seq": 47,
+     "ref": "story-201-text",
+     "label": "Story · IV · 24 of 44",
+     "images": [
+      "stories/story-201-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "IV"
+    },
+    {
+     "seq": 48,
+     "ref": "story-202-text",
+     "label": "Story · IV · 25 of 44",
+     "images": [
+      "stories/story-202-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "IV"
+    },
+    {
+     "seq": 49,
+     "ref": "story-203-text",
+     "label": "Story · IV · 26 of 44",
+     "images": [
+      "stories/story-203-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "IV"
+    },
+    {
+     "seq": 50,
+     "ref": "story-204-text",
+     "label": "Story · IV · 27 of 44",
+     "images": [
+      "stories/story-204-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "IV"
+    },
+    {
+     "seq": 51,
+     "ref": "story-205-text",
+     "label": "Story · IV · 28 of 44",
+     "images": [
+      "stories/story-205-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "IV"
+    },
+    {
+     "seq": 52,
+     "ref": "story-206-text",
+     "label": "Story · IV · 29 of 44",
+     "images": [
+      "stories/story-206-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "IV"
+    },
+    {
+     "seq": 53,
+     "ref": "story-207-text",
+     "label": "Story · IV · 30 of 44",
+     "images": [
+      "stories/story-207-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "IV"
+    },
+    {
+     "seq": 54,
+     "ref": "story-208-text",
+     "label": "Story · IV · 31 of 44",
+     "images": [
+      "stories/story-208-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "IV"
+    },
+    {
+     "seq": 55,
+     "ref": "story-209-text",
+     "label": "Story · IV · 32 of 44",
+     "images": [
+      "stories/story-209-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "IV"
+    },
+    {
+     "seq": 56,
+     "ref": "story-210-text",
+     "label": "Story · IV · 33 of 44",
+     "images": [
+      "stories/story-210-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "IV"
+    },
+    {
+     "seq": 57,
+     "ref": "story-211-text",
+     "label": "Story · IV · 34 of 44",
+     "images": [
+      "stories/story-211-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "IV"
+    },
+    {
+     "seq": 58,
+     "ref": "story-212-text",
+     "label": "Story · IV · 35 of 44",
+     "images": [
+      "stories/story-212-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "IV"
+    },
+    {
+     "seq": 59,
+     "ref": "story-213-text",
+     "label": "Story · IV · 36 of 44",
+     "images": [
+      "stories/story-213-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "IV"
+    },
+    {
+     "seq": 60,
+     "ref": "story-214-text",
+     "label": "Story · IV · 37 of 44",
+     "images": [
+      "stories/story-214-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "IV"
+    },
+    {
+     "seq": 61,
+     "ref": "story-215-text",
+     "label": "Story · IV · 38 of 44",
+     "images": [
+      "stories/story-215-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "IV"
+    },
+    {
+     "seq": 62,
+     "ref": "story-216-text",
+     "label": "Story · IV · 39 of 44",
+     "images": [
+      "stories/story-216-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "IV"
+    },
+    {
+     "seq": 63,
+     "ref": "story-217-text",
+     "label": "Story · IV · 40 of 44",
+     "images": [
+      "stories/story-217-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "IV"
+    },
+    {
+     "seq": 64,
+     "ref": "story-218-plate",
+     "label": "Story · IV · 41 of 44",
+     "images": [
+      "stories/story-218-plate.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "IV"
+    },
+    {
+     "seq": 65,
+     "ref": "story-219-text",
+     "label": "Story · IV · 42 of 44",
+     "images": [
+      "stories/story-219-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "IV"
+    },
+    {
+     "seq": 66,
+     "ref": "story-220-text",
+     "label": "Story · IV · 43 of 44",
+     "images": [
+      "stories/story-220-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "IV"
+    },
+    {
+     "seq": 67,
+     "ref": "story-chapter-end-IV",
+     "label": "Story · IV · 44 of 44",
+     "images": [
+      "stories/story-chapter-end-IV.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "IV"
+    },
+    {
+     "seq": 68,
+     "ref": "story-113-text",
+     "label": "Story · III · 1 of 66",
+     "images": [
+      "stories/story-113-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "III"
+    },
+    {
+     "seq": 69,
+     "ref": "story-114-text",
+     "label": "Story · III · 2 of 66",
+     "images": [
+      "stories/story-114-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "III"
+    },
+    {
+     "seq": 70,
+     "ref": "story-115-text",
+     "label": "Story · III · 3 of 66",
+     "images": [
+      "stories/story-115-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "III"
+    },
+    {
+     "seq": 71,
+     "ref": "story-116-text",
+     "label": "Story · III · 4 of 66",
+     "images": [
+      "stories/story-116-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "III"
+    },
+    {
+     "seq": 72,
+     "ref": "story-117-text",
+     "label": "Story · III · 5 of 66",
+     "images": [
+      "stories/story-117-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "III"
+    },
+    {
+     "seq": 73,
+     "ref": "story-118-text",
+     "label": "Story · III · 6 of 66",
+     "images": [
+      "stories/story-118-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "III"
+    },
+    {
+     "seq": 74,
+     "ref": "story-119-plate",
+     "label": "Story · III · 7 of 66",
+     "images": [
+      "stories/story-119-plate.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "III"
+    },
+    {
+     "seq": 75,
+     "ref": "story-120-text",
+     "label": "Story · III · 8 of 66",
+     "images": [
+      "stories/story-120-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "III"
+    },
+    {
+     "seq": 76,
+     "ref": "story-121-text",
+     "label": "Story · III · 9 of 66",
+     "images": [
+      "stories/story-121-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "III"
+    },
+    {
+     "seq": 77,
+     "ref": "story-122-text",
+     "label": "Story · III · 10 of 66",
+     "images": [
+      "stories/story-122-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "III"
+    },
+    {
+     "seq": 78,
+     "ref": "story-123-text",
+     "label": "Story · III · 11 of 66",
+     "images": [
+      "stories/story-123-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "III"
+    },
+    {
+     "seq": 79,
+     "ref": "story-124-plate",
+     "label": "Story · III · 12 of 66",
+     "images": [
+      "stories/story-124-plate.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "III"
+    },
+    {
+     "seq": 80,
+     "ref": "story-125-text",
+     "label": "Story · III · 13 of 66",
+     "images": [
+      "stories/story-125-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "III"
+    },
+    {
+     "seq": 81,
+     "ref": "story-126-text",
+     "label": "Story · III · 14 of 66",
+     "images": [
+      "stories/story-126-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "III"
+    },
+    {
+     "seq": 82,
+     "ref": "story-127-text",
+     "label": "Story · III · 15 of 66",
+     "images": [
+      "stories/story-127-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "III"
+    },
+    {
+     "seq": 83,
+     "ref": "story-128-text",
+     "label": "Story · III · 16 of 66",
+     "images": [
+      "stories/story-128-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "III"
+    },
+    {
+     "seq": 84,
+     "ref": "story-129-text",
+     "label": "Story · III · 17 of 66",
+     "images": [
+      "stories/story-129-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "III"
+    },
+    {
+     "seq": 85,
+     "ref": "story-130-text",
+     "label": "Story · III · 18 of 66",
+     "images": [
+      "stories/story-130-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "III"
+    },
+    {
+     "seq": 86,
+     "ref": "story-131-text",
+     "label": "Story · III · 19 of 66",
+     "images": [
+      "stories/story-131-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "III"
+    },
+    {
+     "seq": 87,
+     "ref": "story-132-text",
+     "label": "Story · III · 20 of 66",
+     "images": [
+      "stories/story-132-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "III"
+    },
+    {
+     "seq": 88,
+     "ref": "story-133-text",
+     "label": "Story · III · 21 of 66",
+     "images": [
+      "stories/story-133-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "III"
+    },
+    {
+     "seq": 89,
+     "ref": "story-134-text",
+     "label": "Story · III · 22 of 66",
+     "images": [
+      "stories/story-134-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "III"
+    },
+    {
+     "seq": 90,
+     "ref": "story-135-text",
+     "label": "Story · III · 23 of 66",
+     "images": [
+      "stories/story-135-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "III"
+    },
+    {
+     "seq": 91,
+     "ref": "story-136-text",
+     "label": "Story · III · 24 of 66",
+     "images": [
+      "stories/story-136-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "III"
+    },
+    {
+     "seq": 92,
+     "ref": "story-137-plate",
+     "label": "Story · III · 25 of 66",
+     "images": [
+      "stories/story-137-plate.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "III"
+    },
+    {
+     "seq": 93,
+     "ref": "story-138-text",
+     "label": "Story · III · 26 of 66",
+     "images": [
+      "stories/story-138-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "III"
+    },
+    {
+     "seq": 94,
+     "ref": "story-139-text",
+     "label": "Story · III · 27 of 66",
+     "images": [
+      "stories/story-139-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "III"
+    },
+    {
+     "seq": 95,
+     "ref": "story-140-text",
+     "label": "Story · III · 28 of 66",
+     "images": [
+      "stories/story-140-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "III"
+    },
+    {
+     "seq": 96,
+     "ref": "story-141-text",
+     "label": "Story · III · 29 of 66",
+     "images": [
+      "stories/story-141-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "III"
+    },
+    {
+     "seq": 97,
+     "ref": "story-142-text",
+     "label": "Story · III · 30 of 66",
+     "images": [
+      "stories/story-142-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "III"
+    },
+    {
+     "seq": 98,
+     "ref": "story-143-plate",
+     "label": "Story · III · 31 of 66",
+     "images": [
+      "stories/story-143-plate.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "III"
+    },
+    {
+     "seq": 99,
+     "ref": "story-144-text",
+     "label": "Story · III · 32 of 66",
+     "images": [
+      "stories/story-144-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "III"
+    },
+    {
+     "seq": 100,
+     "ref": "story-145-text",
+     "label": "Story · III · 33 of 66",
+     "images": [
+      "stories/story-145-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "III"
+    },
+    {
+     "seq": 101,
+     "ref": "story-146-text",
+     "label": "Story · III · 34 of 66",
+     "images": [
+      "stories/story-146-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "III"
+    },
+    {
+     "seq": 102,
+     "ref": "story-147-text",
+     "label": "Story · III · 35 of 66",
+     "images": [
+      "stories/story-147-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "III"
+    },
+    {
+     "seq": 103,
+     "ref": "story-148-text",
+     "label": "Story · III · 36 of 66",
+     "images": [
+      "stories/story-148-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "III"
+    },
+    {
+     "seq": 104,
+     "ref": "story-149-text",
+     "label": "Story · III · 37 of 66",
+     "images": [
+      "stories/story-149-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "III"
+    },
+    {
+     "seq": 105,
+     "ref": "story-150-text",
+     "label": "Story · III · 38 of 66",
+     "images": [
+      "stories/story-150-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "III"
+    },
+    {
+     "seq": 106,
+     "ref": "story-151-text",
+     "label": "Story · III · 39 of 66",
+     "images": [
+      "stories/story-151-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "III"
+    },
+    {
+     "seq": 107,
+     "ref": "story-152-text",
+     "label": "Story · III · 40 of 66",
+     "images": [
+      "stories/story-152-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "III"
+    },
+    {
+     "seq": 108,
+     "ref": "story-153-text",
+     "label": "Story · III · 41 of 66",
+     "images": [
+      "stories/story-153-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "III"
+    },
+    {
+     "seq": 109,
+     "ref": "story-154-text",
+     "label": "Story · III · 42 of 66",
+     "images": [
+      "stories/story-154-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "III"
+    },
+    {
+     "seq": 110,
+     "ref": "story-155-text",
+     "label": "Story · III · 43 of 66",
+     "images": [
+      "stories/story-155-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "III"
+    },
+    {
+     "seq": 111,
+     "ref": "story-156-text",
+     "label": "Story · III · 44 of 66",
+     "images": [
+      "stories/story-156-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "III"
+    },
+    {
+     "seq": 112,
+     "ref": "story-157-text",
+     "label": "Story · III · 45 of 66",
+     "images": [
+      "stories/story-157-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "III"
+    },
+    {
+     "seq": 113,
+     "ref": "story-158-text",
+     "label": "Story · III · 46 of 66",
+     "images": [
+      "stories/story-158-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "III"
+    },
+    {
+     "seq": 114,
+     "ref": "story-159-text",
+     "label": "Story · III · 47 of 66",
+     "images": [
+      "stories/story-159-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "III"
+    },
+    {
+     "seq": 115,
+     "ref": "story-160-text",
+     "label": "Story · III · 48 of 66",
+     "images": [
+      "stories/story-160-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "III"
+    },
+    {
+     "seq": 116,
+     "ref": "story-161-text",
+     "label": "Story · III · 49 of 66",
+     "images": [
+      "stories/story-161-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "III"
+    },
+    {
+     "seq": 117,
+     "ref": "story-162-text",
+     "label": "Story · III · 50 of 66",
+     "images": [
+      "stories/story-162-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "III"
+    },
+    {
+     "seq": 118,
+     "ref": "story-163-text",
+     "label": "Story · III · 51 of 66",
+     "images": [
+      "stories/story-163-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "III"
+    },
+    {
+     "seq": 119,
+     "ref": "story-164-text",
+     "label": "Story · III · 52 of 66",
+     "images": [
+      "stories/story-164-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "III"
+    },
+    {
+     "seq": 120,
+     "ref": "story-165-text",
+     "label": "Story · III · 53 of 66",
+     "images": [
+      "stories/story-165-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "III"
+    },
+    {
+     "seq": 121,
+     "ref": "story-166-text",
+     "label": "Story · III · 54 of 66",
+     "images": [
+      "stories/story-166-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "III"
+    },
+    {
+     "seq": 122,
+     "ref": "story-167-plate",
+     "label": "Story · III · 55 of 66",
+     "images": [
+      "stories/story-167-plate.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "III"
+    },
+    {
+     "seq": 123,
+     "ref": "story-168-text",
+     "label": "Story · III · 56 of 66",
+     "images": [
+      "stories/story-168-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "III"
+    },
+    {
+     "seq": 124,
+     "ref": "story-169-text",
+     "label": "Story · III · 57 of 66",
+     "images": [
+      "stories/story-169-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "III"
+    },
+    {
+     "seq": 125,
+     "ref": "story-170-text",
+     "label": "Story · III · 58 of 66",
+     "images": [
+      "stories/story-170-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "III"
+    },
+    {
+     "seq": 126,
+     "ref": "story-171-text",
+     "label": "Story · III · 59 of 66",
+     "images": [
+      "stories/story-171-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "III"
+    },
+    {
+     "seq": 127,
+     "ref": "story-172-text",
+     "label": "Story · III · 60 of 66",
+     "images": [
+      "stories/story-172-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "III"
+    },
+    {
+     "seq": 128,
+     "ref": "story-173-text",
+     "label": "Story · III · 61 of 66",
+     "images": [
+      "stories/story-173-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "III"
+    },
+    {
+     "seq": 129,
+     "ref": "story-174-text",
+     "label": "Story · III · 62 of 66",
+     "images": [
+      "stories/story-174-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "III"
+    },
+    {
+     "seq": 130,
+     "ref": "story-175-text",
+     "label": "Story · III · 63 of 66",
+     "images": [
+      "stories/story-175-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "III"
+    },
+    {
+     "seq": 131,
+     "ref": "story-176-plate",
+     "label": "Story · III · 64 of 66",
+     "images": [
+      "stories/story-176-plate.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "III"
+    },
+    {
+     "seq": 132,
+     "ref": "story-177-text",
+     "label": "Story · III · 65 of 66",
+     "images": [
+      "stories/story-177-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "III"
+    },
+    {
+     "seq": 133,
+     "ref": "story-chapter-end-III",
+     "label": "Story · III · 66 of 66",
+     "images": [
+      "stories/story-chapter-end-III.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "III"
+    },
+    {
+     "seq": 134,
+     "ref": "story-062-text",
+     "label": "Story · II · 1 of 52",
+     "images": [
+      "stories/story-062-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "II"
+    },
+    {
+     "seq": 135,
+     "ref": "story-063-text",
+     "label": "Story · II · 2 of 52",
+     "images": [
+      "stories/story-063-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "II"
+    },
+    {
+     "seq": 136,
+     "ref": "story-064-text",
+     "label": "Story · II · 3 of 52",
+     "images": [
+      "stories/story-064-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "II"
+    },
+    {
+     "seq": 137,
+     "ref": "story-065-text",
+     "label": "Story · II · 4 of 52",
+     "images": [
+      "stories/story-065-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "II"
+    },
+    {
+     "seq": 138,
+     "ref": "story-066-text",
+     "label": "Story · II · 5 of 52",
+     "images": [
+      "stories/story-066-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "II"
+    },
+    {
+     "seq": 139,
+     "ref": "story-067-text",
+     "label": "Story · II · 6 of 52",
+     "images": [
+      "stories/story-067-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "II"
+    },
+    {
+     "seq": 140,
+     "ref": "story-068-text",
+     "label": "Story · II · 7 of 52",
+     "images": [
+      "stories/story-068-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "II"
+    },
+    {
+     "seq": 141,
+     "ref": "story-069-text",
+     "label": "Story · II · 8 of 52",
+     "images": [
+      "stories/story-069-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "II"
+    },
+    {
+     "seq": 142,
+     "ref": "story-070-text",
+     "label": "Story · II · 9 of 52",
+     "images": [
+      "stories/story-070-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "II"
+    },
+    {
+     "seq": 143,
+     "ref": "story-071-text",
+     "label": "Story · II · 10 of 52",
+     "images": [
+      "stories/story-071-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "II"
+    },
+    {
+     "seq": 144,
+     "ref": "story-072-text",
+     "label": "Story · II · 11 of 52",
+     "images": [
+      "stories/story-072-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "II"
+    },
+    {
+     "seq": 145,
+     "ref": "story-073-text",
+     "label": "Story · II · 12 of 52",
+     "images": [
+      "stories/story-073-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "II"
+    },
+    {
+     "seq": 146,
+     "ref": "story-074-text",
+     "label": "Story · II · 13 of 52",
+     "images": [
+      "stories/story-074-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "II"
+    },
+    {
+     "seq": 147,
+     "ref": "story-075-text",
+     "label": "Story · II · 14 of 52",
+     "images": [
+      "stories/story-075-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "II"
+    },
+    {
+     "seq": 148,
+     "ref": "story-076-text",
+     "label": "Story · II · 15 of 52",
+     "images": [
+      "stories/story-076-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "II"
+    },
+    {
+     "seq": 149,
+     "ref": "story-077-text",
+     "label": "Story · II · 16 of 52",
+     "images": [
+      "stories/story-077-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "II"
+    },
+    {
+     "seq": 150,
+     "ref": "story-078-text",
+     "label": "Story · II · 17 of 52",
+     "images": [
+      "stories/story-078-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "II"
+    },
+    {
+     "seq": 151,
+     "ref": "story-079-text",
+     "label": "Story · II · 18 of 52",
+     "images": [
+      "stories/story-079-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "II"
+    },
+    {
+     "seq": 152,
+     "ref": "story-080-text",
+     "label": "Story · II · 19 of 52",
+     "images": [
+      "stories/story-080-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "II"
+    },
+    {
+     "seq": 153,
+     "ref": "story-081-text",
+     "label": "Story · II · 20 of 52",
+     "images": [
+      "stories/story-081-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "II"
+    },
+    {
+     "seq": 154,
+     "ref": "story-082-text",
+     "label": "Story · II · 21 of 52",
+     "images": [
+      "stories/story-082-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "II"
+    },
+    {
+     "seq": 155,
+     "ref": "story-083-text",
+     "label": "Story · II · 22 of 52",
+     "images": [
+      "stories/story-083-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "II"
+    },
+    {
+     "seq": 156,
+     "ref": "story-084-plate",
+     "label": "Story · II · 23 of 52",
+     "images": [
+      "stories/story-084-plate.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "II"
+    },
+    {
+     "seq": 157,
+     "ref": "story-085-text",
+     "label": "Story · II · 24 of 52",
+     "images": [
+      "stories/story-085-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "II"
+    },
+    {
+     "seq": 158,
+     "ref": "story-086-text",
+     "label": "Story · II · 25 of 52",
+     "images": [
+      "stories/story-086-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "II"
+    },
+    {
+     "seq": 159,
+     "ref": "story-087-text",
+     "label": "Story · II · 26 of 52",
+     "images": [
+      "stories/story-087-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "II"
+    },
+    {
+     "seq": 160,
+     "ref": "story-088-text",
+     "label": "Story · II · 27 of 52",
+     "images": [
+      "stories/story-088-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "II"
+    },
+    {
+     "seq": 161,
+     "ref": "story-089-text",
+     "label": "Story · II · 28 of 52",
+     "images": [
+      "stories/story-089-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "II"
+    },
+    {
+     "seq": 162,
+     "ref": "story-090-text",
+     "label": "Story · II · 29 of 52",
+     "images": [
+      "stories/story-090-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "II"
+    },
+    {
+     "seq": 163,
+     "ref": "story-091-text",
+     "label": "Story · II · 30 of 52",
+     "images": [
+      "stories/story-091-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "II"
+    },
+    {
+     "seq": 164,
+     "ref": "story-092-plate",
+     "label": "Story · II · 31 of 52",
+     "images": [
+      "stories/story-092-plate.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "II"
+    },
+    {
+     "seq": 165,
+     "ref": "story-093-text",
+     "label": "Story · II · 32 of 52",
+     "images": [
+      "stories/story-093-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "II"
+    },
+    {
+     "seq": 166,
+     "ref": "story-094-text",
+     "label": "Story · II · 33 of 52",
+     "images": [
+      "stories/story-094-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "II"
+    },
+    {
+     "seq": 167,
+     "ref": "story-095-text",
+     "label": "Story · II · 34 of 52",
+     "images": [
+      "stories/story-095-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "II"
+    },
+    {
+     "seq": 168,
+     "ref": "story-096-text",
+     "label": "Story · II · 35 of 52",
+     "images": [
+      "stories/story-096-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "II"
+    },
+    {
+     "seq": 169,
+     "ref": "story-097-text",
+     "label": "Story · II · 36 of 52",
+     "images": [
+      "stories/story-097-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "II"
+    },
+    {
+     "seq": 170,
+     "ref": "story-098-text",
+     "label": "Story · II · 37 of 52",
+     "images": [
+      "stories/story-098-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "II"
+    },
+    {
+     "seq": 171,
+     "ref": "story-099-text",
+     "label": "Story · II · 38 of 52",
+     "images": [
+      "stories/story-099-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "II"
+    },
+    {
+     "seq": 172,
+     "ref": "story-100-text",
+     "label": "Story · II · 39 of 52",
+     "images": [
+      "stories/story-100-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "II"
+    },
+    {
+     "seq": 173,
+     "ref": "story-101-text",
+     "label": "Story · II · 40 of 52",
+     "images": [
+      "stories/story-101-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "II"
+    },
+    {
+     "seq": 174,
+     "ref": "story-102-plate",
+     "label": "Story · II · 41 of 52",
+     "images": [
+      "stories/story-102-plate.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "II"
+    },
+    {
+     "seq": 175,
+     "ref": "story-103-text",
+     "label": "Story · II · 42 of 52",
+     "images": [
+      "stories/story-103-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "II"
+    },
+    {
+     "seq": 176,
+     "ref": "story-104-text",
+     "label": "Story · II · 43 of 52",
+     "images": [
+      "stories/story-104-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "II"
+    },
+    {
+     "seq": 177,
+     "ref": "story-105-text",
+     "label": "Story · II · 44 of 52",
+     "images": [
+      "stories/story-105-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "II"
+    },
+    {
+     "seq": 178,
+     "ref": "story-106-text",
+     "label": "Story · II · 45 of 52",
+     "images": [
+      "stories/story-106-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "II"
+    },
+    {
+     "seq": 179,
+     "ref": "story-107-plate",
+     "label": "Story · II · 46 of 52",
+     "images": [
+      "stories/story-107-plate.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "II"
+    },
+    {
+     "seq": 180,
+     "ref": "story-108-plate",
+     "label": "Story · II · 47 of 52",
+     "images": [
+      "stories/story-108-plate.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "II"
+    },
+    {
+     "seq": 181,
+     "ref": "story-109-text",
+     "label": "Story · II · 48 of 52",
+     "images": [
+      "stories/story-109-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "II"
+    },
+    {
+     "seq": 182,
+     "ref": "story-110-text",
+     "label": "Story · II · 49 of 52",
+     "images": [
+      "stories/story-110-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "II"
+    },
+    {
+     "seq": 183,
+     "ref": "story-111-text",
+     "label": "Story · II · 50 of 52",
+     "images": [
+      "stories/story-111-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "II"
+    },
+    {
+     "seq": 184,
+     "ref": "story-112-plate",
+     "label": "Story · II · 51 of 52",
+     "images": [
+      "stories/story-112-plate.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "II"
+    },
+    {
+     "seq": 185,
+     "ref": "story-chapter-end-II",
+     "label": "Story · II · 52 of 52",
+     "images": [
+      "stories/story-chapter-end-II.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "II"
+    },
+    {
+     "seq": 186,
+     "ref": "story-006-text",
+     "label": "Story · I · 1 of 57",
+     "images": [
+      "stories/story-006-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "I"
+    },
+    {
+     "seq": 187,
+     "ref": "story-007-text",
+     "label": "Story · I · 2 of 57",
+     "images": [
+      "stories/story-007-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "I"
+    },
+    {
+     "seq": 188,
+     "ref": "story-008-text",
+     "label": "Story · I · 3 of 57",
+     "images": [
+      "stories/story-008-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "I"
+    },
+    {
+     "seq": 189,
+     "ref": "story-009-text",
+     "label": "Story · I · 4 of 57",
+     "images": [
+      "stories/story-009-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "I"
+    },
+    {
+     "seq": 190,
+     "ref": "story-010-text",
+     "label": "Story · I · 5 of 57",
+     "images": [
+      "stories/story-010-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "I"
+    },
+    {
+     "seq": 191,
+     "ref": "story-011-text",
+     "label": "Story · I · 6 of 57",
+     "images": [
+      "stories/story-011-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "I"
+    },
+    {
+     "seq": 192,
+     "ref": "story-012-text",
+     "label": "Story · I · 7 of 57",
+     "images": [
+      "stories/story-012-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "I"
+    },
+    {
+     "seq": 193,
+     "ref": "story-013-text",
+     "label": "Story · I · 8 of 57",
+     "images": [
+      "stories/story-013-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "I"
+    },
+    {
+     "seq": 194,
+     "ref": "story-014-text",
+     "label": "Story · I · 9 of 57",
+     "images": [
+      "stories/story-014-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "I"
+    },
+    {
+     "seq": 195,
+     "ref": "story-015-text",
+     "label": "Story · I · 10 of 57",
+     "images": [
+      "stories/story-015-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "I"
+    },
+    {
+     "seq": 196,
+     "ref": "story-016-text",
+     "label": "Story · I · 11 of 57",
+     "images": [
+      "stories/story-016-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "I"
+    },
+    {
+     "seq": 197,
+     "ref": "story-017-text",
+     "label": "Story · I · 12 of 57",
+     "images": [
+      "stories/story-017-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "I"
+    },
+    {
+     "seq": 198,
+     "ref": "story-018-text",
+     "label": "Story · I · 13 of 57",
+     "images": [
+      "stories/story-018-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "I"
+    },
+    {
+     "seq": 199,
+     "ref": "story-019-text",
+     "label": "Story · I · 14 of 57",
+     "images": [
+      "stories/story-019-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "I"
+    },
+    {
+     "seq": 200,
+     "ref": "story-020-plate",
+     "label": "Story · I · 15 of 57",
+     "images": [
+      "stories/story-020-plate.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "I"
+    },
+    {
+     "seq": 201,
+     "ref": "story-021-text",
+     "label": "Story · I · 16 of 57",
+     "images": [
+      "stories/story-021-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "I"
+    },
+    {
+     "seq": 202,
+     "ref": "story-022-text",
+     "label": "Story · I · 17 of 57",
+     "images": [
+      "stories/story-022-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "I"
+    },
+    {
+     "seq": 203,
+     "ref": "story-023-text",
+     "label": "Story · I · 18 of 57",
+     "images": [
+      "stories/story-023-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "I"
+    },
+    {
+     "seq": 204,
+     "ref": "story-024-text",
+     "label": "Story · I · 19 of 57",
+     "images": [
+      "stories/story-024-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "I"
+    },
+    {
+     "seq": 205,
+     "ref": "story-025-text",
+     "label": "Story · I · 20 of 57",
+     "images": [
+      "stories/story-025-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "I"
+    },
+    {
+     "seq": 206,
+     "ref": "story-026-text",
+     "label": "Story · I · 21 of 57",
+     "images": [
+      "stories/story-026-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "I"
+    },
+    {
+     "seq": 207,
+     "ref": "story-027-text",
+     "label": "Story · I · 22 of 57",
+     "images": [
+      "stories/story-027-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "I"
+    },
+    {
+     "seq": 208,
+     "ref": "story-028-text",
+     "label": "Story · I · 23 of 57",
+     "images": [
+      "stories/story-028-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "I"
+    },
+    {
+     "seq": 209,
+     "ref": "story-029-text",
+     "label": "Story · I · 24 of 57",
+     "images": [
+      "stories/story-029-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "I"
+    },
+    {
+     "seq": 210,
+     "ref": "story-030-plate",
+     "label": "Story · I · 25 of 57",
+     "images": [
+      "stories/story-030-plate.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "I"
+    },
+    {
+     "seq": 211,
+     "ref": "story-031-text",
+     "label": "Story · I · 26 of 57",
+     "images": [
+      "stories/story-031-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "I"
+    },
+    {
+     "seq": 212,
+     "ref": "story-032-text",
+     "label": "Story · I · 27 of 57",
+     "images": [
+      "stories/story-032-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "I"
+    },
+    {
+     "seq": 213,
+     "ref": "story-033-text",
+     "label": "Story · I · 28 of 57",
+     "images": [
+      "stories/story-033-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "I"
+    },
+    {
+     "seq": 214,
+     "ref": "story-034-text",
+     "label": "Story · I · 29 of 57",
+     "images": [
+      "stories/story-034-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "I"
+    },
+    {
+     "seq": 215,
+     "ref": "story-035-text",
+     "label": "Story · I · 30 of 57",
+     "images": [
+      "stories/story-035-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "I"
+    },
+    {
+     "seq": 216,
+     "ref": "story-036-text",
+     "label": "Story · I · 31 of 57",
+     "images": [
+      "stories/story-036-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "I"
+    },
+    {
+     "seq": 217,
+     "ref": "story-037-plate",
+     "label": "Story · I · 32 of 57",
+     "images": [
+      "stories/story-037-plate.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "I"
+    },
+    {
+     "seq": 218,
+     "ref": "story-038-text",
+     "label": "Story · I · 33 of 57",
+     "images": [
+      "stories/story-038-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "I"
+    },
+    {
+     "seq": 219,
+     "ref": "story-039-text",
+     "label": "Story · I · 34 of 57",
+     "images": [
+      "stories/story-039-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "I"
+    },
+    {
+     "seq": 220,
+     "ref": "story-040-text",
+     "label": "Story · I · 35 of 57",
+     "images": [
+      "stories/story-040-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "I"
+    },
+    {
+     "seq": 221,
+     "ref": "story-041-text",
+     "label": "Story · I · 36 of 57",
+     "images": [
+      "stories/story-041-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "I"
+    },
+    {
+     "seq": 222,
+     "ref": "story-042-plate",
+     "label": "Story · I · 37 of 57",
+     "images": [
+      "stories/story-042-plate.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "I"
+    },
+    {
+     "seq": 223,
+     "ref": "story-043-plate",
+     "label": "Story · I · 38 of 57",
+     "images": [
+      "stories/story-043-plate.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "I"
+    },
+    {
+     "seq": 224,
+     "ref": "story-044-text",
+     "label": "Story · I · 39 of 57",
+     "images": [
+      "stories/story-044-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "I"
+    },
+    {
+     "seq": 225,
+     "ref": "story-045-text",
+     "label": "Story · I · 40 of 57",
+     "images": [
+      "stories/story-045-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "I"
+    },
+    {
+     "seq": 226,
+     "ref": "story-046-text",
+     "label": "Story · I · 41 of 57",
+     "images": [
+      "stories/story-046-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "I"
+    },
+    {
+     "seq": 227,
+     "ref": "story-047-text",
+     "label": "Story · I · 42 of 57",
+     "images": [
+      "stories/story-047-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "I"
+    },
+    {
+     "seq": 228,
+     "ref": "story-048-text",
+     "label": "Story · I · 43 of 57",
+     "images": [
+      "stories/story-048-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "I"
+    },
+    {
+     "seq": 229,
+     "ref": "story-049-text",
+     "label": "Story · I · 44 of 57",
+     "images": [
+      "stories/story-049-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "I"
+    },
+    {
+     "seq": 230,
+     "ref": "story-050-text",
+     "label": "Story · I · 45 of 57",
+     "images": [
+      "stories/story-050-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "I"
+    },
+    {
+     "seq": 231,
+     "ref": "story-051-text",
+     "label": "Story · I · 46 of 57",
+     "images": [
+      "stories/story-051-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "I"
+    },
+    {
+     "seq": 232,
+     "ref": "story-052-plate",
+     "label": "Story · I · 47 of 57",
+     "images": [
+      "stories/story-052-plate.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "I"
+    },
+    {
+     "seq": 233,
+     "ref": "story-053-text",
+     "label": "Story · I · 48 of 57",
+     "images": [
+      "stories/story-053-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "I"
+    },
+    {
+     "seq": 234,
+     "ref": "story-054-text",
+     "label": "Story · I · 49 of 57",
+     "images": [
+      "stories/story-054-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "I"
+    },
+    {
+     "seq": 235,
+     "ref": "story-055-text",
+     "label": "Story · I · 50 of 57",
+     "images": [
+      "stories/story-055-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "I"
+    },
+    {
+     "seq": 236,
+     "ref": "story-056-text",
+     "label": "Story · I · 51 of 57",
+     "images": [
+      "stories/story-056-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "I"
+    },
+    {
+     "seq": 237,
+     "ref": "story-057-text",
+     "label": "Story · I · 52 of 57",
+     "images": [
+      "stories/story-057-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "I"
+    },
+    {
+     "seq": 238,
+     "ref": "story-058-text",
+     "label": "Story · I · 53 of 57",
+     "images": [
+      "stories/story-058-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "I"
+    },
+    {
+     "seq": 239,
+     "ref": "story-059-plate",
+     "label": "Story · I · 54 of 57",
+     "images": [
+      "stories/story-059-plate.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "I"
+    },
+    {
+     "seq": 240,
+     "ref": "story-060-plate",
+     "label": "Story · I · 55 of 57",
+     "images": [
+      "stories/story-060-plate.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "I"
+    },
+    {
+     "seq": 241,
+     "ref": "story-061-text",
+     "label": "Story · I · 56 of 57",
+     "images": [
+      "stories/story-061-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "I"
+    },
+    {
+     "seq": 242,
+     "ref": "story-chapter-end-I",
+     "label": "Story · I · 57 of 57",
+     "images": [
+      "stories/story-chapter-end-I.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "I"
+    },
+    {
+     "seq": 243,
+     "ref": "story-001-plate",
+     "label": "Story · Start here · 1 of 5",
+     "images": [
+      "stories/story-001-plate.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "Start here"
+    },
+    {
+     "seq": 244,
+     "ref": "story-002-text",
+     "label": "Story · Start here · 2 of 5",
+     "images": [
+      "stories/story-002-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "Start here"
+    },
+    {
+     "seq": 245,
+     "ref": "story-003-text",
+     "label": "Story · Start here · 3 of 5",
+     "images": [
+      "stories/story-003-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "Start here"
+    },
+    {
+     "seq": 246,
+     "ref": "story-004-text",
+     "label": "Story · Start here · 4 of 5",
+     "images": [
+      "stories/story-004-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "Start here"
+    },
+    {
+     "seq": 247,
+     "ref": "story-005-text",
+     "label": "Story · Start here · 5 of 5",
+     "images": [
+      "stories/story-005-text.jpg"
+     ],
+     "text": {},
+     "checks": [],
+     "note": "",
+     "kind": "story",
+     "highlight": "Start here"
+    }
+   ]
   }
- ]
+ ],
+ "stories": {
+  "ig-carol": {
+   "rule": "Light page Stories, one Highlight set at a time as one block: the last unit first, Start here last; each set in reading order. Dark Stories are not posted. Highlights are made on Instagram web from the archive, one per set; \"Save story to archive\" must be on first.",
+   "sets": [
+    {
+     "label": "Before Stave I",
+     "highlight": "Start here",
+     "images": [
+      "stories/story-001-plate.jpg",
+      "stories/story-002-text.jpg",
+      "stories/story-003-text.jpg",
+      "stories/story-004-text.jpg",
+      "stories/story-005-text.jpg"
+     ],
+     "cover": "stories/story-002-text.jpg",
+     "count": 5
+    },
+    {
+     "label": "Stave I, Marley’s Ghost",
+     "highlight": "I",
+     "images": [
+      "stories/story-006-text.jpg",
+      "stories/story-007-text.jpg",
+      "stories/story-008-text.jpg",
+      "stories/story-009-text.jpg",
+      "stories/story-010-text.jpg",
+      "stories/story-011-text.jpg",
+      "stories/story-012-text.jpg",
+      "stories/story-013-text.jpg",
+      "stories/story-014-text.jpg",
+      "stories/story-015-text.jpg",
+      "stories/story-016-text.jpg",
+      "stories/story-017-text.jpg",
+      "stories/story-018-text.jpg",
+      "stories/story-019-text.jpg",
+      "stories/story-020-plate.jpg",
+      "stories/story-021-text.jpg",
+      "stories/story-022-text.jpg",
+      "stories/story-023-text.jpg",
+      "stories/story-024-text.jpg",
+      "stories/story-025-text.jpg",
+      "stories/story-026-text.jpg",
+      "stories/story-027-text.jpg",
+      "stories/story-028-text.jpg",
+      "stories/story-029-text.jpg",
+      "stories/story-030-plate.jpg",
+      "stories/story-031-text.jpg",
+      "stories/story-032-text.jpg",
+      "stories/story-033-text.jpg",
+      "stories/story-034-text.jpg",
+      "stories/story-035-text.jpg",
+      "stories/story-036-text.jpg",
+      "stories/story-037-plate.jpg",
+      "stories/story-038-text.jpg",
+      "stories/story-039-text.jpg",
+      "stories/story-040-text.jpg",
+      "stories/story-041-text.jpg",
+      "stories/story-042-plate.jpg",
+      "stories/story-043-plate.jpg",
+      "stories/story-044-text.jpg",
+      "stories/story-045-text.jpg",
+      "stories/story-046-text.jpg",
+      "stories/story-047-text.jpg",
+      "stories/story-048-text.jpg",
+      "stories/story-049-text.jpg",
+      "stories/story-050-text.jpg",
+      "stories/story-051-text.jpg",
+      "stories/story-052-plate.jpg",
+      "stories/story-053-text.jpg",
+      "stories/story-054-text.jpg",
+      "stories/story-055-text.jpg",
+      "stories/story-056-text.jpg",
+      "stories/story-057-text.jpg",
+      "stories/story-058-text.jpg",
+      "stories/story-059-plate.jpg",
+      "stories/story-060-plate.jpg",
+      "stories/story-061-text.jpg",
+      "stories/story-chapter-end-I.jpg"
+     ],
+     "cover": "stories/story-006-text.jpg",
+     "count": 57
+    },
+    {
+     "label": "Stave II, The First of the Three Spirits",
+     "highlight": "II",
+     "images": [
+      "stories/story-062-text.jpg",
+      "stories/story-063-text.jpg",
+      "stories/story-064-text.jpg",
+      "stories/story-065-text.jpg",
+      "stories/story-066-text.jpg",
+      "stories/story-067-text.jpg",
+      "stories/story-068-text.jpg",
+      "stories/story-069-text.jpg",
+      "stories/story-070-text.jpg",
+      "stories/story-071-text.jpg",
+      "stories/story-072-text.jpg",
+      "stories/story-073-text.jpg",
+      "stories/story-074-text.jpg",
+      "stories/story-075-text.jpg",
+      "stories/story-076-text.jpg",
+      "stories/story-077-text.jpg",
+      "stories/story-078-text.jpg",
+      "stories/story-079-text.jpg",
+      "stories/story-080-text.jpg",
+      "stories/story-081-text.jpg",
+      "stories/story-082-text.jpg",
+      "stories/story-083-text.jpg",
+      "stories/story-084-plate.jpg",
+      "stories/story-085-text.jpg",
+      "stories/story-086-text.jpg",
+      "stories/story-087-text.jpg",
+      "stories/story-088-text.jpg",
+      "stories/story-089-text.jpg",
+      "stories/story-090-text.jpg",
+      "stories/story-091-text.jpg",
+      "stories/story-092-plate.jpg",
+      "stories/story-093-text.jpg",
+      "stories/story-094-text.jpg",
+      "stories/story-095-text.jpg",
+      "stories/story-096-text.jpg",
+      "stories/story-097-text.jpg",
+      "stories/story-098-text.jpg",
+      "stories/story-099-text.jpg",
+      "stories/story-100-text.jpg",
+      "stories/story-101-text.jpg",
+      "stories/story-102-plate.jpg",
+      "stories/story-103-text.jpg",
+      "stories/story-104-text.jpg",
+      "stories/story-105-text.jpg",
+      "stories/story-106-text.jpg",
+      "stories/story-107-plate.jpg",
+      "stories/story-108-plate.jpg",
+      "stories/story-109-text.jpg",
+      "stories/story-110-text.jpg",
+      "stories/story-111-text.jpg",
+      "stories/story-112-plate.jpg",
+      "stories/story-chapter-end-II.jpg"
+     ],
+     "cover": "stories/story-062-text.jpg",
+     "count": 52
+    },
+    {
+     "label": "Stave III, The Second of the Three Spirits",
+     "highlight": "III",
+     "images": [
+      "stories/story-113-text.jpg",
+      "stories/story-114-text.jpg",
+      "stories/story-115-text.jpg",
+      "stories/story-116-text.jpg",
+      "stories/story-117-text.jpg",
+      "stories/story-118-text.jpg",
+      "stories/story-119-plate.jpg",
+      "stories/story-120-text.jpg",
+      "stories/story-121-text.jpg",
+      "stories/story-122-text.jpg",
+      "stories/story-123-text.jpg",
+      "stories/story-124-plate.jpg",
+      "stories/story-125-text.jpg",
+      "stories/story-126-text.jpg",
+      "stories/story-127-text.jpg",
+      "stories/story-128-text.jpg",
+      "stories/story-129-text.jpg",
+      "stories/story-130-text.jpg",
+      "stories/story-131-text.jpg",
+      "stories/story-132-text.jpg",
+      "stories/story-133-text.jpg",
+      "stories/story-134-text.jpg",
+      "stories/story-135-text.jpg",
+      "stories/story-136-text.jpg",
+      "stories/story-137-plate.jpg",
+      "stories/story-138-text.jpg",
+      "stories/story-139-text.jpg",
+      "stories/story-140-text.jpg",
+      "stories/story-141-text.jpg",
+      "stories/story-142-text.jpg",
+      "stories/story-143-plate.jpg",
+      "stories/story-144-text.jpg",
+      "stories/story-145-text.jpg",
+      "stories/story-146-text.jpg",
+      "stories/story-147-text.jpg",
+      "stories/story-148-text.jpg",
+      "stories/story-149-text.jpg",
+      "stories/story-150-text.jpg",
+      "stories/story-151-text.jpg",
+      "stories/story-152-text.jpg",
+      "stories/story-153-text.jpg",
+      "stories/story-154-text.jpg",
+      "stories/story-155-text.jpg",
+      "stories/story-156-text.jpg",
+      "stories/story-157-text.jpg",
+      "stories/story-158-text.jpg",
+      "stories/story-159-text.jpg",
+      "stories/story-160-text.jpg",
+      "stories/story-161-text.jpg",
+      "stories/story-162-text.jpg",
+      "stories/story-163-text.jpg",
+      "stories/story-164-text.jpg",
+      "stories/story-165-text.jpg",
+      "stories/story-166-text.jpg",
+      "stories/story-167-plate.jpg",
+      "stories/story-168-text.jpg",
+      "stories/story-169-text.jpg",
+      "stories/story-170-text.jpg",
+      "stories/story-171-text.jpg",
+      "stories/story-172-text.jpg",
+      "stories/story-173-text.jpg",
+      "stories/story-174-text.jpg",
+      "stories/story-175-text.jpg",
+      "stories/story-176-plate.jpg",
+      "stories/story-177-text.jpg",
+      "stories/story-chapter-end-III.jpg"
+     ],
+     "cover": "stories/story-113-text.jpg",
+     "count": 66
+    },
+    {
+     "label": "Stave IV, The Last of the Spirits",
+     "highlight": "IV",
+     "images": [
+      "stories/story-178-text.jpg",
+      "stories/story-179-text.jpg",
+      "stories/story-180-text.jpg",
+      "stories/story-181-text.jpg",
+      "stories/story-182-text.jpg",
+      "stories/story-183-text.jpg",
+      "stories/story-184-text.jpg",
+      "stories/story-185-text.jpg",
+      "stories/story-186-plate.jpg",
+      "stories/story-187-text.jpg",
+      "stories/story-188-text.jpg",
+      "stories/story-189-text.jpg",
+      "stories/story-190-text.jpg",
+      "stories/story-191-text.jpg",
+      "stories/story-192-text.jpg",
+      "stories/story-193-text.jpg",
+      "stories/story-194-text.jpg",
+      "stories/story-195-text.jpg",
+      "stories/story-196-text.jpg",
+      "stories/story-197-plate.jpg",
+      "stories/story-198-text.jpg",
+      "stories/story-199-text.jpg",
+      "stories/story-200-text.jpg",
+      "stories/story-201-text.jpg",
+      "stories/story-202-text.jpg",
+      "stories/story-203-text.jpg",
+      "stories/story-204-text.jpg",
+      "stories/story-205-text.jpg",
+      "stories/story-206-text.jpg",
+      "stories/story-207-text.jpg",
+      "stories/story-208-text.jpg",
+      "stories/story-209-text.jpg",
+      "stories/story-210-text.jpg",
+      "stories/story-211-text.jpg",
+      "stories/story-212-text.jpg",
+      "stories/story-213-text.jpg",
+      "stories/story-214-text.jpg",
+      "stories/story-215-text.jpg",
+      "stories/story-216-text.jpg",
+      "stories/story-217-text.jpg",
+      "stories/story-218-plate.jpg",
+      "stories/story-219-text.jpg",
+      "stories/story-220-text.jpg",
+      "stories/story-chapter-end-IV.jpg"
+     ],
+     "cover": "stories/story-178-text.jpg",
+     "count": 44
+    },
+    {
+     "label": "Stave V, The End of It",
+     "highlight": "V",
+     "images": [
+      "stories/story-221-text.jpg",
+      "stories/story-222-text.jpg",
+      "stories/story-223-text.jpg",
+      "stories/story-224-text.jpg",
+      "stories/story-225-text.jpg",
+      "stories/story-226-text.jpg",
+      "stories/story-227-text.jpg",
+      "stories/story-228-text.jpg",
+      "stories/story-229-text.jpg",
+      "stories/story-230-text.jpg",
+      "stories/story-231-text.jpg",
+      "stories/story-232-text.jpg",
+      "stories/story-233-text.jpg",
+      "stories/story-234-plate.jpg",
+      "stories/story-235-text.jpg",
+      "stories/story-236-text.jpg",
+      "stories/story-237-plate.jpg",
+      "stories/story-238-plate.jpg",
+      "stories/story-239-text.jpg",
+      "stories/story-240-text.jpg",
+      "stories/story-241-text.jpg",
+      "stories/story-242-text.jpg",
+      "stories/story-end-of-book.jpg"
+     ],
+     "cover": "stories/story-221-text.jpg",
+     "count": 23
+    },
+    {
+     "label": "Dark pages, for night reading",
+     "highlight": "none",
+     "images": [],
+     "count": 0,
+     "note": "Not rendered or scheduled; stays out of Highlights (10 Dec 2026)."
+    }
+   ],
+   "highlights": [
+    {
+     "name": "Start here",
+     "cover": "stories/story-002-text.jpg",
+     "count": 5
+    },
+    {
+     "name": "I",
+     "cover": "stories/story-006-text.jpg",
+     "count": 57
+    },
+    {
+     "name": "II",
+     "cover": "stories/story-062-text.jpg",
+     "count": 52
+    },
+    {
+     "name": "III",
+     "cover": "stories/story-113-text.jpg",
+     "count": 66
+    },
+    {
+     "name": "IV",
+     "cover": "stories/story-178-text.jpg",
+     "count": 44
+    },
+    {
+     "name": "V",
+     "cover": "stories/story-221-text.jpg",
+     "count": 23
+    }
+   ]
+  }
+ }
 }

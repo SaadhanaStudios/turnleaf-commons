@@ -1,5 +1,6 @@
 // Posts every scheduled Instagram, Facebook, Threads and Pinterest post whose time has come, oldest first, and records it in plan/posted.json.
 // Run by the "Post due" job every 10 minutes. Order is sacred: if a post fails, that account stops until the next run retries it.
+// Stories: any sequence with platform "Instagram Story" (Alice's, or a book plan's stories-<book>) posts as its 'as' account, at most two a run.
 // Guards: at most MAX posts a run; an Instagram account with 90 or more API posts (Meta's quota is 100) in the last 24 hours waits.
 // Env: META_SYSTEM_USER_TOKEN, THREADS_TOKEN_HUB, THREADS_TOKEN_ALICE, PINTEREST_TOKEN, SEQUENCES, EDITION, DRY_RUN (true|false), MAX (default 8), NOW (test: "YYYY-MM-DD HH:MM" London)
 import fs from 'node:fs';
@@ -32,11 +33,12 @@ sched.posts.sort((a, b) => a.at < b.at ? -1 : a.at > b.at ? 1 : 0);
 const asOf = seq => bySeq[seq]?.as || seq;   // the account a sequence posts as
 // Stories: story-N is the N-th Story image in reading order (light pages and extras by chapter, then the dark pages).
 const STORIES = plan.stories['ig-alice'].sets.flatMap(x => x.images);
-bySeq['stories-alice'] = { platform: 'Instagram Story', posts: STORIES.map((k, i) => ({ ref: `story-${i + 1}`, images: [k], checks: [] })) };
+bySeq['stories-alice'] = { platform: 'Instagram Story', as: 'ig-alice', posts: STORIES.map((k, i) => ({ ref: `story-${i + 1}`, images: [k], checks: [] })) };
 // Highlights re-post (20 Nov): the light Highlight sets again, The End and Chapter XII first (see highlights_repost.py).
 const HL = plan.stories['ig-alice'].sets.filter(x => x.highlight !== 'none').reverse().flatMap(x => x.images);
-bySeq['stories-alice-hl'] = { platform: 'Instagram Story', posts: HL.map((k, i) => ({ ref: `hl-${i + 1}`, images: [k], checks: [] })) };
-const STORY_SEQS = ['stories-alice', 'stories-alice-hl'];
+bySeq['stories-alice-hl'] = { platform: 'Instagram Story', as: 'ig-alice', posts: HL.map((k, i) => ({ ref: `hl-${i + 1}`, images: [k], checks: [] })) };
+// Any sequence with platform 'Instagram Story' (Alice's above, a book plan's stories-<book>) posts as the account in 'as' and counts against its quota (10 Dec).
+const isStory = seq => bySeq[seq]?.platform === 'Instagram Story';
 // A paused sequence posts nothing until its entry in plan/paused.json is removed. The re-post pauses itself on any failure.
 const pauseFile = here('./plan/paused.json');
 const paused = fs.existsSync(pauseFile) ? JSON.parse(fs.readFileSync(pauseFile)) : {};
@@ -44,26 +46,26 @@ const FORCE = (process.env.FORCE || '').split(',').map(x => x.trim()).filter(Boo
 const due = sched.posts.filter(r => !posted[`${r.seq}|${r.ref}`] && (FORCE.length ? FORCE.includes(`${r.seq}|${r.ref}`) : SEQS.includes(r.seq) && r.at <= NOW));
 const lines = []; let failed = false, done = 0;
 const say = (ok, msg) => { const s = `${ok ? 'OK' : 'PROBLEM'} · ${msg}`; lines.push(s); console.log(s); if (!ok) failed = true; };
-const blocked = new Set(), igCount = {}; let pins = 0, hl = 0;
+const blocked = new Set(), igCount = {}, storyRun = {}; let pins = 0;
 for (const r of due) {
   if (done >= MAX) break;
   if (blocked.has(r.seq)) continue;
   if (paused[r.seq]) { blocked.add(r.seq); say(true, `${r.seq}: paused since ${paused[r.seq].at} (${paused[r.seq].why}); remove it from plan/paused.json to resume`); continue; }
-  if (r.seq === 'stories-alice-hl' && hl >= 2) continue;   // at most two a run: one on time plus one catching up after a skipped run; the 90-a-day guard still holds
+  if (isStory(r.seq) && (storyRun[r.seq] || 0) >= 2) continue;   // Stories: at most two a run per sequence, one on time plus one catching up after a skipped run; the 90-a-day guard still holds
   if (asOf(r.seq) === 'pin-hub' && !pinterestReady()) { blocked.add(r.seq); say(true, 'pin-hub: waiting for the PINTEREST_TOKEN secret'); continue; }
   if (asOf(r.seq) === 'pin-hub' && pins >= 4) continue;   // never more than 4 Pins a run (the plan's pace is one every 15 minutes), so a late start never bursts
   const s = bySeq[r.seq], p = s.posts.find(x => x.ref === r.ref);
   try {
     if (!p) throw new Error('not in the plan');
     if (p.checks.some(c => !c.ok)) throw new Error('over a platform limit');
-    const igAcct = STORY_SEQS.includes(r.seq) ? 'ig-alice' : s.platform === 'Instagram' ? asOf(r.seq) : null;
+    const igAcct = s.platform === 'Instagram' || isStory(r.seq) ? asOf(r.seq) : null;
     // Count this account's posts in the last 24 hours from our own log (no Meta call; Meta's quota endpoint counts against the app's request limit).
-    if (igAcct) { igCount[igAcct] ??= Object.entries(posted).filter(([k, v]) => (asOf(k.split('|')[0]) === igAcct || (igAcct === 'ig-alice' && STORY_SEQS.some(q => k.startsWith(q + '|')))) && Date.now() - Date.parse(v.at) < 864e5).length; if (igCount[igAcct] >= 90) { blocked.add(r.seq); say(true, `${r.seq}: ${igCount[igAcct]} posts in 24 h, waiting`); continue; } }
+    if (igAcct) { igCount[igAcct] ??= Object.entries(posted).filter(([k, v]) => (asOf(k.split('|')[0]) === igAcct) && Date.now() - Date.parse(v.at) < 864e5).length; if (igCount[igAcct] >= 90) { blocked.add(r.seq); say(true, `${r.seq}: ${igCount[igAcct]} posts in 24 h, waiting`); continue; } }
     const urls = p.images.map(k => (imgBase[r.seq] || IMG) + k);
     for (const u of urls) { const h = await fetch(u, { method: 'HEAD' }); if (!h.ok) throw new Error(`image not online (${h.status}) ${u}`); }
-    const where = STORY_SEQS.includes(r.seq) ? await instagramStory('ig-alice', urls[0], DRY) : await POST[s.platform](asOf(r.seq), p, urls, DRY);
+    const where = isStory(r.seq) ? await instagramStory(asOf(r.seq), urls[0], DRY) : await POST[s.platform](asOf(r.seq), p, urls, DRY);
     if (!DRY) { posted[`${r.seq}|${r.ref}`] = { at: new Date().toISOString(), link: where }; fs.writeFileSync(logFile, JSON.stringify(posted, null, 1)); if (igAcct) igCount[igAcct] = (igCount[igAcct] || 0) + 1; }
-    done++; if (asOf(r.seq) === 'pin-hub') pins++; if (r.seq === 'stories-alice-hl') hl++; say(true, `${r.seq} ${r.ref} (due ${r.at}): ${where}`);
+    done++; if (asOf(r.seq) === 'pin-hub') pins++; if (isStory(r.seq)) storyRun[r.seq] = (storyRun[r.seq] || 0) + 1; say(true, `${r.seq} ${r.ref} (due ${r.at}): ${where}`);
   } catch (e) {
     blocked.add(r.seq);
     if (r.seq === 'stories-alice-hl' && !DRY) { paused[r.seq] = { at: new Date().toISOString(), ref: r.ref, why: e.message.slice(0, 200) }; fs.writeFileSync(pauseFile, JSON.stringify(paused, null, 1)); say(false, `${r.seq}: paused after a failure`); } if (e.rateLimited) say(true, `${r.seq} ${r.ref} (due ${r.at}): the platform asked us to slow down (${e.message}); retrying next run`); else say(false, `${r.seq} ${r.ref} (due ${r.at}): ${e.message}`); }
