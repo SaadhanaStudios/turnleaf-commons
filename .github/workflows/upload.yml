@@ -1,0 +1,36 @@
+name: Upload Carol Stories (one-off)
+# One-off, 10 Dec 2026: turnleaf-studio has no R2 secrets yet, so its Publish images job could not upload. Add-only, same keys
+# and cache rule as Publish images. This branch is deleted once it has run.
+on:
+  push:
+    branches: [upload-carol-stories]
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    env:
+      BUCKET: turnleaf-commons
+      R2_ENDPOINT: https://${{ secrets.R2_ACCOUNT_ID }}.r2.cloudflarestorage.com
+      AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+      AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+      AWS_DEFAULT_REGION: auto
+      AWS_REQUEST_CHECKSUM_CALCULATION: WHEN_REQUIRED
+      AWS_RESPONSE_CHECKSUM_VALIDATION: WHEN_REQUIRED
+      PREFIX: carol/edition-1
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check the R2 secrets are here
+        run: test -n "$AWS_ACCESS_KEY_ID" || { echo "no R2 secrets in this repo"; exit 1; }
+      - name: Leave out files already uploaded (add-only)
+        run: |
+          aws s3 ls "s3://$BUCKET/$PREFIX/stories/" --endpoint-url "$R2_ENDPOINT" | awk '{print $4}' > have.txt || true
+          n=0; while read f; do if [ -n "$f" ] && [ -f "edition/stories/$f" ]; then rm "edition/stories/$f"; n=$((n+1)); fi; done < have.txt
+          echo "$n already online; $(ls edition/stories | wc -l) to upload"
+      - name: Upload
+        run: |
+          aws s3 cp edition "s3://$BUCKET/$PREFIX/" --recursive --endpoint-url "$R2_ENDPOINT" --exclude "*" --include "*.jpg" \
+            --cache-control "public, max-age=31536000, immutable" --only-show-errors
+          echo "$(aws s3 ls "s3://$BUCKET/$PREFIX/stories/" --endpoint-url "$R2_ENDPOINT" | wc -l) Story files now in $PREFIX/stories"
+      - name: Check every Story is served
+        run: |
+          bad=0; for f in $(git ls-files edition/stories); do k=${f#edition/}; c=$(curl -s -o /dev/null -w '%{http_code}' -I "https://images.turnleafcommons.com/$PREFIX/$k"); [ "$c" = 200 ] || { echo "$c $k"; bad=$((bad+1)); }; done
+          echo "$bad of $(git ls-files edition/stories | wc -l) not served"; [ $bad = 0 ]
