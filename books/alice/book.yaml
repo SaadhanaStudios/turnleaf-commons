@@ -68,7 +68,7 @@ channels:
     facebook:  { handle: turnleaf.aliceinwonderland, name: Alice in Wonderland - Turnleaf, seq: fb-alice }
     threads:   { handle: turnleaf.aliceinwonderland, seq: th-alice, token_secret: THREADS_TOKEN_ALICE }
     tiktok:    { handle: turnleaf.aliceinwo, seq: tt-alice, via: buffer }   # 24-character limit
-    stories:   { seq: stories-alice, dark: true }
+    stories:   { seq: stories-alice, dark: true, archive_confirmed: "2026-11-20 (Aman)" }   # "Save story to archive" on; the first round of Stories (2 to 19 Nov) was lost without it
     pinterest: { board: Alice’s Adventures in Wonderland, seq: pin-hub }
   signin: accounts+alice@turnleafcommons.com
   utm_campaign: alice

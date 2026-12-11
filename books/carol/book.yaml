@@ -78,7 +78,7 @@ channels:
     instagram: { handle: turnleaf.achristmascarol, name: A Christmas Carol · Turnleaf, seq: ig-carol }
     facebook:  { handle: turnleaf.achristmascarol, name: A Christmas Carol - Turnleaf, seq: fb-carol }
     threads:   { handle: turnleaf.achristmascarol, seq: th-carol, token_secret: THREADS_TOKEN_CAROL }
-    stories:   { seq: stories-carol, dark: true }
+    stories:   { seq: stories-carol, dark: true, archive_confirmed: "2026-12-10 (Aman)" }   # "Save story to archive" on (checked in Instagram settings, 10 Dec)
     tiktok:    { via: hub, seq: tt-hub }   # no per-book TikTok (Aman, 20 Nov); posts go on @turnleafcommons
     pinterest: { board: A Christmas Carol, seq: pin-hub }   # one board per book on the hub
     substack:  { via: hub }
@@ -94,3 +94,5 @@ profile:
 
 schedule:
   start: "2026-11-29 21:40"   # Aman, 29 Nov 21:17: start tonight
+  stories_start: "2026-12-10 13:50"   # Stories, 10 Dec: Stave V first, Start here last; started early once "Save story to archive" was confirmed (Aman, 10 Dec)
+  stories_every: 16                    # minutes (Aman, 10 Dec: start now); the 90-in-24h guard may hold one back now and then

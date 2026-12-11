@@ -39,6 +39,16 @@ const HL = plan.stories['ig-alice'].sets.filter(x => x.highlight !== 'none').rev
 bySeq['stories-alice-hl'] = { platform: 'Instagram Story', as: 'ig-alice', posts: HL.map((k, i) => ({ ref: `hl-${i + 1}`, images: [k], checks: [] })) };
 // Any sequence with platform 'Instagram Story' (Alice's above, a book plan's stories-<book>) posts as the account in 'as' and counts against its quota (10 Dec).
 const isStory = seq => bySeq[seq]?.platform === 'Instagram Story';
+// Story archive gate (E7, F7): a Story posts only when its book's spec says "Save story to archive" is on:
+// books/<id>/book.yaml channels.accounts.stories.archive_confirmed (a date and who, set by hand once Aman has checked Instagram's settings).
+// Alice's first round of Stories (2 to 19 Nov) was lost because the setting was off. A spec that cannot be read counts as not confirmed.
+const archiveOk = {};
+{ const { createRequire } = await import('node:module'); const require = createRequire(import.meta.url), path = require('node:path');
+  const loader = require('../08-templates/engine/book.js'), dir = here('../books/').pathname;
+  for (const id of fs.readdirSync(dir).filter(d => fs.existsSync(path.join(dir, d, 'book.yaml')))) {
+    try { const a = loader.spec(id).channels.accounts || {}; if (a.instagram?.seq) archiveOk[a.instagram.seq] = a.stories?.archive_confirmed || false; }
+    catch (e) { console.log(`books/${id}: spec not readable for the Story archive gate (${String(e.message).slice(0, 80)}); its Stories are held`); }
+  } }
 // A paused sequence posts nothing until its entry in plan/paused.json is removed. The re-post pauses itself on any failure.
 const pauseFile = here('./plan/paused.json');
 const paused = fs.existsSync(pauseFile) ? JSON.parse(fs.readFileSync(pauseFile)) : {};
@@ -52,6 +62,7 @@ for (const r of due) {
   if (blocked.has(r.seq)) continue;
   if (paused[r.seq] && DRY && !(r.seq in dryChecked)) { dryChecked[r.seq] = 1; say(true, `${r.seq}: paused (${paused[r.seq].why.slice(0, 60)}…); checked anyway, as this is a dry run`); }   // a dry run posts nothing, so it checks a held sequence too
   if (paused[r.seq] && !DRY) { blocked.add(r.seq); say(true, `${r.seq}: paused since ${paused[r.seq].at} (${paused[r.seq].why}); remove it from plan/paused.json to resume`); continue; }
+  if (isStory(r.seq) && !archiveOk[asOf(r.seq)]) { blocked.add(r.seq); say(false, `${r.seq}: held, Story archive not confirmed (set channels.accounts.stories.archive_confirmed in books/<id>/book.yaml once Save story to archive is on for ${asOf(r.seq)})`); continue; }   // also holds a FORCE test Story
   if (isStory(r.seq) && (storyRun[r.seq] || 0) >= 2) continue;   // Stories: at most two a run per sequence, one on time plus one catching up after a skipped run; the 90-a-day guard still holds
   if (asOf(r.seq) === 'pin-hub' && !pinterestReady()) { blocked.add(r.seq); say(true, 'pin-hub: waiting for the PINTEREST_TOKEN secret'); continue; }
   if (asOf(r.seq) === 'pin-hub' && pins >= 4) continue;   // never more than 4 Pins a run (the plan's pace is one every 15 minutes), so a late start never bursts
