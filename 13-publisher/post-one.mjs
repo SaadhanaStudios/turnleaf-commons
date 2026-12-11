@@ -19,7 +19,8 @@ const call = async (method, url, token, params = {}) => {
 const wait = ms => new Promise(r => setTimeout(r, ms));
 
 const META = process.env.META_SYSTEM_USER_TOKEN;
-const ACCOUNT = { 'ig-hub': 'turnleafcommons', 'ig-alice': 'turnleaf.aliceinwonderland', 'fb-hub': 'Turnleaf Commons', 'fb-alice': 'Alice in Wonderland - Turnleaf', 'th-hub': 'THREADS_TOKEN_HUB', 'th-alice': 'THREADS_TOKEN_ALICE' };
+import { ACCOUNT } from './accounts.mjs';   // one table, built from the book specs
+import { secret } from './secrets.mjs';
 let pages = null;
 const metaPages = async () => pages ??= (await call('GET', `${G}/me/accounts?fields=id,name,access_token,instagram_business_account{id,username}&limit=50`, META)).data;
 
@@ -49,7 +50,7 @@ async function facebook(sid, p, urls) {
 }
 
 async function threads(sid, p, urls) {
-  const tok = process.env[ACCOUNT[sid]]; if (!tok) throw new Error(`${ACCOUNT[sid]} is missing`);
+  const tok = secret(ACCOUNT[sid]); if (!tok) throw new Error(`${ACCOUNT[sid]} is missing`);
   const me = await call('GET', `${T}/me?fields=id,username`, tok); say(true, `${sid}: Threads @${me.username} reachable`);
   if (DRY) return 'dry run';
   const one = async (url, alt, child) => (await call('POST', `${T}/me/threads`, tok, { media_type: 'IMAGE', image_url: url, ...(alt ? { alt_text: alt } : {}), ...(child ? { is_carousel_item: 'true' } : { text: p.text.caption }) })).id;

@@ -1,0 +1,47 @@
+name: Watchdog
+# Is the posting loop alive? Reads the heartbeat the loop writes every round (13-publisher/plan/alerts.json).
+# No round for 25 minutes: opens one GitHub issue (emailed to the repo's watchers), and starts a new loop if none is running; closes the issue when rounds are back.
+# Does nothing while the repository variable POSTING_ENABLED is "false", or before the first heartbeat exists.
+# GitHub's own timer has been unreliable on this repo (retro B10), so this is a second line of defence inside GitHub. An outside timer (for example a Cloudflare cron that
+# runs "gh workflow run watchdog.yml" every 10 minutes through the API) would not depend on GitHub's timer at all; it needs Aman's Cloudflare account.
+# Starts only on a timer or by hand, never on a push; and only on main.
+on:
+  schedule:
+    - cron: '*/15 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: write
+  issues: write
+concurrency:
+  group: watchdog
+  cancel-in-progress: true
+jobs:
+  watch:
+    if: github.ref == 'refs/heads/main' && vars.POSTING_ENABLED != 'false'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Is a loop run going?
+        id: loop
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          n=$(gh api "repos/${{ github.repository }}/actions/workflows/posting-loop.yml/runs?per_page=30" --jq '[.workflow_runs[] | select(.status != "completed")] | length' 2>/dev/null) || n=unknown
+          echo "running=$([ "$n" != "0" ] && echo true || echo false)" >> "$GITHUB_OUTPUT"; echo "loop runs going or waiting: $n"
+      - name: Check the heartbeat
+        id: beat
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ALERT_ASSIGNEE: ${{ vars.ALERT_ASSIGNEE }}
+          LOOP_RUNNING: ${{ steps.loop.outputs.running }}
+        run: node 13-publisher/alert.mjs --heartbeat
+      - name: Start a loop (none is running)
+        if: steps.beat.outputs.stale == 'true' && steps.loop.outputs.running == 'false'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run posting-loop.yml --repo "${{ github.repository }}" --ref main
