@@ -1,11 +1,13 @@
 // Collects numbers from Instagram, Facebook, Threads, Pinterest and Buffer (TikTok) into the Workroom database (Neon).
-// Run by the Posting loop every 3 hours. Read-only towards the platforms: it never posts. Each source fails on its own.
+// Run by the Posting loop once a day (the round at 04:xx London time), so it does not compete with posting for Meta's app request limit. Read-only towards the platforms: it never posts. Each source fails on its own.
 // Account numbers go to account_daily (one row per account per UTC day; the day's last run wins).
 // Post numbers go to post_metrics (latest) and post_metrics_daily (one row per post per day). Posts older than 14 days are read once a day.
 // Env: NEON_DATABASE_URL, META_SYSTEM_USER_TOKEN, THREADS_TOKEN_*, PINTEREST_TOKEN, BUFFER_API_KEY. Prints counts only: the job logs are public.
 import fs from 'node:fs';
 import { neon } from '@neondatabase/serverless';
 import { call, ACCOUNT } from './meta.mjs';
+import { tiktokSeq } from './accounts.mjs';
+import { secret } from './secrets.mjs';
 if (!process.env.NEON_DATABASE_URL) { console.log('collect: NEON_DATABASE_URL is not set; skipped'); process.exit(0); }
 const sql = neon(process.env.NEON_DATABASE_URL);
 const G = 'https://graph.facebook.com/v23.0', T = 'https://graph.threads.net/v1.0', P = 'https://api.pinterest.com/v5';
@@ -78,7 +80,7 @@ for (const sid of seqs('fb-')) await tryDo(sid, async () => {
 
 // Threads: profile totals for today, followers, and every post.
 for (const sid of seqs('th-')) await tryDo(sid, async () => {
-  const tok = process.env[ACCOUNT[sid]]; if (!tok) throw new Error('token missing');
+  const tok = secret(ACCOUNT[sid]); if (!tok) throw new Error('token missing');
   const me = await call('GET', `${T}/me?fields=id,username`, tok);
   const a = { day: today, seq: sid, platform: 'Threads', handle: '@' + me.username, extra: {} };
   await tryDo(`${sid} profile numbers`, async () => {
@@ -129,7 +131,7 @@ if (process.env.BUFFER_API_KEY) await tryDo('Buffer', async () => {
       do { const d = await q(`query { posts(first: 100${after ? `, after: ${JSON.stringify(after)}` : ''}, input: { organizationId: ${JSON.stringify(o.id)}, filter: { channelIds: [${JSON.stringify(c.id)}], status: [${status}] } }) { edges { node { id } } pageInfo { hasNextPage endCursor } } }`); count += d.posts.edges.length; after = d.posts.pageInfo?.hasNextPage ? d.posts.pageInfo.endCursor : null; } while (after);
       extra[status] = count;
     });
-    accounts.push({ day: today, seq: c.name.includes('alice') ? 'tt-alice' : 'tt-hub', platform: 'TikTok', handle: '@' + c.name, posts: extra.sent ?? null, extra });
+    accounts.push({ day: today, seq: tiktokSeq(c.name), platform: 'TikTok', handle: '@' + c.name, posts: extra.sent ?? null, extra });
   }
 });
 

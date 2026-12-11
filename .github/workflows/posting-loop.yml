@@ -1,23 +1,47 @@
 name: Posting loop
 # GitHub's own timer has not fired on this repo since it went public (29 Nov), so this job is the timer.
-# It runs Post due's script every 10 minutes (the Buffer TikTok top-up once an hour, the Workroom sync every 30 minutes and the numbers every 3 hours) for about 5 hours 40 minutes, then starts its next copy (public repos have free minutes).
-# It shares the "posting" lane with Post due, so two jobs never post at once. Stop it by setting the repository variable
-# POSTING_ENABLED to "false" (each round checks it) or by disabling this workflow.
+# It runs Post due's script every 10 minutes (the Buffer TikTok top-up once an hour, the Workroom sync every 30 minutes and the numbers once a day at 04:xx London) for about 5 hours 40 minutes, then starts its next copy (public repos have free minutes).
+# After every round it runs 13-publisher/alert.mjs: a heartbeat in plan/alerts.json and a GitHub issue (emailed to the repo's watchers) when the same problem repeats for 3 rounds, a sequence stays paused, or posts are overdue.
+# Lanes (retro B11): only loop copies share the "posting-loop" lane, so nothing else can replace the next copy while it waits (it used to be cancelled by Post due runs, four gaps of 89 to 256 minutes).
+# Post due and Post one have lanes of their own and refuse to post live while a loop is running, and the loop waits for a manual run that is already posting.
+# The 6-hourly timer and the push trigger start a copy only when no loop is running (the "guard" job, which holds no lane, so it can never cancel the waiting next copy).
+# Stop it by setting the repository variable POSTING_ENABLED to "false" (each round checks it) or by disabling this workflow.
 on:
   workflow_dispatch:
   push:
     branches: [main]
     paths: [.github/workflows/posting-loop.yml]
   schedule:
-    - cron: '23 */6 * * *'   # restarts the loop if a copy ever dies (only once GitHub's timer works)
+    - cron: '23 */6 * * *'   # restarts the loop if a copy ever dies (only once GitHub's timer works; the watchdog and an outside timer do the same sooner)
 permissions:
   contents: write
   actions: write
-concurrency:
-  group: posting
-  cancel-in-progress: false
+  issues: write
 jobs:
+  guard:
+    # Hand-over copies (workflow_dispatch) always start; the timer and the push start one only if no other loop run is going. Main only: a run from another branch must never post.
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      go: ${{ steps.g.outputs.go }}
+    steps:
+      - id: g
+        env:
+          GH_TOKEN: ${{ github.token }}
+          EVENT: ${{ github.event_name }}
+        run: |
+          if [ "$EVENT" = "workflow_dispatch" ]; then echo "go=true" >> "$GITHUB_OUTPUT"; echo "started by hand or by the previous copy"; exit 0; fi
+          # Only runs started before this one count, so two timers firing together cannot both stand down.
+          n=$(gh api "repos/${{ github.repository }}/actions/workflows/posting-loop.yml/runs?per_page=30" --jq '[.workflow_runs[] | select(.id < ${{ github.run_id }} and .status != "completed")] | length' 2>/dev/null) || n=""
+          if [ -n "$n" ] && [ "$n" != "0" ]; then echo "go=false" >> "$GITHUB_OUTPUT"; echo "a loop run is already going or waiting ($n); not starting another"; else echo "go=true" >> "$GITHUB_OUTPUT"; echo "no other loop run (or the check failed: the lane keeps it to one); starting"; fi
   loop:
+    needs: guard
+    if: needs.guard.outputs.go == 'true'
+    # The lane is on this job, not the workflow, so a run that stands down in "guard" never takes part in it.
+    concurrency:
+      group: posting-loop
+      cancel-in-progress: false
     runs-on: ubuntu-latest
     timeout-minutes: 350
     steps:
@@ -27,38 +51,64 @@ jobs:
           node-version: 20
       - run: pip install -q pyyaml
       - run: npm install --no-save --no-audit --no-fund @neondatabase/serverless@1.2.1   # the Workroom database client
+      - name: Wait for a manual Post due or Post one that is already posting
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for i in $(seq 1 40); do
+            n=0; for w in post-due post-one; do c=$(gh api "repos/${{ github.repository }}/actions/workflows/$w.yml/runs?per_page=10" --jq '[.workflow_runs[] | select(.status != "completed")] | length' 2>/dev/null) || c=0; n=$((n + c)); done
+            [ "$n" = "0" ] && break
+            echo "a manual run is going ($n); waiting 30 s"; sleep 30
+          done
       - name: Post every 10 minutes
         env:
           META_SYSTEM_USER_TOKEN: ${{ secrets.META_SYSTEM_USER_TOKEN }}
-          THREADS_TOKEN_HUB: ${{ secrets.THREADS_TOKEN_HUB }}
+          ALL_SECRETS: ${{ toJSON(secrets) }}   # every secret as one JSON string: a new book's Threads key is found by the name in its spec (13-publisher/secrets.mjs), so no edit here
+          THREADS_TOKEN_HUB: ${{ secrets.THREADS_TOKEN_HUB }}     # these three are the fallback the scripts try first; delete them once ALL_SECRETS has run clean for a week
           THREADS_TOKEN_ALICE: ${{ secrets.THREADS_TOKEN_ALICE }}
           THREADS_TOKEN_CAROL: ${{ secrets.THREADS_TOKEN_CAROL }}
           PINTEREST_TOKEN: ${{ secrets.PINTEREST_TOKEN }}
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
           NEON_DATABASE_URL: ${{ secrets.NEON_DATABASE_URL }}
+          GH_TOKEN: ${{ github.token }}                 # alert.mjs opens and closes issues with it
+          ALERT_ASSIGNEE: ${{ vars.ALERT_ASSIGNEE }}    # optional: a GitHub login to assign each alert to, so its email arrives even without watching the repo
           RUNS_FILE: /tmp/runs.jsonl
           ENABLED: ${{ vars.POSTING_ENABLED }}
           DRY_RUN: 'false'
         run: |
           git config user.name "turnleaf-poster"; git config user.email "actions@users.noreply.github.com"
+          LOG=/tmp/round.log
+          # One step of a round: its output goes to the job log and to the round log (alert.mjs reads it); a failure or timeout is one PROBLEM line.
+          step() { local name=$1 secs=$2 msg=$3; shift 3; echo "RAN $name" >> "$LOG"; timeout "$secs" "$@" 2>&1 | tee -a "$LOG"; [ "${PIPESTATUS[0]}" = "0" ] || echo "PROBLEM: $msg" | tee -a "$LOG"; }
+          # The heartbeat and alerts: cut off at 90 s and never allowed to fail the round (posting comes first).
+          alert() { ROUND_EXIT="${ex:-0}" ROUND_LOG="$LOG" timeout 90 node 13-publisher/alert.mjs "$@" || true; git add 13-publisher/plan/alerts.json 2>/dev/null || true; git diff --cached --quiet || { git commit -q -m "Heartbeat: $(date -u +%FT%RZ)" && bash .github/push.sh; }; }
           end=$(( $(date +%s) + 340*60 )); round=0
           while [ "$(date +%s)" -lt "$end" ]; do
             git pull -q --rebase || true
             if [ "$ENABLED" = "false" ]; then echo "POSTING_ENABLED is false; stopping"; exit 0; fi
-            node 13-publisher/post-due.mjs || echo "PROBLEM: this round had a failure (see lines above)"
+            : > "$LOG"
+            node 13-publisher/post-due.mjs 2>&1 | tee -a "$LOG"; ex=${PIPESTATUS[0]}
+            [ "$ex" = "0" ] || echo "PROBLEM: this round had a failure (see lines above)"
             git add 13-publisher/plan/posted.json 13-publisher/plan/paused.json 2>/dev/null || true
             git diff --cached --quiet || { git commit -q -m "Posted: $(date -u +%FT%RZ)" && bash .github/push.sh; }
             # TikTok goes through Buffer: once an hour, load every TikTok post due in the next 3 hours (Buffer's free queue holds 10).
             # Recorded after the posting record, and cut off at 5 minutes so it can never hold up posting (29 Nov: it hung).
             if [ $((round % 6)) = 0 ]; then
-              timeout 300 node 13-publisher/buffer-load.mjs || echo "PROBLEM: Buffer load failed or timed out"
+              step buffer-load 300 "Buffer load failed or timed out" node 13-publisher/buffer-load.mjs
               git add 13-publisher/plan/buffer-loaded.json 2>/dev/null || true
               git diff --cached --quiet || { git commit -q -m "Loaded into Buffer: $(date -u +%FT%RZ)" && bash .github/push.sh; }
             fi
-            # The Workroom database (Neon): posting state every 30 minutes, numbers from every platform every 3 hours.
-            # Each step is cut off so it can never hold up posting; both print counts only. Numbers run in round 9 of 18, away from the Buffer top-up (rounds 0, 6, 12), as both share Buffer's request limit.
-            if [ $((round % 3)) = 0 ]; then timeout 180 node 13-publisher/sync-db.mjs || echo "PROBLEM: Workroom sync failed or timed out"; fi
-            if [ $((round % 18)) = 9 ]; then timeout 900 node 13-publisher/collect.mjs || echo "PROBLEM: numbers collection failed or timed out"; fi
+            # The Workroom database (Neon): posting state every 30 minutes. Cut off so it can never hold up posting; prints counts only.
+            if [ $((round % 3)) = 0 ]; then step sync-db 180 "Workroom sync failed or timed out" node 13-publisher/sync-db.mjs; fi
+            alert
+            # Numbers from every platform, once a day in the round at 04:xx London (they used to run every 3 hours and competed with posting for Meta's app request limit).
+            # Run after the alert step so the heartbeat is fresh; a failure shows in the job log and in the Workroom's collector errors, not as an alert.
+            day=$(TZ=Europe/London date +%F)
+            if [ "$(TZ=Europe/London date +%H)" = "04" ] && [ "$(cat /tmp/collected-on 2>/dev/null)" != "$day" ]; then
+              echo "$day" > /tmp/collected-on
+              timeout 900 node 13-publisher/collect.mjs || echo "PROBLEM: numbers collection failed or timed out"
+              alert --beat
+            fi
             round=$((round+1))
             sleep 600
           done

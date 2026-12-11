@@ -12,9 +12,12 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
+      - name: Read book specs (YAML)
+        run: pip install -q pyyaml
       - name: Check keys
         env:
           META_SYSTEM_USER_TOKEN: ${{ secrets.META_SYSTEM_USER_TOKEN }}
+          ALL_SECRETS: ${{ toJSON(secrets) }}   # every account and Threads key in the book specs is checked (13-publisher/accounts.mjs, secrets.mjs)
           THREADS_TOKEN_HUB: ${{ secrets.THREADS_TOKEN_HUB }}
           THREADS_TOKEN_ALICE: ${{ secrets.THREADS_TOKEN_ALICE }}
         run: node 13-publisher/check-keys.mjs
