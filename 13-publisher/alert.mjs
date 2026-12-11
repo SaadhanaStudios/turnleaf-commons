@@ -114,7 +114,8 @@ export const texts = {
 export function ghIssues(env, log = console.log) {
   const repo = env.GITHUB_REPOSITORY;
   const api = (args, body) => { const r = spawnSync('gh', ['api', ...args, ...(body ? ['--input', '-'] : [])], { input: body ? JSON.stringify(body) : undefined, encoding: 'utf8', timeout: 25000, env }); if (r.status !== 0) throw new Error(sanitize((r.stderr || r.error?.message || 'gh failed').trim()).slice(0, 200)); return r.stdout ? JSON.parse(r.stdout) : {}; };
-  const assignees = env.ALERT_ASSIGNEE ? [env.ALERT_ASSIGNEE] : undefined;
+  const who = env.ALERT_ASSIGNEE || env.GITHUB_REPOSITORY_OWNER;   // default: the repo owner (Aman), so the email arrives without watching
+  const assignees = who ? [who] : undefined;
   return {
     async find(key) { const list = api([`repos/${repo}/issues?state=open&per_page=100`]); return list.find(i => !i.pull_request && (i.body || '').includes(MARK(key)))?.number ?? null; },
     async open(key, t) { const j = api([`repos/${repo}/issues`, '-X', 'POST'], { title: sanitize(t.title).slice(0, 250), body: sanitize(t.body).slice(0, 60000), ...(assignees ? { assignees } : {}) }); log(`opened #${j.number}: ${t.title}`); return j.number; },
