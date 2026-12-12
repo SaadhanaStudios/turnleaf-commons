@@ -9,16 +9,10 @@ export const call = async (method, url, token, params = {}) => {
   return j;
 };
 const META = () => process.env.META_SYSTEM_USER_TOKEN;
-export const ACCOUNT = { 'ig-hub': 'turnleafcommons', 'ig-alice': 'turnleaf.aliceinwonderland', 'fb-hub': 'Turnleaf Commons', 'fb-alice': 'Alice in Wonderland - Turnleaf', 'th-hub': 'THREADS_TOKEN_HUB', 'th-alice': 'THREADS_TOKEN_ALICE' };
-// Every other book's accounts come from its spec (books/{id}/book.yaml channels.accounts), so no posting script names a book.
-{ const { createRequire } = await import('node:module'); const require = createRequire(import.meta.url); const fs = require('node:fs'), path = require('node:path');
-  const loader = require('../08-templates/engine/book.js'), dir = new URL('../books/', import.meta.url).pathname;
-  for (const id of fs.readdirSync(dir).filter(d => d !== 'alice' && fs.existsSync(path.join(dir, d, 'book.yaml')))) {
-    let a; try { a = loader.spec(id).channels.accounts || {}; } catch (e) { console.log(`books/${id}: spec not readable here (${String(e.message).slice(0, 80)}); its accounts are skipped`); continue; }
-    if (a.instagram?.seq) ACCOUNT[a.instagram.seq] = a.instagram.handle;
-    if (a.facebook?.seq) ACCOUNT[a.facebook.seq] = a.facebook.name;
-    if (a.threads?.seq) ACCOUNT[a.threads.seq] = a.threads.token_secret;
-  } }
+// Accounts come from the book specs through one table (accounts.mjs); Threads keys through secrets.mjs.
+import { ACCOUNT } from './accounts.mjs';
+import { secret } from './secrets.mjs';
+export { ACCOUNT };
 let pages = null;
 const metaPages = async () => pages ??= (await call('GET', `${G}/me/accounts?fields=id,name,access_token,instagram_business_account{id,username}&limit=50`, META())).data;
 
@@ -85,7 +79,7 @@ export async function facebook(sid, p, urls, dry) {
 }
 
 export async function threads(sid, p, urls, dry) {
-  const tok = process.env[ACCOUNT[sid]]; if (!tok) throw new Error(`${ACCOUNT[sid]} is missing`);
+  const tok = secret(ACCOUNT[sid]); if (!tok) throw new Error(`${ACCOUNT[sid]} is missing`);
   const me = await call('GET', `${T}/me?fields=id,username`, tok); if (dry) return `dry run (Threads @${me.username} reachable)`;
   const one = async (url, alt, child) => (await call('POST', `${T}/me/threads`, tok, { media_type: 'IMAGE', image_url: url, ...(alt ? { alt_text: alt } : {}), ...(child ? { is_carousel_item: 'true' } : { text: p.text.caption }) })).id;
   let id;

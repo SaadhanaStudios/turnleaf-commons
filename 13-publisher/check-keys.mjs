@@ -5,7 +5,10 @@ const lines = [];
 const say = (ok, msg) => { const s = `${ok === true ? 'OK' : ok === false ? 'PROBLEM' : 'INFO'} · ${msg}`; lines.push(s); console.log(s); console.log(`::${ok === false ? 'warning' : 'notice'} title=Check keys::${s}`); };
 const get = async (url, token) => { const r = await fetch(url + (url.includes('?') ? '&' : '?') + 'access_token=' + encodeURIComponent(token)); const j = await r.json().catch(() => ({})); if (!r.ok || j.error) throw new Error(j.error ? `${j.error.type || ''} ${j.error.code || ''}: ${j.error.message}` : `HTTP ${r.status}`); return j; };
 
-const want = { pages: ['Turnleaf Commons', 'Alice in Wonderland - Turnleaf', 'A Christmas Carol - Turnleaf'], ig: ['turnleafcommons', 'turnleaf.aliceinwonderland', 'turnleaf.achristmascarol'] };
+import { PAGES, IG_HANDLES, THREADS } from './accounts.mjs';
+import { secret } from './secrets.mjs';
+// Every Page, Instagram account and Threads key comes from the book specs (accounts.mjs), so a new book is checked without an edit here.
+const want = { pages: PAGES, ig: IG_HANDLES };
 
 // 1. Meta system user key
 const meta = process.env.META_SYSTEM_USER_TOKEN;
@@ -34,14 +37,14 @@ else {
 }
 
 // 2. Threads keys (one per profile)
-for (const [secret, expected] of [['THREADS_TOKEN_HUB', 'turnleafcommons'], ['THREADS_TOKEN_ALICE', 'turnleaf.aliceinwonderland']]) {
-  const tok = process.env[secret];
-  if (!tok) { say(false, `${secret} is missing`); continue; }
+for (const { secret: name, handle: expected } of THREADS) {
+  const tok = secret(name);
+  if (!tok) { say(false, `${name} is missing`); continue; }
   try {
     const me = await get(`${T}/me?fields=id,username`, tok);
-    say(me.username === expected, `${secret} belongs to @${me.username} (${me.id})${me.username === expected ? '' : ` · EXPECTED @${expected}`}`);
+    say(me.username === expected, `${name} belongs to @${me.username} (${me.id})${me.username === expected ? '' : ` · EXPECTED @${expected}`}`);
     try { const q = (await get(`${T}/me/threads_publishing_limit?fields=quota_usage,config`, tok)).data?.[0]; say(true, `@${me.username} publishing quota: ${JSON.stringify(q)}`); } catch (e) { say('info', `@${me.username} quota not readable: ${e.message}`); }
-  } catch (e) { say(false, `${secret} does not work: ${e.message}`); }
+  } catch (e) { say(false, `${name} does not work: ${e.message}`); }
 }
 
 // 3. Image storage keys (presence only; the publish job tests them for real)

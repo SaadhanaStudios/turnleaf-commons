@@ -20,9 +20,14 @@ on:
         description: Check everything, post nothing
         type: boolean
         default: true
+      allow_with_loop:
+        description: Post live even though the posting loop is running (only for a post that is not yet due)
+        type: boolean
+        default: false
 permissions:
   contents: read
-concurrency: posting
+  actions: read
+concurrency: manual-posting   # shared with Post due; the posting loop has its own lane and this job stands down from live posting while a loop run is going
 jobs:
   post:
     runs-on: ubuntu-latest
@@ -31,9 +36,25 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
+      - name: Read book specs (YAML)
+        run: pip install -q pyyaml
+      - name: Stand down while the posting loop is running
+        id: loop
+        env:
+          GH_TOKEN: ${{ github.token }}
+          DRYRUN: ${{ inputs.dry_run }}
+          ALLOW: ${{ inputs.allow_with_loop }}
+        run: |
+          n=$(gh api "repos/${{ github.repository }}/actions/workflows/posting-loop.yml/runs?per_page=30" --jq '[.workflow_runs[] | select(.status != "completed")] | length' 2>/dev/null) || n=unknown
+          if [ "$DRYRUN" = "false" ] && [ "$n" != "0" ] && [ "$ALLOW" != "true" ]; then
+            echo "stand_down=true" >> "$GITHUB_OUTPUT"
+            echo "::notice title=Post one::Not posting: the posting loop is running ($n run(s); unknown means the check failed) and posts everything that is due. Run a dry run, or tick allow_with_loop for a post that is not yet due."
+          else echo "stand_down=false" >> "$GITHUB_OUTPUT"; fi
       - name: Post
+        if: steps.loop.outputs.stand_down != 'true'
         env:
           META_SYSTEM_USER_TOKEN: ${{ secrets.META_SYSTEM_USER_TOKEN }}
+          ALL_SECRETS: ${{ toJSON(secrets) }}   # every Threads key by the name in the book's spec (13-publisher/secrets.mjs)
           THREADS_TOKEN_HUB: ${{ secrets.THREADS_TOKEN_HUB }}
           THREADS_TOKEN_ALICE: ${{ secrets.THREADS_TOKEN_ALICE }}
           SEQUENCES: ${{ inputs.sequences }}
