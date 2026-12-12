@@ -7,6 +7,13 @@ import fs from 'node:fs';
 import { POST, instagramStory } from './meta.mjs';
 import { pinterest, pinterestReady } from './pinterest.mjs';
 POST.Pinterest = pinterest;
+// A run can start long after it was triggered, from the copy of the repo it was triggered on (12 Dec: a Post due run queued at 07:50 UTC started at 09:38 with
+// the 07:50 posted.json and posted two Carol stories a second time). So a live run in GitHub Actions first brings the repo up to date with main, and posts nothing if it cannot.
+if (process.env.GITHUB_ACTIONS === 'true' && (process.env.DRY_RUN ?? 'true') === 'false') {
+  const { execSync } = await import('node:child_process');
+  try { execSync('git pull -q --rebase --autostash origin main', { stdio: 'inherit' }); }
+  catch { console.log('PROBLEM · could not bring the posting record up to date with main, so nothing was posted this round'); process.exit(1); }
+}
 const here = f => new URL(f, import.meta.url);
 const plan = JSON.parse(fs.readFileSync(here('./plan/posting-plan.json')));
 const sched = JSON.parse(fs.readFileSync(here('./plan/schedule.json')));
